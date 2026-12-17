@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b1a3f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Before Dawn">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Before Dawn</title>
+<meta name="claude:search" content="A 15-day Bible reading plan app about prayer, built to open the new year. Readers read each day's full passage, a focus line and a reflection question, mark days complete, and see a group's progress. It looks like a phone app with a painted sunrise over hills in plum, coral and gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#170f22);--ink:light-dark(#2b1a3f,#f3ecf7);--soft:light-dark(#6d5d7d,#b8a9c6);
+--line:light-dark(#ece4f1,#2e2240);--card:light-dark(#f7f2fa,#21172f);
+--plum:#2b1a3f;--coral:light-dark(#d9573c,#f08a6c);--gold:#f6c46a;--done:light-dark(#2b1a3f,#f6c46a);--doneInk:light-dark(#fff,#2b1a3f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+a{color:var(--coral)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:640px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px)) 110px}
+header.hero{position:relative;color:#fff;background:var(--plum);overflow:hidden}
+header.hero svg{display:block;width:100%;height:auto}
+.heroText{position:absolute;left:0;right:0;top:0;padding:clamp(18px,5vw,36px) max(18px,5vw);max-width:640px;margin:0 auto}
+.heroText p{margin:6px 0 0;opacity:.85;font-size:15px}
+.heroText h1{font-size:clamp(32px,8vw,48px)}
+.prog{margin:-34px 0 0;position:relative;background:var(--bg);border-radius:18px 18px 0 0;padding:20px 0 4px}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--coral),var(--gold));border-radius:9px}
+.progRow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.big{font-family:"Young Serif",Georgia,serif;font-size:28px}
+.muted{color:var(--soft);font-size:14px}
+section.part{margin-top:26px}
+section.part h2{font-size:21px;margin-bottom:10px}
+.day{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.day .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--card);font-weight:700}
+.day.today .n{background:var(--coral);color:#fff}
+.day a.t{color:var(--ink);text-decoration:none;display:block}
+.day a.t b{display:block;font-weight:600}
+.day a.t span{color:var(--soft);font-size:14px}
+.chk{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:transparent;display:grid;place-items:center;color:transparent}
+.chk.on{background:var(--done);border-color:var(--done);color:var(--doneInk)}
+.chk svg{width:20px;height:20px}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;gap:8px;padding:8px 12px max(8px,env(safe-area-inset-bottom,0px))}
+nav.tabs a{flex:1;max-width:200px;text-align:center;padding:10px;border-radius:12px;text-decoration:none;color:var(--soft);font-weight:600;min-height:44px}
+nav.tabs a.on{background:var(--card);color:var(--ink)}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0}
+.back{min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.dayHead{padding:8px 0 18px;border-bottom:1px solid var(--line)}
+.dayHead .muted{margin:0 0 6px}
+.dayHead h1{font-size:clamp(30px,7vw,42px)}
+.dayHead .ref{font-size:19px;font-weight:600;color:var(--coral);margin-top:8px}
+.focus{font-size:18px;margin:18px 0}
+.passage{background:var(--card);border-radius:16px;padding:20px;margin:16px 0}
+.passage h3{font-size:16px;color:var(--coral);margin:0 0 8px;font-family:Figtree,system-ui,sans-serif;font-weight:700}.passage p{font-size:17px;line-height:1.7;margin:0 0 18px}.passage sup{color:var(--soft);font-size:11px;font-weight:700}
+.passage small{display:block;margin-top:12px;font-size:13px;color:var(--soft)}
+.box{border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:24px 0}
+.box h3{font-size:18px;margin-bottom:6px}
+.box p{margin:0}
+.go{display:flex;gap:14px;align-items:center;background:var(--plum);color:#fff;border-radius:16px;padding:16px;text-decoration:none;margin:24px 0}
+.go b{display:block}.go span{opacity:.8;font-size:14px}
+.go svg{flex:none;width:36px;height:36px}
+.done{width:100%;min-height:54px;border-radius:14px;border:0;background:var(--coral);color:#fff;font-weight:700;font-size:17px}
+.done.on{background:var(--card);color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.pn a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:600}
+.member{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff}
+.member .bar{margin-top:6px}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.welcome{position:fixed;inset:0;background:rgba(23,15,34,.7);display:grid;place-items:center;padding:18px;z-index:9}
+.welcome form{background:var(--bg);border-radius:20px;padding:24px;max-width:420px;width:100%}
+.welcome h2{font-size:26px;margin-bottom:8px}
+.welcome input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:12px 0}
+.welcome button{width:100%;min-height:48px;border-radius:12px;border:0;background:var(--coral);color:#fff;font-weight:700}
+footer{margin-top:36px;font-size:13px;color:var(--soft)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="welcome" id="welcome" hidden>
+  <form id="wf">
+    <h2>Welcome to Before Dawn</h2>
+    <p class="muted">Fifteen days of following Jesus into prayer, from January 1 to 15, 2027. What should the group call you?</p>
+    <label for="nm" class="muted">Your name</label>
+    <input id="nm" autocomplete="given-name" placeholder="First name" required>
+    <button type="submit">Start reading</button>
+  </form>
+</div>
+<nav class="tabs" id="tabs">
+  <a href="#home" id="t-home">Plan</a>
+  <a href="#group" id="t-group">Group</a>
+</nav>
+<script>
+{
+const parts=[
+ {t:"Jesus withdraws to pray",d:[
+  ["Luke 3:21–22; 4:1–2","Heaven opens while Jesus prays at His baptism, before His ministry begins.","What are you starting right now that you haven't prayed over?"],
+  ["Mark 1:29–39","After a full night of ministry, He rises before dawn to pray in a desolate place.","When and where is your \"before dawn\" place?"],
+  ["Luke 5:12–16","As His fame grows, He withdraws more often, not less.","What busyness is crowding out your time alone with God?"],
+  ["Luke 6:12–16","He prays all night before choosing the twelve.","What decision in front of you needs more prayer than planning?"],
+  ["Matthew 14:13–23","After grief (John's death) and after success (the feeding), He goes up alone to pray.","Do you pray more in sorrow or in success?"],
+  ["Luke 9:18–36","Peter's confession and the transfiguration both happen while Jesus is praying.","What has God shown you in prayer that you'd have missed otherwise?"]]},
+ {t:"Jesus teaches us to pray",d:[
+  ["Matthew 6:5–15","Pray in secret, without empty words, and in the pattern of the Lord's Prayer.","Which line of the Lord's Prayer do you skip past most easily?"],
+  ["Luke 11:1–13","The disciples ask, \"Lord, teach us to pray,\" and He answers with a Father who gives good gifts.","Do you approach God more as a Father or as a boss?"],
+  ["Luke 18:1–14","Keep praying and don't lose heart; come humbly, like the tax collector.","What have you stopped praying for because the answer was slow?"],
+  ["Matthew 7:7–11; Mark 11:20–25","Ask, seek, knock, pray with faith, and forgive while you pray.","Is there someone you need to forgive before you pray today?"],
+  ["Matthew 5:43–48; 9:35–38","Pray for those who persecute you, and pray for laborers for the harvest.","Who is one difficult person and one lost person you can pray for by name?"]]},
+ {t:"Prayer in the hard places",d:[
+  ["Luke 22:31–46","\"I have prayed for you,\" He tells Peter, then in Gethsemane: \"Pray that you may not enter into temptation.\"","Where do you need to \"watch and pray\" this week?"],
+  ["John 17","Jesus prays for Himself, His disciples, and everyone who will believe through them, including us.","How does it change your day to know Jesus prayed for you?"],
+  ["Luke 23:32–46","From the cross: \"Father, forgive them,\" and \"into your hands I commit my spirit.\"","What would it look like to pray \"into your hands\" over what you're carrying?"],
+  ["Acts 1:12–14; 2:42–47; 4:23–31","The disciples do what He modeled: they devote themselves to prayer together, and the place is shaken.","How could our group pray together, not just study together?"]]}];
+const deeper={
+ 1:["Charles Stanley","The Prayer Life of Jesus","https://www.intouch.org/watch/sermons/the-prayer-life-of-jesus"],
+ 7:["Charles Stanley","The Disciple Learns to Pray, Part 1","https://www.intouch.org/listen/radio/the-disciple-learns-to-pray-pt-1"],
+ 8:["Andy Stanley","Grown-Up Prayers","https://anthology.squarespace.com/studies/grown-up-prayers"]};
+deeper[6]=deeper[1];
+Object.assign(deeper,{
+ 1:["Kevin Miller, Bethlehem Church","Kicking Off 21 Days of Prayer and Fasting","https://bethlehemdiscoverlife.podbean.com/e/kicking-off-21-days-of-prayer-and-fasting-january-4th-2026/"],
+ 2:["Kevin Queen, Bethlehem Church","The Practice of Prayer","https://bethlehemdiscoverlife.podbean.com/e/the-practice-of-prayer-the-fight-for-family/"],
+ 3:["Jason Britt, Bethlehem Church","What Race Are You Running?","https://bethlehemdiscoverlife.podbean.com/e/what-race-are-you-running-good-news-week-6-september-13th-2026/"],
+ 4:["Jason Britt, Bethlehem Church","Spirit Lead Me","https://bethlehemdiscoverlife.podbean.com/e/spirit-lead-me-familiar-stranger/"],
+ 5:["Jason Britt, Bethlehem Church","Happiest or Hardest Time of the Year?","https://bethlehemdiscoverlife.podbean.com/e/happiest-or-hardest-time-of-the-year-christmas-at-bethlehem/"]});
+deeper[10]=deeper[8];
+Object.assign(deeper,{
+ 8:["Jason Britt, Bethlehem Church","Here and Now","https://bethlehemdiscoverlife.podbean.com/e/here-and-now-church-unbranded-week-1-april-19th-2026/"],
+ 9:["Jason Britt, Bethlehem Church","No Experts Allowed","https://bethlehemdiscoverlife.podbean.com/e/no-experts-allowed-summer-at-bethlehem-week-10-august-2nd-2026/"],
+ 11:["Dan Davis","For Our Enemies","https://thechapel.com/messages/built-on-prayer/for-our-enemies/"],
+ 12:["Philip Anthony Mitchell","Watch and Pray (Matthew 26:36–46)","https://pocketcasts.com/podcast/2819-church/e221a990-ad8b-013d-1a6e-0acc26574db2/cross-to-commission-watch-and-pray-matthew-2636-46-philip-anthony-mitchell/6852f187-6907-4f05-9867-b92079042203"],
+ 13:["Alistair Begg","The Prayer of Jesus (John 17)","https://www.truthforlife.org/resources/sermon/john-17-alistair-begg/"],
+ 14:["R.C. Sproul","The Crucifixion, Part 2 (Luke 23:32–43)","https://learn.ligonier.org/sermons/crucifixion-part-2-luke"],
+ 15:["David Platt","Pray Desperately","https://www.buzzsprout.com/107460/episodes/19017227-pray-desperately"]});
+const days=[];parts.forEach((p,pi)=>p.d.forEach(d=>days.push({n:days.length+1,part:pi,ref:d[0],focus:d[1],q:d[2]})));
+const titles=["Prayer at the start","Before dawn","Withdrawing more, not less","All night before choosing","Alone after grief and success","Seeing Him clearly in prayer","Prayer in secret","Lord, teach us","Don't lose heart","Ask, seek, knock, forgive","Praying for enemies and the harvest","Watch and pray","Jesus prays for you","Into your hands","The church prays together"];
+days.forEach((d,i)=>d.title=titles[i]);
+const PASS=[[{"h":"Luke 3:21–22","c":3,"v":[[21,"When all the people were being baptized, Jesus was baptized too. And as He was praying, heaven was opened,"],[22,"and the Holy Spirit descended on Him in a bodily form like a dove. And a voice came from heaven: “You are My beloved Son; in You I am well pleased.”"]]},{"h":"Luke 4:1–2","c":4,"v":[[1,"Then Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness,"],[2,"where for forty days He was tempted by the devil. He ate nothing during those days, and when they had ended, He was hungry."]]}],[{"h":"Mark 1:29–39","c":1,"v":[[29,"As soon as Jesus and His companions had left the synagogue, they went with James and John to the home of Simon and Andrew."],[30,"Simon’s mother-in-law was sick in bed with a fever, and they promptly told Jesus about her."],[31,"So He went to her, took her by the hand, and helped her up. The fever left her, and she began to serve them."],[32,"That evening, after sunset, people brought to Jesus all the sick and demon-possessed,"],[33,"and the whole town gathered at the door."],[34,"And He healed many who were ill with various diseases and drove out many demons. But He would not allow the demons to speak, because they knew who He was."],[35,"Early in the morning, while it was still dark, Jesus got up and went out to a solitary place to pray."],[36,"Simon and his companions went to look for Him,"],[37,"and when they found Him, they said, “Everyone is looking for You!”"],[38,"But Jesus answered, “Let us go on to the neighboring towns so I can preach there as well, for that is why I have come.”"],[39,"So He went throughout Galilee, preaching in their synagogues and driving out demons."]]}],[{"h":"Luke 5:12–16","c":5,"v":[[12,"While Jesus was in one of the towns, a man came along who was covered with leprosy. When he saw Jesus, he fell facedown and begged Him, “Lord, if You are willing, You can make me clean.”"],[13,"Jesus reached out His hand and touched the man. “I am willing,” He said. “Be clean!” And immediately the leprosy left him."],[14,"“Do not tell anyone,” Jesus instructed him. “But go, show yourself to the priest and present the offering Moses prescribed for your cleansing, as a testimony to them.”"],[15,"But the news about Jesus spread all the more, and great crowds came to hear Him and to be healed of their sicknesses."],[16,"Yet He frequently withdrew to the wilderness to pray."]]}],[{"h":"Luke 6:12–16","c":6,"v":[[12,"In those days Jesus went out to the mountain to pray, and He spent the night in prayer to God."],[13,"When daylight came, He called His disciples to Him and chose twelve of them, whom He also designated as apostles:"],[14,"Simon, whom He named Peter, and his brother Andrew; James and John; Philip and Bartholomew;"],[15,"Matthew and Thomas; James son of Alphaeus and Simon called the Zealot;"],[16,"Judas son of James, and Judas Iscariot, who became a traitor."]]}],[{"h":"Matthew 14:13–23","c":14,"v":[[13,"When Jesus heard about John, He withdrew by boat privately to a solitary place. But the crowds found out about it and followed Him on foot from the towns."],[14,"When He stepped ashore and saw a large crowd, He had compassion on them and healed their sick."],[15,"When evening came, the disciples came to Him and said, “This is a desolate place, and the hour is already late. Dismiss the crowds so they can go to the villages and buy themselves some food.”"],[16,"“They do not need to go away,” Jesus replied. “You give them something to eat.”"],[17,"“We have here only five loaves of bread and two fish,” they answered."],[18,"“Bring them here to Me,” Jesus said."],[19,"And He directed the crowds to sit down on the grass. Taking the five loaves and the two fish and looking up to heaven, He spoke a blessing. Then He broke the loaves and gave them to the disciples, and the disciples gave them to the people."],[20,"They all ate and were satisfied, and the disciples picked up twelve basketfuls of broken pieces that were left over."],[21,"About five thousand men were fed, besides women and children."],[22,"Immediately Jesus made the disciples get into the boat and go on ahead of Him to the other side, while He dismissed the crowds."],[23,"After He had dismissed them, He went up on the mountain by Himself to pray. When evening came, He was there alone,"]]}],[{"h":"Luke 9:18–36","c":9,"v":[[18,"One day as Jesus was praying in private and the disciples were with Him, He questioned them: “Who do the crowds say I am?”"],[19,"They replied, “Some say John the Baptist; others say Elijah; and still others, that a prophet of old has arisen.”"],[20,"“But what about you?” Jesus asked. “Who do you say I am?” Peter answered, “The Christ of God.”"],[21,"Jesus strictly warned them not to tell this to anyone."],[22,"“The Son of Man must suffer many things,” He said. “He must be rejected by the elders, chief priests, and scribes, and He must be killed and on the third day be raised to life.”"],[23,"Then Jesus said to all of them, “If anyone wants to come after Me, he must deny himself and take up his cross daily and follow Me."],[24,"For whoever wants to save his life will lose it, but whoever loses his life for My sake will save it."],[25,"What does it profit a man to gain the whole world, yet lose or forfeit his very self?"],[26,"If anyone is ashamed of Me and My words, the Son of Man will be ashamed of him when He comes in His glory and in the glory of the Father and of the holy angels."],[27,"But I tell you truly, some who are standing here will not taste death before they see the kingdom of God.”"],[28,"About eight days after Jesus had said these things, He took with Him Peter, John, and James, and went up on a mountain to pray."],[29,"And as He was praying, the appearance of His face changed, and His clothes became radiantly white."],[30,"Suddenly two men, Moses and Elijah, began talking with Jesus."],[31,"They appeared in glory and spoke about His departure, which He was about to accomplish at Jerusalem."],[32,"Meanwhile Peter and his companions were overcome by sleep, but when they awoke, they saw Jesus’ glory and the two men standing with Him."],[33,"As Moses and Elijah were leaving, Peter said to Jesus, “Master, it is good for us to be here. Let us put up three shelters—one for You, one for Moses, and one for Elijah.” (He did not know what he was saying.)"],[34,"While Peter was speaking, a cloud appeared and enveloped them, and they were afraid as they entered the cloud."],[35,"And a voice came from the cloud, saying, “This is My Son, whom I have chosen. Listen to Him!”"],[36,"After the voice had spoken, only Jesus was present with them. The disciples kept this to themselves, and in those days they did not tell anyone what they had seen."]]}],[{"h":"Matthew 6:5–15","c":6,"v":[[5,"And when you pray, do not be like the hypocrites. For they love to pray standing in the synagogues and on the street corners to be seen by men. Truly I tell you, they already have their full reward."],[6,"But when you pray, go into your inner room, shut your door, and pray to your Father, who is unseen. And your Father, who sees what is done in secret, will reward you."],[7,"And when you pray, do not babble on like pagans, for they think that by their many words they will be heard."],[8,"Do not be like them, for your Father knows what you need before you ask Him."],[9,"So then, this is how you should pray: ‘Our Father in heaven, hallowed be Your name."],[10,"Your kingdom come, Your will be done, on earth as it is in heaven."],[11,"Give us this day our daily bread."],[12,"And forgive us our debts, as we also have forgiven our debtors."],[13,"And lead us not into temptation, but deliver us from the evil one.’"],[14,"For if you forgive men their trespasses, your heavenly Father will also forgive you."],[15,"But if you do not forgive men their trespasses, neither will your Father forgive yours."]]}],[{"h":"Luke 11:1–13","c":11,"v":[[1,"One day in a place where Jesus had just finished praying, one of His disciples requested, “Lord, teach us to pray, just as John taught his disciples.”"],[2,"So Jesus told them, “When you pray, say: ‘Father, hallowed be Your name. Your kingdom come."],[3,"Give us each day our daily bread."],[4,"And forgive us our sins, for we also forgive everyone who sins against us. And lead us not into temptation.’”"],[5,"Then Jesus said to them, “Suppose one of you goes to his friend at midnight and says, ‘Friend, lend me three loaves of bread,"],[6,"because a friend of mine has come to me on a journey, and I have nothing to set before him.’"],[7,"And suppose the one inside answers, ‘Do not bother me. My door is already shut, and my children and I are in bed. I cannot get up to give you anything.’"],[8,"I tell you, even though he will not get up to provide for him because of his friendship, yet because of the man’s persistence, he will get up and give him as much as he needs."],[9,"So I tell you: Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you."],[10,"For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be opened."],[11,"What father among you, if his son asks for a fish, will give him a snake instead?"],[12,"Or if he asks for an egg, will give him a scorpion?"],[13,"So if you who are evil know how to give good gifts to your children, how much more will your Father in heaven give the Holy Spirit to those who ask Him!”"]]}],[{"h":"Luke 18:1–14","c":18,"v":[[1,"Then Jesus told them a parable about their need to pray at all times and not lose heart:"],[2,"“In a certain town there was a judge who neither feared God nor respected men."],[3,"And there was a widow in that town who kept appealing to him, ‘Give me justice against my adversary.’"],[4,"For a while he refused, but later he said to himself, ‘Though I neither fear God nor respect men,"],[5,"yet because this widow keeps pestering me, I will give her justice. Otherwise, she will wear me out with her perpetual requests.’”"],[6,"And the Lord said, “Listen to the words of the unjust judge."],[7,"Will not God bring about justice for His elect who cry out to Him day and night? Will He delay in helping them?"],[8,"I tell you, He will promptly carry out justice on their behalf. Nevertheless, when the Son of Man comes, will He find faith on earth?”"],[9,"To some who trusted in their own righteousness and viewed others with contempt, He also told this parable:"],[10,"“Two men went up to the temple to pray. One was a Pharisee and the other a tax collector."],[11,"The Pharisee stood by himself and prayed, ‘God, I thank You that I am not like other men—swindlers, evildoers, adulterers—or even like this tax collector."],[12,"I fast twice a week and pay tithes of all that I acquire.’"],[13,"But the tax collector stood at a distance, unwilling even to lift up his eyes to heaven. Instead, he beat his breast and said, ‘God, have mercy on me, a sinner!’"],[14,"I tell you, this man, rather than the Pharisee, went home justified. For everyone who exalts himself will be humbled, but the one who humbles himself will be exalted.”"]]}],[{"h":"Matthew 7:7–11","c":7,"v":[[7,"Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you."],[8,"For everyone who asks receives; he who seeks finds; and to him who knocks, the door will be opened."],[9,"Which of you, if his son asks for bread, will give him a stone?"],[10,"Or if he asks for a fish, will give him a snake?"],[11,"So if you who are evil know how to give good gifts to your children, how much more will your Father in heaven give good things to those who ask Him!"]]},{"h":"Mark 11:20–25","c":11,"v":[[20,"As they were walking back in the morning, they saw the fig tree withered from its roots."],[21,"Peter remembered it and said, “Look, Rabbi! The fig tree You cursed has withered.”"],[22,"“Have faith in God,” Jesus said to them."],[23,"“Truly I tell you that if anyone says to this mountain, ‘Be lifted up and thrown into the sea,’ and has no doubt in his heart but believes that it will happen, it will be done for him."],[24,"Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours."],[25,"And when you stand to pray, if you hold anything against another, forgive it, so that your Father in heaven will forgive your trespasses as well.”"]]}],[{"h":"Matthew 5:43–48","c":5,"v":[[43,"You have heard that it was said, ‘Love your neighbor’ and ‘Hate your enemy.’"],[44,"But I tell you, love your enemies and pray for those who persecute you,"],[45,"that you may be sons of your Father in heaven. He causes His sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous."],[46,"If you love those who love you, what reward will you get? Do not even tax collectors do the same?"],[47,"And if you greet only your brothers, what are you doing more than others? Do not even Gentiles do the same?"],[48,"Be perfect, therefore, as your heavenly Father is perfect."]]},{"h":"Matthew 9:35–38","c":9,"v":[[35,"Jesus went through all the towns and villages, teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease and sickness."],[36,"When He saw the crowds, He was moved with compassion for them, because they were harassed and helpless, like sheep without a shepherd."],[37,"Then He said to His disciples, “The harvest is plentiful, but the workers are few."],[38,"Ask the Lord of the harvest, therefore, to send out workers into His harvest.”"]]}],[{"h":"Luke 22:31–46","c":22,"v":[[31,"Simon, Simon, Satan has asked to sift all of you like wheat."],[32,"But I have prayed for you, Simon, that your faith will not fail. And when you have turned back, strengthen your brothers.”"],[33,"“Lord,” said Peter, “I am ready to go with You even to prison and to death.”"],[34,"But Jesus replied, “I tell you, Peter, the rooster will not crow today until you have denied three times that you know Me.”"],[35,"Then Jesus asked them, “When I sent you out without purse or bag or sandals, did you lack anything?” “Nothing,” they answered."],[36,"“Now, however,” He told them, “the one with a purse should take it, and likewise a bag; and the one without a sword should sell his cloak and buy one."],[37,"For I tell you that this Scripture must be fulfilled in Me: ‘And He was numbered with the transgressors.’ For what is written about Me is reaching its fulfillment.”"],[38,"So they said, “Look, Lord, here are two swords.” “That is enough,” He answered."],[39,"Jesus went out as usual to the Mount of Olives, and the disciples followed Him."],[40,"When He came to the place, He told them, “Pray that you will not enter into temptation.”"],[41,"And He withdrew about a stone’s throw beyond them, where He knelt down and prayed,"],[42,"“Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done.”"],[43,"Then an angel from heaven appeared to Him and strengthened Him."],[44,"And in His anguish, He prayed more earnestly, and His sweat became like drops of blood falling to the ground."],[45,"When Jesus rose from prayer and returned to the disciples, He found them asleep, exhausted from sorrow."],[46,"“Why are you sleeping?” He asked. “Get up and pray so that you will not enter into temptation.”"]]}],[{"h":"John 17:1–26","c":17,"v":[[1,"When Jesus had spoken these things, He lifted up His eyes to heaven and said, “Father, the hour has come. Glorify Your Son, that Your Son may glorify You."],[2,"For You granted Him authority over all people, so that He may give eternal life to all those You have given Him."],[3,"Now this is eternal life, that they may know You, the only true God, and Jesus Christ, whom You have sent."],[4,"I have glorified You on earth by accomplishing the work You gave Me to do."],[5,"And now, Father, glorify Me in Your presence with the glory I had with You before the world existed."],[6,"I have revealed Your name to those You have given Me out of the world. They were Yours; You gave them to Me, and they have kept Your word."],[7,"Now they know that everything You have given Me comes from You."],[8,"For I have given them the words You gave Me, and they have received them. They knew with certainty that I came from You, and they believed that You sent Me."],[9,"I ask on their behalf. I do not ask on behalf of the world, but on behalf of those You have given Me; for they are Yours."],[10,"All I have is Yours, and all You have is Mine; and in them I have been glorified."],[11,"I will no longer be in the world, but they are in the world, and I am coming to You. Holy Father, protect them by Your name, the name You gave Me, so that they may be one as We are one."],[12,"While I was with them, I protected and preserved them by Your name, the name You gave Me. Not one of them has been lost, except the son of destruction, so that the Scripture would be fulfilled."],[13,"But now I am coming to You; and I am saying these things while I am in the world, so that they may have My joy fulfilled within them."],[14,"I have given them Your word and the world has hated them. For they are not of the world, just as I am not of the world."],[15,"I am not asking that You take them out of the world, but that You keep them from the evil one."],[16,"They are not of the world, just as I am not of the world."],[17,"Sanctify them by the truth; Your word is truth."],[18,"As You sent Me into the world, I have also sent them into the world."],[19,"For them I sanctify Myself, so that they too may be sanctified by the truth."],[20,"I am not asking on behalf of them alone, but also on behalf of those who will believe in Me through their message,"],[21,"that all of them may be one, as You, Father, are in Me, and I am in You. May they also be in Us, so that the world may believe that You sent Me."],[22,"I have given them the glory You gave Me, so that they may be one as We are one—"],[23,"I in them and You in Me—that they may be perfectly united, so that the world may know that You sent Me and have loved them just as You have loved Me."],[24,"Father, I want those You have given Me to be with Me where I am, that they may see the glory You gave Me because You loved Me before the foundation of the world."],[25,"Righteous Father, although the world has not known You, I know You, and they know that You sent Me."],[26,"And I have made Your name known to them and will continue to make it known, so that the love You have for Me may be in them, and I in them.”"]]}],[{"h":"Luke 23:32–46","c":23,"v":[[32,"Two others, who were criminals, were also led away to be executed with Jesus."],[33,"When they came to the place called The Skull, they crucified Him there, along with the criminals, one on His right and the other on His left."],[34,"Then Jesus said, “Father, forgive them, for they do not know what they are doing.” And they divided up His garments by casting lots."],[35,"The people stood watching, and the rulers sneered at Him, saying, “He saved others; let Him save Himself if He is the Christ of God, the Chosen One.”"],[36,"The soldiers also mocked Him and came up to offer Him sour wine."],[37,"“If You are the King of the Jews,” they said, “save Yourself!”"],[38,"Above Him was posted an inscription: THIS IS THE KING OF THE JEWS."],[39,"One of the criminals who hung there heaped abuse on Him. “Are You not the Christ?” he said. “Save Yourself and us!”"],[40,"But the other one rebuked him, saying, “Do you not even fear God, since you are under the same judgment?"],[41,"We are punished justly, for we are receiving what our actions deserve. But this man has done nothing wrong.”"],[42,"Then he said, “Jesus, remember me when You come into Your kingdom!”"],[43,"And Jesus said to him, “Truly I tell you, today you will be with Me in Paradise.”"],[44,"It was now about the sixth hour, and darkness came over all the land until the ninth hour."],[45,"The sun was darkened, and the veil of the temple was torn down the middle."],[46,"Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last."]]}],[{"h":"Acts 1:12–14","c":1,"v":[[12,"Then they returned to Jerusalem from the Mount of Olives, which is near the city, a Sabbath day’s journey away."],[13,"When they arrived, they went to the upper room where they were staying: Peter and John, James and Andrew, Philip and Thomas, Bartholomew and Matthew, James son of Alphaeus, Simon the Zealot, and Judas son of James."],[14,"With one accord they all continued in prayer, along with the women and Mary the mother of Jesus, and with His brothers."]]},{"h":"Acts 2:42–47","c":2,"v":[[42,"They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer."],[43,"A sense of awe came over everyone, and the apostles performed many wonders and signs."],[44,"All the believers were together and had everything in common."],[45,"Selling their possessions and goods, they shared with anyone who was in need."],[46,"With one accord they continued to meet daily in the temple courts and to break bread from house to house, sharing their meals with gladness and sincerity of heart,"],[47,"praising God and enjoying the favor of all the people. And the Lord added to their number daily those who were being saved."]]},{"h":"Acts 4:23–31","c":4,"v":[[23,"On their release, Peter and John returned to their own people and reported everything that the chief priests and elders had said to them."],[24,"When the believers heard this, they lifted up their voices to God with one accord. “Sovereign Lord,” they said, “You made the heaven and the earth and the sea and everything in them."],[25,"You spoke by the Holy Spirit through the mouth of Your servant, our father David: ‘Why do the nations rage and the peoples plot in vain?"],[26,"The kings of the earth take their stand and the rulers gather together against the Lord and against His Anointed One.’"],[27,"In fact, this is the very city where Herod and Pontius Pilate conspired with the Gentiles and the people of Israel against Your holy servant Jesus, whom You anointed."],[28,"They carried out what Your hand and will had decided beforehand would happen."],[29,"And now, Lord, consider their threats, and enable Your servants to speak Your word with complete boldness,"],[30,"as You stretch out Your hand to heal and perform signs and wonders through the name of Your holy servant Jesus.”"],[31,"After they had prayed, their meeting place was shaken, and they were all filled with the Holy Spirit and spoke the word of God boldly."]]}]];
+const KEY="beforeDawn.v1";
+let st={name:"",done:[]};
+try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dateOf=n=>new Date(2027,0,n).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
+const todayN=()=>{const t=new Date(),s=new Date(2027,0,1);const n=Math.floor((new Date(t.getFullYear(),t.getMonth(),t.getDate())-s)/864e5)+1;return n>=1&&n<=15?n:0};
+const isDone=n=>st.done.includes(n);
+const toggle=n=>{st.done=isDone(n)?st.done.filter(x=>x!==n):[...st.done,n];save();render()};
+const esvUrl=r=>"https://www.esv.org/"+encodeURIComponent(r.replace(/–/g,"-").replace(/ /g,"+")).replace(/%2B/g,"+").replace(/%3B/g,";").replace(/%3A/g,":")+"/";
+const check='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const sky=`<svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1a3f"/><stop offset=".55" stop-color="#7a3b5e"/><stop offset=".85" stop-color="#e8775a"/><stop offset="1" stop-color="#f6c46a"/></linearGradient>
+<radialGradient id="sg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient></defs>
+<rect width="640" height="300" fill="url(#sk)"/>
+<circle cx="430" cy="250" r="150" fill="url(#sg)"/>
+<circle cx="430" cy="252" r="46" fill="#ffe3a0"/>
+<g fill="#fff" opacity=".7"><circle cx="70" cy="40" r="1.4"/><circle cx="160" cy="70" r="1"/><circle cx="250" cy="30" r="1.2"/><circle cx="560" cy="50" r="1.3"/><circle cx="600" cy="100" r="1"/><circle cx="330" cy="60" r="1"/></g>
+<path d="M0 238 C90 205 170 215 250 230 S420 205 520 222 S610 215 640 210 V300 H0Z" fill="#9c4d63" opacity=".85"/>
+<path d="M0 262 C110 238 200 250 300 262 S470 240 640 252 V300 H0Z" fill="#5a2e52"/>
+<path d="M0 282 C140 266 260 276 360 284 S540 270 640 276 V300 H0Z" fill="#2b1a3f"/>
+<g fill="#2b1a3f"><ellipse cx="178" cy="253" rx="6" ry="3" opacity=".4"/><path d="M174 252 q4-16 8 0z"/><circle cx="178" cy="234" r="4"/><path d="M174 240 q4-4 8 0 l1 12 h-10z"/></g>
+</svg>`;
+const app=document.getElementById("app");
+function home(){
+ const c=st.done.length,pct=Math.round(c/15*100),tn=todayN();
+ return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>Opening 2027 in prayer · Jan 1–15</p></div></header>
+ <div class="wrap"><div class="prog"><div class="progRow"><span><span class="big">${c}</span> <span class="muted">of 15 days read</span></span><span class="muted">${st.name?"Hi, "+esc(st.name):""}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>
+ ${parts.map((p,pi)=>`<section class="part"><h2>${esc(p.t)}</h2>${days.filter(d=>d.part===pi).map(d=>`<div class="day${d.n===tn?" today":""}"><span class="n">${d.n}</span><a class="t" href="#day-${d.n}"><b>${esc(d.title)}</b><span>${esc(d.ref)} · ${dateOf(d.n)}</span></a><button class="chk${isDone(d.n)?" on":""}" data-n="${d.n}" aria-pressed="${isDone(d.n)}" aria-label="Mark day ${d.n} complete">${check}</button></div>`).join("")}</section>`).join("")}
+ <footer>This preview saves your progress on this device only. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
+function day(n){
+ const d=days[n-1],g=deeper[n],on=isDone(n);
+ return `<div class="wrap"><div class="top"><a class="back" href="#home">← Plan</a></div>
+ <div class="dayHead"><p class="muted">Day ${n} of 15 · ${dateOf(n)} · ${esc(parts[d.part].t)}</p><h1>${esc(d.title)}</h1><div class="ref">${esc(d.ref)}</div></div>
+ <p class="focus">${esc(d.focus)}</p>
+ <div class="passage">${PASS[n-1].map(s=>`<h3>${esc(s.h)}</h3><p>${s.v.map(v=>`<sup>${v[0]}</sup> ${esc(v[1])}`).join(" ")}</p>`).join("")}<small>Berean Standard Bible · <a href="${esvUrl(d.ref)}">Compare in the ESV on esv.org</a></small></div>
+ <div class="box"><h3>Reflect</h3><p>${esc(d.q)}</p></div>
+ ${g?`<a class="go" href="${g[2]}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#f6c46a"/><path d="M14 11l11 7-11 7z" fill="#2b1a3f"/></svg><div><b>Go deeper: ${esc(g[1])}</b><span>${esc(g[0])}</span></div></a>`:`<p class="note">Go deeper link coming soon.</p>`}
+ <button class="done${on?" on":""}" data-n="${n}" id="doneBtn">${on?"Completed ✓ (tap to undo)":"Mark day "+n+" complete"}</button>
+ <div class="pn">${n>1?`<a href="#day-${n-1}">← Day ${n-1}</a>`:"<span></span>"}${n<15?`<a href="#day-${n+1}">Day ${n+1} →</a>`:"<span></span>"}</div></div>`}
+const sample=[["Sarah",12,"#d9573c"],["Marcus",9,"#7a3b5e"],["Elena",15,"#c48a1e"],["David",6,"#4b6fa8"],["Grace",3,"#3e8a6e"]];
+function group(){
+ const me=st.name?[[st.name+" (you)",st.done.length,"#2b1a3f"]]:[];
+ const all=[...me,...sample];
+ return `<div class="wrap"><div class="top"><h1 style="font-size:32px">Group progress</h1></div>
+ <p class="muted">Everyone reading Before Dawn together.</p>
+ ${all.map(m=>`<div class="member"><span class="av" style="background:${m[2]}">${esc(m[0][0])}</span><div><b>${esc(m[0])}</b><div class="bar"><i style="width:${Math.round(m[1]/15*100)}%"></i></div></div><span class="muted">${m[1]}/15</span></div>`).join("")}
+ <p class="note">Sample group members shown for the preview. The real app will list everyone who signs up.</p></div>`}
+function render(){
+ const h=location.hash.slice(1)||"home",m=h.match(/^day-(\d+)$/);
+ const n=m?Math.min(15,Math.max(1,+m[1])):0;
+ app.innerHTML=n?day(n):h==="group"?group():home();
+ document.getElementById("t-home").className=(n||h==="home")?"on":"";
+ document.getElementById("t-group").className=h==="group"?"on":"";
+ document.getElementById("welcome").hidden=!!st.name;
+}
+app.addEventListener("click",e=>{const b=e.target.closest("[data-n]");if(b){toggle(+b.dataset.n)}});
+document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render()}});
+addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+render();
+}
+</script>
+</body>
+</html>
