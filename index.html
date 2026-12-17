@@ -102,6 +102,7 @@ footer{margin-top:36px;font-size:13px;color:var(--soft)}
   <a href="#home" id="t-home">Plan</a>
   <a href="#group" id="t-group">Group</a>
 </nav>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js"></script>
 <script>
 {
 const parts=[
@@ -155,7 +156,22 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const dateOf=n=>new Date(2027,0,n).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
 const todayN=()=>{const t=new Date(),s=new Date(2027,0,1);const n=Math.floor((new Date(t.getFullYear(),t.getMonth(),t.getDate())-s)/864e5)+1;return n>=1&&n<=15?n:0};
 const isDone=n=>st.done.includes(n);
-const toggle=n=>{st.done=isDone(n)?st.done.filter(x=>x!==n):[...st.done,n];save();render()};
+const SB_URL="https://vhpuaaiuebgfqbnchfem.supabase.co",SB_KEY="sb_publishable_NUo2OMbYjWILmhJdMd7xiw_kPsKsh3Q";
+let sb=null,uid=null,group=null,groupErr=false;
+try{if(window.supabase)sb=window.supabase.createClient(SB_URL,SB_KEY)}catch(e){sb=null}
+async function ensureUser(){
+ if(!sb)return null;if(uid)return uid;
+ try{let{data}=await sb.auth.getSession();if(!data.session){const r=await sb.auth.signInAnonymously();if(r.error)throw r.error;data={session:r.data.session}}uid=data.session.user.id;return uid}catch(e){console.log("[BeforeDawn] sign-in failed",e);return null}}
+let syncT=0;
+function sync(){clearTimeout(syncT);syncT=setTimeout(async()=>{if(!st.name)return;const id=await ensureUser();if(!id)return;
+ const{error}=await sb.from("readers").upsert({id,name:st.name,done:[...st.done].sort((a,b)=>a-b),updated_at:new Date().toISOString()});
+ if(error)console.log("[BeforeDawn] save failed",error);else if(location.hash==="#group")loadGroup()},400)}
+async function loadGroup(){if(!sb){groupErr=true;render();return}
+ const id=await ensureUser();if(!id){groupErr=true;render();return}
+ const{data,error}=await sb.from("readers").select("id,name,done").order("name");
+ if(error){groupErr=true}else{group=data;groupErr=false}
+ if(location.hash==="#group")render()}
+const toggle=n=>{st.done=isDone(n)?st.done.filter(x=>x!==n):[...st.done,n];save();render();sync()};
 const esvUrl=r=>"https://www.esv.org/"+encodeURIComponent(r.replace(/–/g,"-").replace(/ /g,"+")).replace(/%2B/g,"+").replace(/%3B/g,";").replace(/%3A/g,":")+"/";
 const check='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const sky=`<svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -176,7 +192,7 @@ function home(){
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>Opening 2027 in prayer · Jan 1–15</p></div></header>
  <div class="wrap"><div class="prog"><div class="progRow"><span><span class="big">${c}</span> <span class="muted">of 15 days read</span></span><span class="muted">${st.name?"Hi, "+esc(st.name):""}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>
  ${parts.map((p,pi)=>`<section class="part"><h2>${esc(p.t)}</h2>${days.filter(d=>d.part===pi).map(d=>`<div class="day${d.n===tn?" today":""}"><span class="n">${d.n}</span><a class="t" href="#day-${d.n}"><b>${esc(d.title)}</b><span>${esc(d.ref)} · ${dateOf(d.n)}</span></a><button class="chk${isDone(d.n)?" on":""}" data-n="${d.n}" aria-pressed="${isDone(d.n)}" aria-label="Mark day ${d.n} complete">${check}</button></div>`).join("")}</section>`).join("")}
- <footer>This preview saves your progress on this device only. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
+ <footer>Your progress saves on this phone and is shared with the group by first name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 function day(n){
  const d=days[n-1],g=deeper[n],on=isDone(n);
  return `<div class="wrap"><div class="top"><a class="back" href="#home">← Plan</a></div>
@@ -187,26 +203,29 @@ function day(n){
  ${g?`<a class="go" href="${g[2]}"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="#f6c46a"/><path d="M14 11l11 7-11 7z" fill="#2b1a3f"/></svg><div><b>Go deeper: ${esc(g[1])}</b><span>${esc(g[0])}</span></div></a>`:`<p class="note">Go deeper link coming soon.</p>`}
  <button class="done${on?" on":""}" data-n="${n}" id="doneBtn">${on?"Completed ✓ (tap to undo)":"Mark day "+n+" complete"}</button>
  <div class="pn">${n>1?`<a href="#day-${n-1}">← Day ${n-1}</a>`:"<span></span>"}${n<15?`<a href="#day-${n+1}">Day ${n+1} →</a>`:"<span></span>"}</div></div>`}
-const sample=[["Sarah",12,"#d9573c"],["Marcus",9,"#7a3b5e"],["Elena",15,"#c48a1e"],["David",6,"#4b6fa8"],["Grace",3,"#3e8a6e"]];
-function group(){
- const me=st.name?[[st.name+" (you)",st.done.length,"#2b1a3f"]]:[];
- const all=[...me,...sample];
+const cols=["#d9573c","#7a3b5e","#c48a1e","#4b6fa8","#3e8a6e","#2b1a3f"];
+function groupView(){
+ let all;
+ if(group){all=group.map((r,i)=>[r.id===uid?r.name+" (you)":r.name,(r.id===uid?st.done:(r.done||[])).length,cols[i%cols.length]]);all.sort((x,y)=>y[1]-x[1])}
+ else all=st.name?[[st.name+" (you)",st.done.length,cols[5]]]:[];
  return `<div class="wrap"><div class="top"><h1 style="font-size:32px">Group progress</h1></div>
  <p class="muted">Everyone reading Before Dawn together.</p>
  ${all.map(m=>`<div class="member"><span class="av" style="background:${m[2]}">${esc(m[0][0])}</span><div><b>${esc(m[0])}</b><div class="bar"><i style="width:${Math.round(m[1]/15*100)}%"></i></div></div><span class="muted">${m[1]}/15</span></div>`).join("")}
- <p class="note">Sample group members shown for the preview. The real app will list everyone who signs up.</p></div>`}
+ <p class="note">${group?`${all.length} ${all.length===1?"reader":"readers"} so far.`:groupErr?"Couldn't reach the group right now. Your own progress is still saved on this phone.":"Loading the group…"}</p></div>`}
 function render(){
  const h=location.hash.slice(1)||"home",m=h.match(/^day-(\d+)$/);
  const n=m?Math.min(15,Math.max(1,+m[1])):0;
- app.innerHTML=n?day(n):h==="group"?group():home();
+ app.innerHTML=n?day(n):h==="group"?groupView():home();
  document.getElementById("t-home").className=(n||h==="home")?"on":"";
  document.getElementById("t-group").className=h==="group"?"on":"";
  document.getElementById("welcome").hidden=!!st.name;
 }
 app.addEventListener("click",e=>{const b=e.target.closest("[data-n]");if(b){toggle(+b.dataset.n)}});
-document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render()}});
-addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render();sync()}});
+addEventListener("hashchange",()=>{render();scrollTo(0,0);if(location.hash==="#group")loadGroup()});
 render();
+if(st.name)sync();
+if(location.hash==="#group")loadGroup();
 }
 </script>
 </body>
