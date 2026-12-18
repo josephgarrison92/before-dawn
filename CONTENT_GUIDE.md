@@ -4,7 +4,7 @@ Standing choices from Joey for every monthly plan. Follow these when adding or c
 
 ## Plans
 - One plan per month, 15 days (the 1st to the 15th). Plans live in `plans.js`.
-- A month unlocks 7 days before it starts; the first plan is always open.
+- A month unlocks the day before it starts; the first plan is always open.
 - Each day: full passage, a focus line, one reflection question, and one Go deeper link. No extra notes or how-to sections.
 
 ## Scripture

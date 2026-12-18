@@ -131,9 +131,9 @@ const norm=a=>(a||[]).map(v=>v<100?100+v:v);
 st.done=norm(st.done);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
-// The first plan is always open; later months unlock 7 days before they start. Visiting the app with #preview once unlocks everything on that phone.
+// The first plan is always open; later months unlock the day before they start. Visiting the app with #preview once unlocks everything on that phone.
 if(location.hash==="#preview"){st.preview=true;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}history.replaceState(null,"",location.pathname)}
-const opensOn=p=>new Date(p.y,p.m,1-7);
+const opensOn=p=>new Date(p.y,p.m,0);
 const isOpen=p=>p===PLANS[0]||st.preview||today()>=opensOn(p);
 const openPlans=()=>PLANS.filter(isOpen).length?PLANS.filter(isOpen):[PLANS[0]];
 function autoPlan(){const t=today(),o=openPlans();let p=o[0];for(const q of o)if(new Date(q.y,q.m,1)<=t)p=q;return p}
