@@ -21,10 +21,10 @@ window.PLANS=[
 "https://bethlehemdiscoverlife.podbean.com/e/no-experts-allowed-summer-at-bethlehem-week-10-august-2nd-2026/"
 ],
 [
-"Jason Britt, Bethlehem Church",
-"Here and Now",
-"The Lord's Prayer and God's Kingdom now.",
-"https://bethlehemdiscoverlife.podbean.com/e/here-and-now-church-unbranded-week-1-april-19th-2026/"
+"Francis Chan",
+"Prayer, Power, and the Promises of Christ",
+"Praying with expectation for the greater works Jesus promised.",
+"https://pocketcasts.com/podcasts/48a62670-f6b2-0132-1166-059c869cc4eb/6b71e501-a835-4ec0-9408-df2338ae4917"
 ],
 [
 "Charles Stanley",
@@ -58,9 +58,9 @@ window.PLANS=[
 "focus": "Heaven opens while Jesus prays at His baptism, before His ministry begins.",
 "q": "What are you starting right now that you haven't prayed over?",
 "go": [
-"Kevin Miller, Bethlehem Church",
-"Kicking Off 21 Days of Prayer and Fasting",
-"https://bethlehemdiscoverlife.podbean.com/e/kicking-off-21-days-of-prayer-and-fasting-january-4th-2026/"
+"Francis Chan",
+"Desperate for His Presence",
+"https://www.crazylove.org/podcast/282"
 ],
 "pass": [
 {
@@ -161,9 +161,9 @@ window.PLANS=[
 "focus": "As His fame grows, He withdraws more often, not less.",
 "q": "What busyness is crowding out your time alone with God?",
 "go": [
-"Jason Britt, Bethlehem Church",
-"What Race Are You Running?",
-"https://bethlehemdiscoverlife.podbean.com/e/what-race-are-you-running-good-news-week-6-september-13th-2026/"
+"John Ortberg with John Mark Comer",
+"Solitude: The Quiet Place",
+"https://redcircle.com/shows/practicing-the-way-with-john-mark-comer/ep/15a905dd-c18f-400d-abfb-f5a3e72667fa"
 ],
 "pass": [
 {
@@ -239,9 +239,9 @@ window.PLANS=[
 "focus": "After grief (John's death) and after success (the feeding), He goes up alone to pray.",
 "q": "Do you pray more in sorrow or in success?",
 "go": [
-"Jason Britt, Bethlehem Church",
-"Happiest or Hardest Time of the Year?",
-"https://bethlehemdiscoverlife.podbean.com/e/happiest-or-hardest-time-of-the-year-christmas-at-bethlehem/"
+"David Platt",
+"What Only God Sees",
+"https://radical.net/podcasts/radical-podcast/what-only-god-sees"
 ],
 "pass": [
 {
@@ -1140,10 +1140,10 @@ window.PLANS=[
 "https://bethlehemdiscoverlife.podbean.com/e/the-sin-no-one-admits-to-guardrails/"
 ],
 [
-"Matt Piland, Bethlehem Church",
-"Fruit of the Spirit",
-"Growing by the Spirit, not by effort (Galatians 5).",
-"https://bethlehemdiscoverlife.podbean.com/e/fruit-of-the-spirit-familiar-stranger/"
+"David Platt",
+"Hunger for God",
+"Fasting as a deeper hunger for God than for food (Ezra 8).",
+"https://radical.net/podcasts/pray-the-word/hunger-for-god-ezra-821-23/"
 ],
 [
 "Charles Stanley",
@@ -1271,9 +1271,9 @@ window.PLANS=[
 "focus": "When the bridegroom is taken away, His followers will fast; new wine needs new wineskins.",
 "q": "What old habit can't hold what God wants to pour into you this year?",
 "go": [
-"Kevin Miller, Bethlehem Church",
-"Kicking Off 21 Days of Prayer and Fasting",
-"https://bethlehemdiscoverlife.podbean.com/e/kicking-off-21-days-of-prayer-and-fasting-january-4th-2026/"
+"David Platt",
+"A Call to Fast (Luke 5:33–35)",
+"https://radical.net/podcasts/pray-the-word/a-call-to-fast-luke-533-35"
 ],
 "pass": [
 {
@@ -1310,9 +1310,9 @@ window.PLANS=[
 "focus": "\"My food is to do the will of Him who sent Me.\"",
 "q": "What feeds you more than food? What should?",
 "go": [
-"Kevin Miller, Bethlehem Church",
-"The Vine, the Gardener, and the Branches",
-"https://bethlehemdiscoverlife.podbean.com/e/the-vine-the-gardener-and-the-branches-summer-at-bethlehem/"
+"John Piper",
+"Hunger for God",
+"https://www.desiringgod.org/messages/hunger-for-god-session-2"
 ],
 "pass": [
 {
@@ -1736,9 +1736,9 @@ window.PLANS=[
 "focus": "Ash Wednesday: \"Return to Me with all your heart, with fasting, weeping, and mourning.\"",
 "q": "What does returning to God look like for you as Lent begins?",
 "go": [
-"Jason Britt, Bethlehem Church",
-"Prone to Wander",
-"https://bethlehemdiscoverlife.podbean.com/e/prone-to-wander-same-god/"
+"David Platt",
+"The Role of Fasting (Joel 1:14)",
+"https://radical.net/podcasts/pray-the-word/the-role-of-fasting-joel-114/"
 ],
 "pass": [
 {
@@ -1917,9 +1917,9 @@ window.PLANS=[
 "focus": "The early church fasts and prays before sending missionaries and appointing leaders.",
 "q": "What decision should our group fast and pray over together?",
 "go": [
-"Spencer Haynes, Bethlehem Church",
-"Send Me",
-"https://bethlehemdiscoverlife.podbean.com/e/send-me-summer-at-bethlehem-june-7th-2026/"
+"David Platt",
+"Hunger for God (Ezra 8:21–23)",
+"https://radical.net/podcasts/pray-the-word/hunger-for-god-ezra-821-23/"
 ],
 "pass": [
 {
@@ -1965,9 +1965,9 @@ window.PLANS=[
 "focus": "Submit to God, draw near to Him, and He will draw near to you.",
 "q": "What will you keep practicing after these 15 days?",
 "go": [
-"Jason Britt, Bethlehem Church",
-"Starting Blocks or Finishing Line?",
-"https://bethlehemdiscoverlife.podbean.com/e/starting-blocks-or-finishing-line/"
+"Francis Chan",
+"How to Draw Near to a Holy God",
+"https://www.crazylove.org/messages/600"
 ],
 "pass": [
 {
