@@ -184,8 +184,35 @@ jun={"id":"2027-06","y":2027,"m":5,"title":"Wait on the Lord","theme":"Patience 
  ["Tim Keller","A Con Artist's Struggle","Jacob wrestles God until dawn and wins by losing.","https://gospelinlife.com/sermon/a-con-artists-struggle/"],
  ["Alistair Begg","Pitching Tents and Building Altars","Holding loosely to everything but God (Genesis 12).","https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"],
  ["Charles Stanley","When God Says Wait","What waiting on God's timing requires.","https://intouch.org/watch/sermons/when-god-says-wait-2"]]}
+jul={"id":"2027-07","y":2027,"m":6,"title":"Set Free","theme":"Freedom in Christ",
+"blurb":"Fifteen days on the freedom God gives: out of Egypt, out of sin, and into a life for Him.",
+"parts":[["Out of Egypt",[
+ ["I have heard their cry","Exodus 3:1–12","God sees His people's misery in Egypt, hears their cry, and sends Moses.","What cry of yours do you need to believe God has heard?",["Tim Mackie, BibleProject","Yahweh and the Exodus","https://bibleproject.com/podcasts/yahweh-and-exodus/"]],
+ ["The blood on the doorposts","Exodus 12:1–13","\"When I see the blood, I will pass over you.\" Freedom begins with a lamb.","What does it mean to you that your freedom was bought with blood?",["David Platt","A Redeeming Love (Exodus 12:13)","https://radical.net/podcasts/pray-the-word/a-redeeming-love-exodus-1213/"]],
+ ["Stand firm and see","Exodus 14:10–31","Trapped at the sea, Israel is told, \"The LORD will fight for you; you need only to be still.\"","Where do you need to stop striving and watch God fight for you?",["Tim Keller","The Great Escape","https://gospelinlife.com/sermon/the-great-escape/"]],
+ ["The song of the free","Exodus 15:1–18","On the far shore, Moses and Israel sing to the LORD who saved them.","What has God brought you through that deserves a song?",["Tim Mackie, BibleProject","Israel's Deliverance and the Song of the Sea","https://bibleproject.com/podcasts/israels-deliverance-and-song-sea/"]],
+ ["The year of Jubilee","Leviticus 25:8–17","Every fiftieth year, liberty is proclaimed, debts are cancelled, and people go home.","What debt or burden do you need to hear God cancel?",["David Platt","Freedom in Christ (Leviticus 25:8–12)","https://www.buzzsprout.com/112848/episodes/16580397-freedom-in-christ-leviticus-25-8-12"]]]],
+ ["Free from sin",[
+ ["Free indeed","John 8:31–36","\"Everyone who sins is a slave to sin... So if the Son sets you free, you will be free indeed.\"","What sin still acts like it owns you?",["John Piper","You Will Know the Truth and the Truth Will Set You Free","https://www.desiringgod.org/messages/you-will-know-the-truth-and-the-truth-will-set-you-free"]],
+ ["A new Master","Romans 6:15–23","We all serve something; set free from sin, we become slaves of righteousness.","Whose voice do you obey most quickly when no one is watching?",["Alistair Begg","The Paradox of Christian Freedom","https://www.truthforlife.org/resources/sermon/the-paradox-of-christian-freedom/"]],
+ ["Who will rescue me?","Romans 7:14–25; 8:1–2","Paul can't do the good he wants, but thanks be to God through Jesus: no condemnation.","Where do you feel the war inside you most, and how does Romans 8:1 answer it?",["R.C. Sproul","Law Cannot Save from Sin (Part 3)","https://learn.ligonier.org/sermons/law-cannot-save-sin-part-3"]],
+ ["No longer a slave","Galatians 4:1–7","God sent His Son to redeem us and His Spirit to make us sons and daughters.","Do you relate to God more like a slave or like His child?",["Tim Keller","The Experience of Adoption","https://gospelinlife.com/sermon/the-experience-of-adoption"]],
+ ["For freedom","Galatians 5:1–6","\"It is for freedom that Christ has set us free.\" Don't go back to the yoke of slavery.","What are you still trying to earn that Christ already gave you?",["Francis Chan","For Freedom Set Free","https://crazylove.podbean.com/e/for-freedom-set-free-francis-chan"]]]],
+ ["Free to live for Him",[
+ ["Not mastered by anything","1 Corinthians 6:12–20","\"Everything is permissible,\" but not everything is beneficial; you were bought at a price.","Is anything \"allowed\" in your life starting to master you?",[bc("Matt Piland"),"Freedom","https://bethlehemdiscoverlife.podbean.com/e/freedom-good-news-week-3-august-23rd-2026/"]],
+ ["The foolishness of the cross","1 Corinthians 1:18–31","God chose the weak and foolish things, so no one can boast except in the Lord.","What pressure to be impressive could the cross free you from?",[bc("Jason Britt"),"The Thing That Both Confronts and Frees Us","https://bethlehemdiscoverlife.podbean.com/e/the-thing-that-both-confronts-and-frees-us-good-news-week-1-august-9th-2026/"]],
+ ["Free, yet a servant to all","1 Corinthians 9:19–23","Free from all, Paul makes himself a servant to all to win as many as possible.","Who could you use your freedom to serve or reach this week?",[bc("Jason Britt"),"Free to Share, Not Forced to Share","https://bethlehemdiscoverlife.podbean.com/e/free-to-share-not-forced-to-share-small-god-syndrome/"]],
+ ["Out of darkness","1 Peter 2:9–12","Called out of darkness into His marvelous light, to live as free people among others.","How would your neighbors know you've been brought into the light?",["Alistair Begg","Believing, Belonging, Behaving","https://www.truthforlife.org/resources/sermon/believing-belonging-behaving/"]],
+ ["Where the Spirit is","2 Corinthians 3:12–18","Where the Spirit of the Lord is, there is freedom, and we are changed as we behold His glory.","What would it look like to spend more time simply looking at Jesus?",["John Piper","Summer Is for Seeing and Showing Christ","https://www.desiringgod.org/messages/summer-is-for-seeing-and-showing-christ"]]]]],
+"library":[
+ [bc("Matt Piland"),"Freedom","Gospel freedom versus doing whatever you want (1 Cor 6, Gal 5).","https://bethlehemdiscoverlife.podbean.com/e/freedom-good-news-week-3-august-23rd-2026/"],
+ [bc("Jason Britt"),"The Thing That Both Confronts and Frees Us","The cross frees us from having to be impressive.","https://bethlehemdiscoverlife.podbean.com/e/the-thing-that-both-confronts-and-frees-us-good-news-week-1-august-9th-2026/"],
+ [bc("Jason Britt"),"Who Does My Body Belong To?","Identity in Christ, boundaries, and lasting freedom from temptation.","https://bethlehemdiscoverlife.podbean.com/e/who-does-my-body-belong-to-good-news-week-4-august-30th-2026/"],
+ ["Francis Chan","For Freedom Set Free","Letting go of the pressure to earn God's acceptance.","https://crazylove.podbean.com/e/for-freedom-set-free-francis-chan"],
+ ["Tim Keller","The Experience of Adoption","From slaves to sons and daughters (Galatians 4).","https://gospelinlife.com/sermon/the-experience-of-adoption"],
+ ["John Piper","You Will Know the Truth and the Truth Will Set You Free","Only Jesus frees us from sin's grip (John 8).","https://www.desiringgod.org/messages/you-will-know-the-truth-and-the-truth-will-set-you-free"]]}
 plans=[]
-for P in (jan,feb,mar,apr,may,jun):
+for P in (jan,feb,mar,apr,may,jun,jul):
     days=[]
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})

@@ -6932,5 +6932,972 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-07",
+"y": 2027,
+"m": 6,
+"title": "Set Free",
+"theme": "Freedom in Christ",
+"blurb": "Fifteen days on the freedom God gives: out of Egypt, out of sin, and into a life for Him.",
+"library": [
+[
+"Matt Piland, Bethlehem Church",
+"Freedom",
+"Gospel freedom versus doing whatever you want (1 Cor 6, Gal 5).",
+"https://bethlehemdiscoverlife.podbean.com/e/freedom-good-news-week-3-august-23rd-2026/"
+],
+[
+"Jason Britt, Bethlehem Church",
+"The Thing That Both Confronts and Frees Us",
+"The cross frees us from having to be impressive.",
+"https://bethlehemdiscoverlife.podbean.com/e/the-thing-that-both-confronts-and-frees-us-good-news-week-1-august-9th-2026/"
+],
+[
+"Jason Britt, Bethlehem Church",
+"Who Does My Body Belong To?",
+"Identity in Christ, boundaries, and lasting freedom from temptation.",
+"https://bethlehemdiscoverlife.podbean.com/e/who-does-my-body-belong-to-good-news-week-4-august-30th-2026/"
+],
+[
+"Francis Chan",
+"For Freedom Set Free",
+"Letting go of the pressure to earn God's acceptance.",
+"https://crazylove.podbean.com/e/for-freedom-set-free-francis-chan"
+],
+[
+"Tim Keller",
+"The Experience of Adoption",
+"From slaves to sons and daughters (Galatians 4).",
+"https://gospelinlife.com/sermon/the-experience-of-adoption"
+],
+[
+"John Piper",
+"You Will Know the Truth and the Truth Will Set You Free",
+"Only Jesus frees us from sin's grip (John 8).",
+"https://www.desiringgod.org/messages/you-will-know-the-truth-and-the-truth-will-set-you-free"
+]
+],
+"parts": [
+"Out of Egypt",
+"Free from sin",
+"Free to live for Him"
+],
+"days": [
+{
+"part": 0,
+"title": "I have heard their cry",
+"ref": "Exodus 3:1–12",
+"focus": "God sees His people's misery in Egypt, hears their cry, and sends Moses.",
+"q": "What cry of yours do you need to believe God has heard?",
+"go": [
+"Tim Mackie, BibleProject",
+"Yahweh and the Exodus",
+"https://bibleproject.com/podcasts/yahweh-and-exodus/"
+],
+"pass": [
+{
+"h": "Exodus 3:1–12",
+"v": [
+[
+1,
+"Meanwhile, Moses was shepherding the flock of his father-in-law Jethro, the priest of Midian. He led the flock to the far side of the wilderness and came to Horeb, the mountain of God."
+],
+[
+2,
+"There the angel of the LORD appeared to him in a blazing fire from within a bush. Moses saw the bush ablaze with fire, but it was not consumed."
+],
+[
+3,
+"So Moses thought, “I must go over and see this marvelous sight. Why is the bush not burning up?”"
+],
+[
+4,
+"When the LORD saw that he had gone over to look, God called out to him from within the bush, “Moses, Moses!” “Here I am,” he answered."
+],
+[
+5,
+"“Do not come any closer,” God said. “Take off your sandals, for the place where you are standing is holy ground.”"
+],
+[
+6,
+"Then He said, “I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” At this, Moses hid his face, for he was afraid to look at God."
+],
+[
+7,
+"The LORD said, “I have indeed seen the affliction of My people in Egypt. I have heard them crying out because of their oppressors, and I am aware of their sufferings."
+],
+[
+8,
+"I have come down to rescue them from the hand of the Egyptians and to bring them up out of that land to a good and spacious land, a land flowing with milk and honey—the home of the Canaanites, Hittites, Amorites, Perizzites, Hivites, and Jebusites."
+],
+[
+9,
+"And now the cry of the Israelites has reached Me, and I have seen how severely the Egyptians are oppressing them."
+],
+[
+10,
+"Therefore, go! I am sending you to Pharaoh to bring My people the Israelites out of Egypt.”"
+],
+[
+11,
+"But Moses asked God, “Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?”"
+],
+[
+12,
+"“I will surely be with you,” God said, “and this will be the sign to you that I have sent you: When you have brought the people out of Egypt, all of you will worship God on this mountain.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The blood on the doorposts",
+"ref": "Exodus 12:1–13",
+"focus": "\"When I see the blood, I will pass over you.\" Freedom begins with a lamb.",
+"q": "What does it mean to you that your freedom was bought with blood?",
+"go": [
+"David Platt",
+"A Redeeming Love (Exodus 12:13)",
+"https://radical.net/podcasts/pray-the-word/a-redeeming-love-exodus-1213/"
+],
+"pass": [
+{
+"h": "Exodus 12:1–13",
+"v": [
+[
+1,
+"Now the LORD said to Moses and Aaron in the land of Egypt,"
+],
+[
+2,
+"“This month is the beginning of months for you; it shall be the first month of your year."
+],
+[
+3,
+"Tell the whole congregation of Israel that on the tenth day of this month each man must select a lamb for his family, one per household."
+],
+[
+4,
+"If the household is too small for a whole lamb, they are to share with the nearest neighbor based on the number of people, and apportion the lamb accordingly."
+],
+[
+5,
+"Your lamb must be an unblemished year-old male, and you may take it from the sheep or the goats."
+],
+[
+6,
+"You must keep it until the fourteenth day of the month, when the whole assembly of the congregation of Israel will slaughter the animals at twilight."
+],
+[
+7,
+"They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs."
+],
+[
+8,
+"They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs."
+],
+[
+9,
+"Do not eat any of the meat raw or cooked in boiling water, but only roasted over the fire—its head and legs and inner parts."
+],
+[
+10,
+"Do not leave any of it until morning; before the morning you must burn up any part that is left over."
+],
+[
+11,
+"This is how you are to eat it: You must be fully dressed for travel, with your sandals on your feet and your staff in your hand. You are to eat in haste; it is the LORD’s Passover."
+],
+[
+12,
+"On that night I will pass through the land of Egypt and strike down every firstborn male, both man and beast, and I will execute judgment against all the gods of Egypt. I am the LORD."
+],
+[
+13,
+"The blood on the houses where you are staying will be a sign; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Stand firm and see",
+"ref": "Exodus 14:10–31",
+"focus": "Trapped at the sea, Israel is told, \"The LORD will fight for you; you need only to be still.\"",
+"q": "Where do you need to stop striving and watch God fight for you?",
+"go": [
+"Tim Keller",
+"The Great Escape",
+"https://gospelinlife.com/sermon/the-great-escape/"
+],
+"pass": [
+{
+"h": "Exodus 14:10–31",
+"v": [
+[
+10,
+"As Pharaoh approached, the Israelites looked up and saw the Egyptians marching after them, and they were terrified and cried out to the LORD."
+],
+[
+11,
+"They said to Moses, “Was it because there were no graves in Egypt that you brought us into the wilderness to die? What have you done to us by bringing us out of Egypt?"
+],
+[
+12,
+"Did we not say to you in Egypt, ‘Leave us alone so that we may serve the Egyptians’? For it would have been better for us to serve the Egyptians than to die in the wilderness.”"
+],
+[
+13,
+"But Moses told the people, “Do not be afraid. Stand firm and you will see the LORD’s salvation, which He will accomplish for you today; for the Egyptians you see today, you will never see again."
+],
+[
+14,
+"The LORD will fight for you; you need only to be still.”"
+],
+[
+15,
+"Then the LORD said to Moses, “Why are you crying out to Me? Tell the Israelites to go forward."
+],
+[
+16,
+"And as for you, lift up your staff and stretch out your hand over the sea and divide it, so that the Israelites can go through the sea on dry ground."
+],
+[
+17,
+"And I will harden the hearts of the Egyptians so that they will go in after them. Then I will gain honor by means of Pharaoh and all his army and chariots and horsemen."
+],
+[
+18,
+"The Egyptians will know that I am the LORD when I am honored through Pharaoh, his chariots, and his horsemen.”"
+],
+[
+19,
+"And the angel of God, who had gone before the camp of Israel, withdrew and went behind them. The pillar of cloud also moved from before them and stood behind them,"
+],
+[
+20,
+"so that it came between the camps of Egypt and Israel. The cloud was there in the darkness, but it lit up the night. So all night long neither camp went near the other."
+],
+[
+21,
+"Then Moses stretched out his hand over the sea, and all that night the LORD drove back the sea with a strong east wind that turned it into dry land. So the waters were divided,"
+],
+[
+22,
+"and the Israelites went through the sea on dry ground, with walls of water on their right and on their left."
+],
+[
+23,
+"And the Egyptians chased after them—all Pharaoh’s horses, chariots, and horsemen—and followed them into the sea."
+],
+[
+24,
+"At morning watch, however, the LORD looked down on the army of the Egyptians from the pillar of fire and cloud, and He threw their camp into confusion."
+],
+[
+25,
+"He caused their chariot wheels to wobble, so that they had difficulty driving. “Let us flee from the Israelites,” said the Egyptians, “for the LORD is fighting for them against Egypt!”"
+],
+[
+26,
+"Then the LORD said to Moses, “Stretch out your hand over the sea, so that the waters may flow back over the Egyptians and their chariots and horsemen.”"
+],
+[
+27,
+"So Moses stretched out his hand over the sea, and at daybreak the sea returned to its normal state. As the Egyptians were retreating, the LORD swept them into the sea."
+],
+[
+28,
+"The waters flowed back and covered the chariots and horsemen—the entire army of Pharaoh that had chased the Israelites into the sea. Not one of them survived."
+],
+[
+29,
+"But the Israelites had walked through the sea on dry ground, with walls of water on their right and on their left."
+],
+[
+30,
+"That day the LORD saved Israel from the hand of the Egyptians, and Israel saw the Egyptians dead on the shore."
+],
+[
+31,
+"When Israel saw the great power that the LORD had exercised over the Egyptians, the people feared the LORD and believed in Him and in His servant Moses."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The song of the free",
+"ref": "Exodus 15:1–18",
+"focus": "On the far shore, Moses and Israel sing to the LORD who saved them.",
+"q": "What has God brought you through that deserves a song?",
+"go": [
+"Tim Mackie, BibleProject",
+"Israel's Deliverance and the Song of the Sea",
+"https://bibleproject.com/podcasts/israels-deliverance-and-song-sea/"
+],
+"pass": [
+{
+"h": "Exodus 15:1–18",
+"v": [
+[
+1,
+"Then Moses and the Israelites sang this song to the LORD: “I will sing to the LORD, for He is highly exalted. The horse and rider He has thrown into the sea."
+],
+[
+2,
+"The LORD is my strength and my song, and He has become my salvation. He is my God, and I will praise Him, my father’s God, and I will exalt Him."
+],
+[
+3,
+"The LORD is a warrior, the LORD is His name."
+],
+[
+4,
+"Pharaoh’s chariots and army He has cast into the sea; the finest of his officers are drowned in the Red Sea."
+],
+[
+5,
+"The depths have covered them; they sank there like a stone."
+],
+[
+6,
+"Your right hand, O LORD, is majestic in power; Your right hand, O LORD, has shattered the enemy."
+],
+[
+7,
+"You overthrew Your adversaries by Your great majesty. You unleashed Your burning wrath; it consumed them like stubble."
+],
+[
+8,
+"At the blast of Your nostrils the waters piled up; like a wall the currents stood firm; the depths congealed in the heart of the sea."
+],
+[
+9,
+"The enemy declared, ‘I will pursue, I will overtake. I will divide the spoils; I will gorge myself on them. I will draw my sword; my hand will destroy them.’"
+],
+[
+10,
+"But You blew with Your breath, and the sea covered them. They sank like lead in the mighty waters."
+],
+[
+11,
+"Who among the gods is like You, O LORD? Who is like You—majestic in holiness, revered with praises, performing wonders?"
+],
+[
+12,
+"You stretched out Your right hand, and the earth swallowed them up."
+],
+[
+13,
+"With loving devotion You will lead the people You have redeemed; with Your strength You will guide them to Your holy dwelling."
+],
+[
+14,
+"The nations will hear and tremble; anguish will grip the dwellers of Philistia."
+],
+[
+15,
+"Then the chiefs of Edom will be dismayed; trembling will seize the leaders of Moab; those who dwell in Canaan will melt away,"
+],
+[
+16,
+"and terror and dread will fall on them. By the power of Your arm they will be as still as a stone until Your people pass by, O LORD, until the people You have bought pass by."
+],
+[
+17,
+"You will bring them in and plant them on the mountain of Your inheritance—the place, O LORD, You have prepared for Your dwelling, the sanctuary, O Lord, Your hands have established."
+],
+[
+18,
+"The LORD will reign forever and ever!”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The year of Jubilee",
+"ref": "Leviticus 25:8–17",
+"focus": "Every fiftieth year, liberty is proclaimed, debts are cancelled, and people go home.",
+"q": "What debt or burden do you need to hear God cancel?",
+"go": [
+"David Platt",
+"Freedom in Christ (Leviticus 25:8–12)",
+"https://www.buzzsprout.com/112848/episodes/16580397-freedom-in-christ-leviticus-25-8-12"
+],
+"pass": [
+{
+"h": "Leviticus 25:8–17",
+"v": [
+[
+8,
+"And you shall count off seven Sabbaths of years—seven times seven years—so that the seven Sabbaths of years amount to forty-nine years."
+],
+[
+9,
+"Then you are to sound the horn far and wide on the tenth day of the seventh month, the Day of Atonement. You shall sound it throughout your land."
+],
+[
+10,
+"So you are to consecrate the fiftieth year and proclaim liberty in the land for all its inhabitants. It shall be your Jubilee, when each of you is to return to his property and to his clan."
+],
+[
+11,
+"The fiftieth year will be a Jubilee for you; you are not to sow the land or reap its aftergrowth or harvest the untended vines."
+],
+[
+12,
+"For it is a Jubilee; it shall be holy to you. You may eat only the crops taken directly from the field."
+],
+[
+13,
+"In this Year of Jubilee, each of you shall return to his own property."
+],
+[
+14,
+"If you make a sale to your neighbor or a purchase from him, you must not take advantage of each other."
+],
+[
+15,
+"You are to buy from your neighbor according to the number of years since the last Jubilee; he is to sell to you according to the number of harvest years remaining."
+],
+[
+16,
+"You shall increase the price in proportion to a greater number of years, or decrease it in proportion to a lesser number of years; for he is selling you a given number of harvests."
+],
+[
+17,
+"Do not take advantage of each other, but fear your God; for I am the LORD your God."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Free indeed",
+"ref": "John 8:31–36",
+"focus": "\"Everyone who sins is a slave to sin... So if the Son sets you free, you will be free indeed.\"",
+"q": "What sin still acts like it owns you?",
+"go": [
+"John Piper",
+"You Will Know the Truth and the Truth Will Set You Free",
+"https://www.desiringgod.org/messages/you-will-know-the-truth-and-the-truth-will-set-you-free"
+],
+"pass": [
+{
+"h": "John 8:31–36",
+"v": [
+[
+31,
+"So He said to the Jews who had believed Him, “If you continue in My word, you are truly My disciples."
+],
+[
+32,
+"Then you will know the truth, and the truth will set you free.”"
+],
+[
+33,
+"“We are Abraham’s descendants,” they answered. “We have never been slaves to anyone. How can You say we will be set free?”"
+],
+[
+34,
+"Jesus replied, “Truly, truly, I tell you, everyone who sins is a slave to sin."
+],
+[
+35,
+"A slave does not remain in the house forever, but a son remains forever."
+],
+[
+36,
+"So if the Son sets you free, you will be free indeed."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "A new Master",
+"ref": "Romans 6:15–23",
+"focus": "We all serve something; set free from sin, we become slaves of righteousness.",
+"q": "Whose voice do you obey most quickly when no one is watching?",
+"go": [
+"Alistair Begg",
+"The Paradox of Christian Freedom",
+"https://www.truthforlife.org/resources/sermon/the-paradox-of-christian-freedom/"
+],
+"pass": [
+{
+"h": "Romans 6:15–23",
+"v": [
+[
+15,
+"What then? Shall we sin because we are not under law, but under grace? Certainly not!"
+],
+[
+16,
+"Do you not know that when you offer yourselves as obedient slaves, you are slaves to the one you obey, whether you are slaves to sin leading to death, or to obedience leading to righteousness?"
+],
+[
+17,
+"But thanks be to God that, though you once were slaves to sin, you wholeheartedly obeyed the form of teaching to which you were committed."
+],
+[
+18,
+"You have been set free from sin and have become slaves to righteousness."
+],
+[
+19,
+"I am speaking in human terms because of the weakness of your flesh. Just as you used to offer the parts of your body in slavery to impurity and to escalating wickedness, so now offer them in slavery to righteousness leading to holiness."
+],
+[
+20,
+"For when you were slaves to sin, you were free of obligation to righteousness."
+],
+[
+21,
+"What fruit did you reap at that time from the things of which you are now ashamed? The outcome of those things is death."
+],
+[
+22,
+"But now that you have been set free from sin and have become slaves to God, the fruit you reap leads to holiness, and the outcome is eternal life."
+],
+[
+23,
+"For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Who will rescue me?",
+"ref": "Romans 7:14–25; 8:1–2",
+"focus": "Paul can't do the good he wants, but thanks be to God through Jesus: no condemnation.",
+"q": "Where do you feel the war inside you most, and how does Romans 8:1 answer it?",
+"go": [
+"R.C. Sproul",
+"Law Cannot Save from Sin (Part 3)",
+"https://learn.ligonier.org/sermons/law-cannot-save-sin-part-3"
+],
+"pass": [
+{
+"h": "Romans 7:14–25",
+"v": [
+[
+14,
+"We know that the law is spiritual; but I am unspiritual, sold as a slave to sin."
+],
+[
+15,
+"I do not understand what I do. For what I want to do, I do not do. But what I hate, I do."
+],
+[
+16,
+"And if I do what I do not want to do, I admit that the law is good."
+],
+[
+17,
+"In that case, it is no longer I who do it, but it is sin living in me that does it."
+],
+[
+18,
+"I know that nothing good lives in me, that is, in my flesh; for I have the desire to do what is good, but I cannot carry it out."
+],
+[
+19,
+"For I do not do the good I want to do. Instead, I keep on doing the evil I do not want to do."
+],
+[
+20,
+"And if I do what I do not want, it is no longer I who do it, but it is sin living in me that does it."
+],
+[
+21,
+"So this is the principle I have discovered: When I want to do good, evil is right there with me."
+],
+[
+22,
+"For in my inner being I delight in God’s law."
+],
+[
+23,
+"But I see another law at work in my body, warring against the law of my mind and holding me captive to the law of sin that dwells within me."
+],
+[
+24,
+"What a wretched man I am! Who will rescue me from this body of death?"
+],
+[
+25,
+"Thanks be to God, through Jesus Christ our Lord! So then, with my mind I serve the law of God, but with my flesh I serve the law of sin."
+]
+]
+},
+{
+"h": "Romans 8:1–2",
+"v": [
+[
+1,
+"Therefore, there is now no condemnation for those who are in Christ Jesus."
+],
+[
+2,
+"For in Christ Jesus the law of the Spirit of life set you free from the law of sin and death."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "No longer a slave",
+"ref": "Galatians 4:1–7",
+"focus": "God sent His Son to redeem us and His Spirit to make us sons and daughters.",
+"q": "Do you relate to God more like a slave or like His child?",
+"go": [
+"Tim Keller",
+"The Experience of Adoption",
+"https://gospelinlife.com/sermon/the-experience-of-adoption"
+],
+"pass": [
+{
+"h": "Galatians 4:1–7",
+"v": [
+[
+1,
+"What I am saying is that as long as the heir is a child, he is no different from a slave, although he is the owner of everything."
+],
+[
+2,
+"He is subject to guardians and trustees until the date set by his father."
+],
+[
+3,
+"So also, when we were children, we were enslaved under the basic principles of the world."
+],
+[
+4,
+"But when the time had fully come, God sent His Son, born of a woman, born under the law,"
+],
+[
+5,
+"to redeem those under the law, that we might receive our adoption as sons."
+],
+[
+6,
+"And because you are sons, God sent the Spirit of His Son into our hearts, crying out, “Abba, Father!”"
+],
+[
+7,
+"So you are no longer a slave, but a son; and since you are a son, you are also an heir through God."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "For freedom",
+"ref": "Galatians 5:1–6",
+"focus": "\"It is for freedom that Christ has set us free.\" Don't go back to the yoke of slavery.",
+"q": "What are you still trying to earn that Christ already gave you?",
+"go": [
+"Francis Chan",
+"For Freedom Set Free",
+"https://crazylove.podbean.com/e/for-freedom-set-free-francis-chan"
+],
+"pass": [
+{
+"h": "Galatians 5:1–6",
+"v": [
+[
+1,
+"It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery."
+],
+[
+2,
+"Take notice: I, Paul, tell you that if you let yourselves be circumcised, Christ will be of no value to you at all."
+],
+[
+3,
+"Again I testify to every man who gets himself circumcised that he is obligated to obey the whole law."
+],
+[
+4,
+"You who are trying to be justified by the law have been severed from Christ; you have fallen away from grace."
+],
+[
+5,
+"But by faith we eagerly await through the Spirit the hope of righteousness."
+],
+[
+6,
+"For in Christ Jesus neither circumcision nor uncircumcision has any value. What matters is faith expressing itself through love."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Not mastered by anything",
+"ref": "1 Corinthians 6:12–20",
+"focus": "\"Everything is permissible,\" but not everything is beneficial; you were bought at a price.",
+"q": "Is anything \"allowed\" in your life starting to master you?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Freedom",
+"https://bethlehemdiscoverlife.podbean.com/e/freedom-good-news-week-3-august-23rd-2026/"
+],
+"pass": [
+{
+"h": "1 Corinthians 6:12–20",
+"v": [
+[
+12,
+"“Everything is permissible for me,” but not everything is beneficial. “Everything is permissible for me,” but I will not be mastered by anything."
+],
+[
+13,
+"“Food for the stomach and the stomach for food,” but God will destroy them both. The body is not intended for sexual immorality, but for the Lord, and the Lord for the body."
+],
+[
+14,
+"By His power God raised the Lord from the dead, and He will raise us also."
+],
+[
+15,
+"Do you not know that your bodies are members of Christ? Shall I then take the members of Christ and unite them with a prostitute? Never!"
+],
+[
+16,
+"Or don’t you know that he who unites himself with a prostitute is one with her in body? For it is said, “The two will become one flesh.”"
+],
+[
+17,
+"But he who unites himself with the Lord is one with Him in spirit."
+],
+[
+18,
+"Flee from sexual immorality. Every other sin a man can commit is outside his body, but he who sins sexually sins against his own body."
+],
+[
+19,
+"Do you not know that your body is a temple of the Holy Spirit who is in you, whom you have received from God? You are not your own;"
+],
+[
+20,
+"you were bought at a price. Therefore glorify God with your body."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "The foolishness of the cross",
+"ref": "1 Corinthians 1:18–31",
+"focus": "God chose the weak and foolish things, so no one can boast except in the Lord.",
+"q": "What pressure to be impressive could the cross free you from?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"The Thing That Both Confronts and Frees Us",
+"https://bethlehemdiscoverlife.podbean.com/e/the-thing-that-both-confronts-and-frees-us-good-news-week-1-august-9th-2026/"
+],
+"pass": [
+{
+"h": "1 Corinthians 1:18–31",
+"v": [
+[
+18,
+"For the message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God."
+],
+[
+19,
+"For it is written: “I will destroy the wisdom of the wise; the intelligence of the intelligent I will frustrate.”"
+],
+[
+20,
+"Where is the wise man? Where is the scribe? Where is the philosopher of this age? Has not God made foolish the wisdom of the world?"
+],
+[
+21,
+"For since in the wisdom of God the world through its wisdom did not know Him, God was pleased through the foolishness of what was preached to save those who believe."
+],
+[
+22,
+"Jews demand signs and Greeks search for wisdom,"
+],
+[
+23,
+"but we preach Christ crucified, a stumbling block to Jews and foolishness to Gentiles,"
+],
+[
+24,
+"but to those who are called, both Jews and Greeks, Christ the power of God and the wisdom of God."
+],
+[
+25,
+"For the foolishness of God is wiser than man’s wisdom, and the weakness of God is stronger than man’s strength."
+],
+[
+26,
+"Brothers, consider the time of your calling: Not many of you were wise by human standards; not many were powerful; not many were of noble birth."
+],
+[
+27,
+"But God chose the foolish things of the world to shame the wise; God chose the weak things of the world to shame the strong."
+],
+[
+28,
+"He chose the lowly and despised things of the world, and the things that are not, to nullify the things that are,"
+],
+[
+29,
+"so that no one may boast in His presence."
+],
+[
+30,
+"It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption."
+],
+[
+31,
+"Therefore, as it is written: “Let him who boasts boast in the Lord.”"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Free, yet a servant to all",
+"ref": "1 Corinthians 9:19–23",
+"focus": "Free from all, Paul makes himself a servant to all to win as many as possible.",
+"q": "Who could you use your freedom to serve or reach this week?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Free to Share, Not Forced to Share",
+"https://bethlehemdiscoverlife.podbean.com/e/free-to-share-not-forced-to-share-small-god-syndrome/"
+],
+"pass": [
+{
+"h": "1 Corinthians 9:19–23",
+"v": [
+[
+19,
+"Though I am free of obligation to anyone, I make myself a slave to everyone, to win as many as possible."
+],
+[
+20,
+"To the Jews I became like a Jew, to win the Jews. To those under the law I became like one under the law (though I myself am not under the law), to win those under the law."
+],
+[
+21,
+"To those without the law I became like one without the law (though I am not outside the law of God but am under the law of Christ), to win those without the law."
+],
+[
+22,
+"To the weak I became weak, to win the weak. I have become all things to all people so that by all possible means I might save some."
+],
+[
+23,
+"I do all this for the sake of the gospel, so that I may share in its blessings."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Out of darkness",
+"ref": "1 Peter 2:9–12",
+"focus": "Called out of darkness into His marvelous light, to live as free people among others.",
+"q": "How would your neighbors know you've been brought into the light?",
+"go": [
+"Alistair Begg",
+"Believing, Belonging, Behaving",
+"https://www.truthforlife.org/resources/sermon/believing-belonging-behaving/"
+],
+"pass": [
+{
+"h": "1 Peter 2:9–12",
+"v": [
+[
+9,
+"But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of Him who called you out of darkness into His marvelous light."
+],
+[
+10,
+"Once you were not a people, but now you are the people of God; once you had not received mercy, but now you have received mercy."
+],
+[
+11,
+"Beloved, I urge you, as foreigners and exiles, to abstain from the desires of the flesh, which war against your soul."
+],
+[
+12,
+"Conduct yourselves with such honor among the Gentiles that, though they slander you as evildoers, they may see your good deeds and glorify God on the day He visits us."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Where the Spirit is",
+"ref": "2 Corinthians 3:12–18",
+"focus": "Where the Spirit of the Lord is, there is freedom, and we are changed as we behold His glory.",
+"q": "What would it look like to spend more time simply looking at Jesus?",
+"go": [
+"John Piper",
+"Summer Is for Seeing and Showing Christ",
+"https://www.desiringgod.org/messages/summer-is-for-seeing-and-showing-christ"
+],
+"pass": [
+{
+"h": "2 Corinthians 3:12–18",
+"v": [
+[
+12,
+"Therefore, since we have such a hope, we are very bold."
+],
+[
+13,
+"We are not like Moses, who would put a veil over his face to keep the Israelites from gazing at the end of what was fading away."
+],
+[
+14,
+"But their minds were closed. For to this day the same veil remains at the reading of the old covenant. It has not been lifted, because only in Christ can it be removed."
+],
+[
+15,
+"And even to this day when Moses is read, a veil covers their hearts."
+],
+[
+16,
+"But whenever anyone turns to the Lord, the veil is taken away."
+],
+[
+17,
+"Now the Lord is the Spirit, and where the Spirit of the Lord is, there is freedom."
+],
+[
+18,
+"And we, who with unveiled faces all reflect the glory of the Lord, are being transformed into His image with intensifying glory, which comes from the Lord, who is the Spirit."
+]
+]
+}
+]
+}
+]
 }
 ];
