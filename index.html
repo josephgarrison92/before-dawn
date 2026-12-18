@@ -113,12 +113,12 @@ a.tile:hover{border-color:var(--coral)}
     <p class="muted">Each month brings a new 15-day reading plan that we read together.</p>
     <ul class="muted">
       <li>Each day has a Bible passage, one question to think about, and a sermon or podcast if you want to go deeper.</li>
-      <li>Tap the check when you finish a day. Your group can see your progress by first name.</li>
-      <li>Each new month opens the day before it starts.</li>
+      <li>Tap the check when you finish a day. Your group can see your progress by name.</li>
+      <li>Read at your own pace. A new month opens the day before it starts.</li>
     </ul>
-    <p class="muted">What should the group call you?</p>
-    <label for="nm" class="muted">Your name</label>
-    <input id="nm" autocomplete="given-name" placeholder="First name" required>
+    <p class="muted">What name should the group see?</p>
+    <label for="nm" class="muted">First name and last initial</label>
+    <input id="nm" autocomplete="off" placeholder="Sarah K." required>
     <button type="submit">Start reading</button>
   </form>
 </div>
@@ -134,7 +134,6 @@ a.tile:hover{border-color:var(--coral)}
 const PLANS=window.PLANS||[];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
-const SHORT=MON.map(m=>m.slice(0,3));
 const KEY="beforeDawn.v1";
 let st={name:"",done:[],plan:""};
 try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
@@ -153,8 +152,8 @@ const plan=()=>openPlans().find(p=>p.id===st.plan)||autoPlan();
 const code=(p,n)=>(p.m+1)*100+n;
 const isDone=(p,n)=>st.done.includes(code(p,n));
 const countFor=(p,arr)=>arr.filter(v=>Math.floor(v/100)===p.m+1).length;
-const dateOf=(p,n)=>new Date(p.y,p.m,n).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"});
-const todayN=p=>{const t=today();return t.getFullYear()===p.y&&t.getMonth()===p.m&&t.getDate()<=15?t.getDate():0};
+// Plans are open-ended: no calendar dates. "Up next" is the first day not yet marked complete.
+const nextN=p=>{for(let n=1;n<=15;n++)if(!isDone(p,n))return n;return 0};
 const SB_URL="https://vhpuaaiuebgfqbnchfem.supabase.co",SB_KEY="sb_publishable_NUo2OMbYjWILmhJdMd7xiw_kPsKsh3Q";
 let sb=null,uid=null,group=null,groupErr=false;
 try{if(window.supabase)sb=window.supabase.createClient(SB_URL,SB_KEY)}catch(e){sb=null}
@@ -189,17 +188,17 @@ const sky=`<svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-
 const app=document.getElementById("app");
 const months=()=>PLANS.length>1?`<div class="months" role="tablist" aria-label="Monthly plans">${PLANS.map(p=>isOpen(p)?`<button role="tab" data-plan="${p.id}" aria-selected="${p.id===plan().id}" class="${p.id===plan().id?"on":""}">${MON[p.m]}</button>`:`<button class="locked" disabled aria-disabled="true">${MON[p.m]} · opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</button>`).join("")}</div>`:"";
 function planView(){
- const p=plan(),c=countFor(p,st.done),pct=Math.round(c/15*100),tn=todayN(p);
+ const p=plan(),c=countFor(p,st.done),pct=Math.round(c/15*100),tn=nextN(p);
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>${MON[p.m]} ${p.y} · ${esc(p.title)}${p.title.toLowerCase().includes(p.theme.toLowerCase())?"":": "+esc(p.theme)}</p></div></header>
  <div class="wrap"><div class="prog"><a class="back" href="#home">← All months</a><div class="progRow" style="margin-top:14px"><span><span class="big">${c}</span> <span class="muted">of 15 days read in ${MON[p.m]}</span></span><span class="muted">${st.name?"Hi, "+esc(st.name):""}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>
- ${p.parts.map((t,pi)=>`<section class="part"><h2>${esc(t)}</h2>${p.days.map((d,i)=>d.part!==pi?"":`<div class="day${i+1===tn?" today":""}"><span class="n">${i+1}</span><a class="t" href="#day-${i+1}"><b>${esc(d.title)}</b><span>${esc(d.ref)} · ${dateOf(p,i+1)}</span></a><button class="chk${isDone(p,i+1)?" on":""}" data-n="${i+1}" aria-pressed="${isDone(p,i+1)}" aria-label="Mark day ${i+1} complete">${check}</button></div>`).join("")}</section>`).join("")}
- <footer>Your progress saves on this phone and is shared with the group by first name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
+ ${p.parts.map((t,pi)=>`<section class="part"><h2>${esc(t)}</h2>${p.days.map((d,i)=>d.part!==pi?"":`<div class="day${i+1===tn?" today":""}"><span class="n">${i+1}</span><a class="t" href="#day-${i+1}"><b>${esc(d.title)}</b><span>${esc(d.ref)}${i+1===tn?" · Up next":""}</span></a><button class="chk${isDone(p,i+1)?" on":""}" data-n="${i+1}" aria-pressed="${isDone(p,i+1)}" aria-label="Mark day ${i+1} complete">${check}</button></div>`).join("")}</section>`).join("")}
+ <footer>Your progress saves on this phone and is shared with the group by name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 const TILE=[["#2b1a3f","#e8775a"],["#2f3a4f","#9aa6b8"],["#3b2a4a","#c98fb0"],["#1f4a3f","#e0c36a"],["#5a2e52","#f0a35e"],["#2d3f5c","#7cc0c9"]];
 function tile(p){
- const open=isOpen(p),c=countFor(p,st.done),col=TILE[p.m%TILE.length],tn=todayN(p);
- const inner=`<div class="tart" style="background:linear-gradient(160deg,${col[0]} 15%,${col[1]})"><span class="tm">${MON[p.m]}</span><span class="td">${SHORT[p.m]} 1–15</span></div>
+ const open=isOpen(p),c=countFor(p,st.done),col=TILE[p.m%TILE.length],tn=nextN(p);
+ const inner=`<div class="tart" style="background:linear-gradient(160deg,${col[0]} 15%,${col[1]})"><span class="tm">${MON[p.m]}</span><span class="td">15 days</span></div>
  <div class="tbody"><b>${esc(p.title)}</b><span class="muted">${esc(p.theme)}</span>
- ${open?`<div class="bar"><i style="width:${Math.round(c/15*100)}%"></i></div><span class="muted">${c} of 15 read${tn?` · Day ${tn} today`:""}</span>`:`<span class="lock">Opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`}</div>`;
+ ${open?`<div class="bar"><i style="width:${Math.round(c/15*100)}%"></i></div><span class="muted">${c} of 15 read${tn&&c?` · Up next: Day ${tn}`:c===15?" · Finished":""}</span>`:`<span class="lock">Opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`}</div>`;
  return open?`<a class="tile" href="#plan" data-plan="${p.id}">${inner}</a>`:`<div class="tile locked" aria-disabled="true">${inner}</div>`}
 const standalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 const isPhone=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
@@ -207,9 +206,9 @@ const installHint=()=>st.hideInstall||standalone()||!isPhone()?"":`<div class="h
 function about(){
  return `<div class="wrap about"><div class="top"><a class="back" href="#home">← All months</a></div>
  <h1 style="font-size:32px">How Before Dawn works</h1>
- <p>Each month brings a new 15-day reading plan, on days 1 to 15, that we read together.</p>
+ <p>Each month brings a new 15-day reading plan, that we read together at our own pace. There are no set dates, so start whenever the month opens.</p>
  <ul><li>Each day has the full Bible passage, a short focus, one question to think about, and a sermon or podcast if you want to go deeper.</li>
- <li>Tap the check when you finish a day. The Group tab shows everyone's progress by first name.</li>
+ <li>Tap the check when you finish a day. The Group tab shows everyone's progress by name.</li>
  <li>Each new month opens the day before it starts. The Go deeper tab has more sermons and podcasts for the month.</li></ul>
  <h2>Add it to your Home Screen</h2>
  <p><b>iPhone or iPad:</b></p>
@@ -223,11 +222,11 @@ function home(){
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>A new 15-day reading plan each month${st.name?" · Hi, "+esc(st.name):""}</p></div></header>
  <div class="wrap"><div class="prog">${installHint()}<div class="tiles">${PLANS.map(tile).join("")}</div></div>
  <p class="report"><a href="#about">How Before Dawn works</a></p>
- <footer>Your progress saves on this phone and is shared with the group by first name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
+ <footer>Your progress saves on this phone and is shared with the group by name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 function day(n){
  const p=plan(),d=p.days[n-1],g=d.go,on=isDone(p,n);
  return `<div class="wrap"><div class="top"><a class="back" href="#plan">← ${esc(p.title)}</a></div>
- <div class="dayHead"><p class="muted">${esc(p.title)} · Day ${n} of 15 · ${dateOf(p,n)}</p><h1>${esc(d.title)}</h1><div class="ref">${esc(d.ref)}</div></div>
+ <div class="dayHead"><p class="muted">${esc(p.title)} · Day ${n} of 15</p><h1>${esc(d.title)}</h1><div class="ref">${esc(d.ref)}</div></div>
  <p class="focus">${esc(d.focus)}</p>
  <div class="passage">${d.pass.map(s=>`<h3>${esc(s.h)}</h3><p>${s.v.map(v=>`<sup>${v[0]}</sup> ${esc(v[1])}`).join(" ")}</p>`).join("")}<small>Berean Standard Bible · <a href="${esvUrl(d.ref)}">Compare in the ESV on esv.org</a></small></div>
  <div class="box"><h3>Reflect</h3><p>${esc(d.q)}</p></div>
