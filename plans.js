@@ -1117,7 +1117,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Fifteen days of following Jesus into prayer is a strong start to the year. Keep going: pick a time and a place, and keep meeting with your Father there all year long."
 },
 {
 "id": "2027-02",
@@ -1997,7 +1998,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "You've practiced saying no to lesser things to make room for God. Carry that into Lent, and keep bringing Him empty hands for Him to fill."
 },
 {
 "id": "2027-03",
@@ -3282,7 +3284,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "You've walked with Jesus all the way to the cross. Carry that with you into Holy Week, and let Good Friday and Easter morning land fresh this year."
 },
 {
 "id": "2027-04",
@@ -4452,7 +4455,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "He is risen, and that changes every ordinary day. Go live like it: with hope, with courage, and with nothing left to fear."
 },
 {
 "id": "2027-05",
@@ -5631,7 +5635,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "The same Spirit who came at Pentecost lives in you. Keep listening for His lead, and step out when He nudges you."
 },
 {
 "id": "2027-06",
@@ -6931,7 +6936,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Noah, Abraham, Jacob and Joseph all learned that God's timing is never wasted. Whatever you're waiting on, keep trusting Him in the meantime."
 },
 {
 "id": "2027-07",
@@ -7922,7 +7928,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Christ set you free so you could live free. Don't go back to the old chains. Use your freedom to love and serve the people around you."
 },
 {
 "id": "2027-08",
@@ -8857,7 +8864,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "The battle is the Lord's, and He has given you His armor. Keep it on, stay alert in prayer, and keep standing firm."
 },
 {
 "id": "2027-09",
@@ -9714,7 +9722,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Your words carry real weight. Pick one person this week to encourage on purpose, and let your speech stay full of grace, seasoned with salt."
 },
 {
 "id": "2027-10",
@@ -10762,7 +10771,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Paul wrote to real churches and real friends, and he wrote for us too. Keep reading his letters, and keep running your race in grace and peace."
 },
 {
 "id": "2027-11",
@@ -11803,7 +11813,8 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Gratitude grows the more you practice it. Keep naming God's gifts out loud, and look for one way to be generous with what He has given you."
 },
 {
 "id": "2027-12",
@@ -12778,6 +12789,7 @@ window.PLANS=[
 }
 ]
 }
-]
+],
+"send": "Every promise God made finds its yes in Jesus. Carry that hope through Christmas and into the new year, because the King who came is coming again."
 }
 ];

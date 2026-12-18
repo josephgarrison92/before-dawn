@@ -22,6 +22,22 @@ def passage(ref):
     return segs
 B="Bethlehem Church"
 def bc(who): return f"{who}, {B}"
+# Shown in the "You finished!" note when a reader completes all 15 days.
+SEND={
+"2027-01":"Fifteen days of following Jesus into prayer is a strong start to the year. Keep going: pick a time and a place, and keep meeting with your Father there all year long.",
+"2027-02":"You've practiced saying no to lesser things to make room for God. Carry that into Lent, and keep bringing Him empty hands for Him to fill.",
+"2027-03":"You've walked with Jesus all the way to the cross. Carry that with you into Holy Week, and let Good Friday and Easter morning land fresh this year.",
+"2027-04":"He is risen, and that changes every ordinary day. Go live like it: with hope, with courage, and with nothing left to fear.",
+"2027-05":"The same Spirit who came at Pentecost lives in you. Keep listening for His lead, and step out when He nudges you.",
+"2027-06":"Noah, Abraham, Jacob and Joseph all learned that God's timing is never wasted. Whatever you're waiting on, keep trusting Him in the meantime.",
+"2027-07":"Christ set you free so you could live free. Don't go back to the old chains. Use your freedom to love and serve the people around you.",
+"2027-08":"The battle is the Lord's, and He has given you His armor. Keep it on, stay alert in prayer, and keep standing firm.",
+"2027-09":"Your words carry real weight. Pick one person this week to encourage on purpose, and let your speech stay full of grace, seasoned with salt.",
+"2027-10":"Paul wrote to real churches and real friends, and he wrote for us too. Keep reading his letters, and keep running your race in grace and peace.",
+"2027-11":"Gratitude grows the more you practice it. Keep naming God's gifts out loud, and look for one way to be generous with what He has given you.",
+"2027-12":"Every promise God made finds its yes in Jesus. Carry that hope through Christmas and into the new year, because the King who came is coming again.",
+}
+
 jan={"id":"2027-01","y":2027,"m":0,"title":"Opening 2027 in Prayer","theme":"Prayer",
 "blurb":"Fifteen days of following Jesus into prayer.",
 "parts":[["Jesus withdraws to pray",[
@@ -352,7 +368,7 @@ for P in (jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov,dec):
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})
     assert len(days)==15,(P["id"],len(days))
-    plans.append({k:P[k] for k in ("id","y","m","title","theme","blurb","library")}|{"parts":[p[0] for p in P["parts"]],"days":days})
+    plans.append({k:P[k] for k in ("id","y","m","title","theme","blurb","library")}|{"parts":[p[0] for p in P["parts"]],"days":days,"send":SEND[P["id"]]})
 js="/* Before Dawn reading plans. Scripture: Berean Standard Bible (public domain). */\nwindow.PLANS="+json.dumps(plans,ensure_ascii=False,indent=0).replace("</","<\\/")+";\n"
 open(out,"w",encoding="utf-8").write(js)
 print(sum(len(s["v"]) for p in plans for d in p["days"] for s in d["pass"]),"verses")

@@ -92,7 +92,7 @@ footer{margin-top:36px;font-size:13px;color:var(--soft)}
 .about h2{font-size:22px;margin:26px 0 6px}.about p{margin:6px 0}
 .report{text-align:center;margin-top:22px}
 .finished{background:linear-gradient(160deg,var(--plum),#7a3b5e);color:#fff;border-radius:16px;padding:18px;margin:16px 0}
-.finished h3{font-size:22px;margin-bottom:6px}.finished p{margin:0;opacity:.9}.finished a{color:var(--gold);font-weight:600}
+.finished h3{font-size:22px;margin-bottom:6px}.finished .nextUp{margin-top:10px;font-size:15px;opacity:.8}.finished p{margin:0;opacity:.9}.finished a{color:var(--gold);font-weight:600}
 .invite{width:100%;min-height:50px;border-radius:14px;border:0;background:var(--coral);color:#fff;font-weight:700;font-size:16px;margin:8px 0 18px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
 .tile{display:block;border-radius:18px;overflow:hidden;background:var(--card);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
@@ -194,7 +194,7 @@ function finishedNote(p){
  if(countFor(p,st.done)<15)return"";
  const nx=PLANS[PLANS.indexOf(p)+1];
  const next=!nx?"That's the last plan for now. Thank you for reading along this year.":isOpen(nx)?`${MON[nx.m]}'s plan, ${esc(nx.title)}, is open now. <a href="#plan" data-plan="${nx.id}">Start ${MON[nx.m]}</a>`:`${MON[nx.m]}'s plan, ${esc(nx.title)}, opens ${opensOn(nx).toLocaleDateString(undefined,{month:"long",day:"numeric"})}.`;
- return `<div class="finished" role="status"><h3>You finished ${MON[p.m]}!</h3><p>All 15 days of ${esc(p.title)} are done. ${next}</p></div>`}
+ return `<div class="finished" role="status"><h3>You finished ${MON[p.m]}!</h3><p>${esc(p.send||"All 15 days of "+p.title+" are done.")}</p><p class="nextUp">${next}</p></div>`}
 function planView(){
  const p=plan(),c=countFor(p,st.done),pct=Math.round(c/15*100),tn=nextN(p);
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>${MON[p.m]} ${p.y} · ${esc(p.title)}${p.title.toLowerCase().includes(p.theme.toLowerCase())?"":": "+esc(p.theme)}</p></div></header>
