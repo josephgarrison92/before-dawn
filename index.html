@@ -91,6 +91,9 @@ footer{margin-top:36px;font-size:13px;color:var(--soft)}
 .hint button{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:var(--soft);font-size:20px}
 .about h2{font-size:22px;margin:26px 0 6px}.about p{margin:6px 0}
 .report{text-align:center;margin-top:22px}
+.finished{background:linear-gradient(160deg,var(--plum),#7a3b5e);color:#fff;border-radius:16px;padding:18px;margin:16px 0}
+.finished h3{font-size:22px;margin-bottom:6px}.finished p{margin:0;opacity:.9}.finished a{color:var(--gold);font-weight:600}
+.invite{width:100%;min-height:50px;border-radius:14px;border:0;background:var(--coral);color:#fff;font-weight:700;font-size:16px;margin:8px 0 18px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
 .tile{display:block;border-radius:18px;overflow:hidden;background:var(--card);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
 .tart{height:110px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
@@ -187,10 +190,16 @@ const sky=`<svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-
 </svg>`;
 const app=document.getElementById("app");
 const months=()=>PLANS.length>1?`<div class="months" role="tablist" aria-label="Monthly plans">${PLANS.map(p=>isOpen(p)?`<button role="tab" data-plan="${p.id}" aria-selected="${p.id===plan().id}" class="${p.id===plan().id?"on":""}">${MON[p.m]}</button>`:`<button class="locked" disabled aria-disabled="true">${MON[p.m]} · opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</button>`).join("")}</div>`:"";
+function finishedNote(p){
+ if(countFor(p,st.done)<15)return"";
+ const nx=PLANS[PLANS.indexOf(p)+1];
+ const next=!nx?"That's the last plan for now. Thank you for reading along this year.":isOpen(nx)?`${MON[nx.m]}'s plan, ${esc(nx.title)}, is open now. <a href="#plan" data-plan="${nx.id}">Start ${MON[nx.m]}</a>`:`${MON[nx.m]}'s plan, ${esc(nx.title)}, opens ${opensOn(nx).toLocaleDateString(undefined,{month:"long",day:"numeric"})}.`;
+ return `<div class="finished" role="status"><h3>You finished ${MON[p.m]}!</h3><p>All 15 days of ${esc(p.title)} are done. ${next}</p></div>`}
 function planView(){
  const p=plan(),c=countFor(p,st.done),pct=Math.round(c/15*100),tn=nextN(p);
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>${MON[p.m]} ${p.y} · ${esc(p.title)}${p.title.toLowerCase().includes(p.theme.toLowerCase())?"":": "+esc(p.theme)}</p></div></header>
  <div class="wrap"><div class="prog"><a class="back" href="#home">← All months</a><div class="progRow" style="margin-top:14px"><span><span class="big">${c}</span> <span class="muted">of 15 days read in ${MON[p.m]}</span></span><span class="muted">${st.name?"Hi, "+esc(st.name):""}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>
+ ${finishedNote(p)}
  ${p.parts.map((t,pi)=>`<section class="part"><h2>${esc(t)}</h2>${p.days.map((d,i)=>d.part!==pi?"":`<div class="day${i+1===tn?" today":""}"><span class="n">${i+1}</span><a class="t" href="#day-${i+1}"><b>${esc(d.title)}</b><span>${esc(d.ref)}${i+1===tn?" · Up next":""}</span></a><button class="chk${isDone(p,i+1)?" on":""}" data-n="${i+1}" aria-pressed="${isDone(p,i+1)}" aria-label="Mark day ${i+1} complete">${check}</button></div>`).join("")}</section>`).join("")}
  <footer>Your progress saves on this phone and is shared with the group by name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 const TILE=[["#2b1a3f","#e8775a"],["#2f3a4f","#9aa6b8"],["#3b2a4a","#c98fb0"],["#1f4a3f","#e0c36a"],["#5a2e52","#f0a35e"],["#2d3f5c","#7cc0c9"]];
@@ -232,6 +241,7 @@ function day(n){
  <div class="box"><h3>Reflect</h3><p>${esc(d.q)}</p></div>
  ${g?`<a class="go" href="${esc(g[2])}">${play}<div><b>Go deeper: ${esc(g[1])}</b><span>${esc(g[0])}</span></div></a>`:""}
  <button class="done${on?" on":""}" data-n="${n}" id="doneBtn">${on?"Completed ✓ (tap to undo)":"Mark day "+n+" complete"}</button>
+ ${on?finishedNote(p):""}
  <div class="pn">${n>1?`<a href="#day-${n-1}">← Day ${n-1}</a>`:"<span></span>"}${n<15?`<a href="#day-${n+1}">Day ${n+1} →</a>`:"<span></span>"}</div>
  <p class="note report">Link not working or something looks off? Text Joey with the month and day.</p></div>`}
 function deeperView(){
@@ -241,6 +251,13 @@ function deeperView(){
  <p class="muted">Sermons and podcasts on ${esc(p.theme.toLowerCase())} for ${MON[p.m]}.</p>
  ${p.library.map(r=>`<a class="go lib" href="${esc(r[3])}">${play}<div><b>${esc(r[1])}</b><span>${esc(r[0])} · ${esc(r[2])}</span></div></a>`).join("")}
  <p class="note">Each day of the plan also has its own Go deeper link.</p></div>`}
+let shareMsg="";
+async function invite(){
+ const url=location.origin+location.pathname,text="I'm reading through Before Dawn, a free 15-day Bible reading plan each month. Read along with us:";
+ try{if(navigator.share){await navigator.share({title:"Before Dawn",text,url});return}
+  await navigator.clipboard.writeText(text+" "+url);shareMsg="Link copied. Paste it in a text to a friend."}
+ catch(e){if(e&&e.name==="AbortError")return;shareMsg="Share this link: "+url}
+ render()}
 const cols=["#d9573c","#7a3b5e","#c48a1e","#4b6fa8","#3e8a6e","#2b1a3f"];
 function groupView(){
  const p=plan();let all;
@@ -249,6 +266,7 @@ function groupView(){
  return `<div class="wrap"><div class="top"><h1 style="font-size:32px">Group progress</h1></div>
  ${months()}
  <p class="muted">${esc(p.title)}, ${MON[p.m]} ${p.y}.</p>
+ <button class="invite" id="invite">${shareMsg||"Invite a friend"}</button>
  ${all.map(m=>`<div class="member"><span class="av" style="background:${m[2]}">${esc(m[0][0])}</span><div><b>${esc(m[0])}</b><div class="bar"><i style="width:${Math.round(m[1]/15*100)}%"></i></div></div><span class="muted">${m[1]}/15</span></div>`).join("")}
  <p class="note">${group?`${all.length} ${all.length===1?"reader":"readers"} so far.`:groupErr?"Couldn't reach the group right now. Your own progress is still saved on this phone.":"Loading the group…"}</p></div>`}
 function render(){
@@ -260,6 +278,7 @@ function render(){
 }
 app.addEventListener("click",e=>{
  const pl=e.target.closest("[data-plan]");if(pl){st.plan=pl.dataset.plan===autoPlan().id?"":pl.dataset.plan;save();if(!pl.classList.contains("tile"))render();return}
+ if(e.target.closest("#invite")){invite();return}
  if(e.target.closest("#hideInstall")){st.hideInstall=true;save();render();return}
  const b=e.target.closest("[data-n]");if(b)toggle(+b.dataset.n)});
 document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render();sync()}});
