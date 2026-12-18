@@ -2038,10 +2038,10 @@ window.PLANS=[
 "https://gospelinlife.com/sermon/the-thirst-of-jesus/"
 ],
 [
-"Alistair Begg",
-"The Burial of Jesus",
-"Joseph of Arimathea steps out of hiding.",
-"https://www.truthforlife.org/resources/sermon/the-burial-of-jesus/"
+"Philip Anthony Mitchell",
+"The Message of the Cross (Matthew 27:45–56)",
+"Christ bears judgment for sin, the veil tears, and the work is finished.",
+"https://pocketcasts.com/podcast/2819-church/e221a990-ad8b-013d-1a6e-0acc26574db2/cross-to-commission-the-message-of-the-cross-matthew-2745-56-philip-anthony-mitchell/3ffb080e-a885-4582-9667-52821a3866a9"
 ]
 ],
 "parts": [
@@ -2124,9 +2124,9 @@ window.PLANS=[
 "focus": "Peter confesses Jesus as the Christ, and Jesus tells them the Christ must suffer.",
 "q": "If Jesus asked you today, \"Who do you say I am?\", what would your life answer?",
 "go": [
-"Alistair Begg",
-"Who Do You Say I Am?",
-"https://www.truthforlife.org/resources/sermon/who-do-you-say-i-am1/"
+"Bryce Crawford",
+"Luke Series Chapter 9 (EP 157)",
+"https://pocketcasts.com/podcast/the-bryce-crawford-podcast/18eef260-4a41-013b-f1a0-0acc26574db2/luke-series-chapter-9-ep-157/29d3cd94-46f9-4c0f-aa04-65a73885d812"
 ],
 "pass": [
 {
@@ -3299,10 +3299,10 @@ window.PLANS=[
 "https://bethlehemdiscoverlife.podbean.com/e/easter-2026/"
 ],
 [
-"Jason Britt, Bethlehem Church",
-"Why Doubt Isn't the Opposite of Faith",
-"Thomas, honest doubt, and deep roots.",
-"https://bethlehemdiscoverlife.podbean.com/e/why-doubt-isnt-the-opposite-of-faith-everyday-disciple/"
+"Philip Anthony Mitchell",
+"Alive in Christ (Ephesians 2:1–10)",
+"Dead in sin, made alive by grace.",
+"https://podcasts.apple.com/us/podcast/in-christ-alive-in-christ-ephesians-2-1-10-philip-anthony/id1788235375?i=1000800785277"
 ],
 [
 "Tim Keller",
@@ -3311,10 +3311,10 @@ window.PLANS=[
 "https://gospelinlife.com/sermon/he-walked-along-with-them/"
 ],
 [
-"Alistair Begg",
-"The Good News of the Resurrection",
-"Why the resurrection is at the center of the gospel (1 Cor 15).",
-"https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"
+"Charles Stanley",
+"The Message of the Resurrection",
+"What the empty tomb means for us (Luke 24).",
+"https://www.intouch.org/watch/sermons/the-message-of-the-resurrection"
 ],
 [
 "David Platt",
@@ -3737,9 +3737,9 @@ window.PLANS=[
 "focus": "Over breakfast on the shore, Jesus restores Peter three times.",
 "q": "Where do you need Jesus to restore you, not just forgive you?",
 "go": [
-"Alistair Begg",
-"Simon, Do You Love Me?",
-"https://www.truthforlife.org/resources/sermon/simon-do-you-love-me/"
+"Jason Britt, Bethlehem Church",
+"Why Failure Doesn't Have to Be Final",
+"https://bethlehemdiscoverlife.podbean.com/e/why-failure-doesn-t-have-to-be-final-everyday-disciple-week-1/"
 ],
 "pass": [
 {
@@ -4144,9 +4144,9 @@ window.PLANS=[
 "focus": "Death is swallowed up in victory, so stand firm; your labor in the Lord is not in vain.",
 "q": "What work feels pointless that the resurrection says isn't?",
 "go": [
-"Alistair Begg",
-"The Good News of the Resurrection",
-"https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"
+"Charles Stanley",
+"The Triumphant Message of the Resurrection",
+"https://www.intouch.org/watch/sermons/the-triumphant-message-of-the-resurrection"
 ],
 "pass": [
 {
@@ -4493,10 +4493,10 @@ window.PLANS=[
 "https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-1"
 ],
 [
-"Charles Stanley",
-"The Holy Spirit: Filling the Believer",
-"Being filled is ongoing surrender, not a one-time event.",
-"https://www.intouch.org/listen/radio/the-holy-spirit-filling-the-believer"
+"Philip Anthony Mitchell",
+"The Coming of the Spirit (Acts 2:1–13)",
+"Pentecost, and a church filled to make disciples.",
+"https://pocketcasts.com/podcast/2819-church/e221a990-ad8b-013d-1a6e-0acc26574db2/acts-i-ii-the-coming-of-the-spirit-acts-21-13-philip-anthony-mitchell/177dda77-6d4e-4d2a-8088-31b6499b4e01"
 ]
 ],
 "parts": [
@@ -5092,9 +5092,9 @@ window.PLANS=[
 "focus": "Threatened, the church prays for boldness, the place is shaken, and they are filled with the Spirit.",
 "q": "Where do you need to pray for boldness instead of safety?",
 "go": [
-"Alistair Begg",
-"A Timely Prayer",
-"https://www.truthforlife.org/resources/sermon/timely-prayer/"
+"Philip Anthony Mitchell",
+"Be a Witness (Acts 1:1–8)",
+"https://pocketcasts.com/podcast/2819-church/e221a990-ad8b-013d-1a6e-0acc26574db2/acts-i-ii-be-a-witness-acts-11-8-philip-anthony-mitchell/6e91702b-fa51-43fd-ae29-c9f49c93d00b"
 ],
 "pass": [
 {
@@ -5666,10 +5666,10 @@ window.PLANS=[
 "https://gospelinlife.com/sermon/a-con-artists-struggle/"
 ],
 [
-"Alistair Begg",
-"Pitching Tents and Building Altars",
-"Holding loosely to everything but God (Genesis 12).",
-"https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"
+"Tim Mackie, BibleProject",
+"Joseph the Exile",
+"Down into the pit, and God still with him (Genesis 37).",
+"https://bibleproject.com/podcasts/joseph-exile/"
 ],
 [
 "Charles Stanley",
@@ -5873,9 +5873,9 @@ window.PLANS=[
 "focus": "Abram leaves home at 75 with a promise and no map.",
 "q": "What step of obedience are you waiting to take until you see more?",
 "go": [
-"Alistair Begg",
-"Pitching Tents and Building Altars",
-"https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"
+"David Platt",
+"Walking by Faith (Genesis 12:1–3)",
+"https://radical.net/podcasts/pray-the-word/walking-by-faith-genesis-121-3/"
 ],
 "pass": [
 {
@@ -6651,9 +6651,9 @@ window.PLANS=[
 "focus": "Joseph helps the cupbearer, who promptly forgets him.",
 "q": "How do you keep serving when no one seems to remember you?",
 "go": [
-"Alistair Begg",
-"Lessons from the Dungeon, Part One",
-"https://www.truthforlife.org/resources/sermon/lessons-from-the-dungeon-pt-1/"
+"Tim Mackie, BibleProject",
+"Joseph the Suffering Servant",
+"https://bibleproject.com/podcasts/joseph-suffering-servant/"
 ],
 "pass": [
 {
