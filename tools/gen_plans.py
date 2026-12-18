@@ -103,8 +103,35 @@ mar={"id":"2027-03","y":2027,"m":2,"title":"The Road to the Cross","theme":"Jesu
  ["John Piper","Surely He Has Borne Our Griefs","Isaiah 53 and the substitute who died for us.","https://www.desiringgod.org/messages/surely-he-has-borne-our-griefs"],
  ["Tim Keller","The Thirst of Jesus","What the cross cost Jesus (John 19).","https://gospelinlife.com/sermon/the-thirst-of-jesus/"],
  ["Alistair Begg","The Burial of Jesus","Joseph of Arimathea steps out of hiding.","https://www.truthforlife.org/resources/sermon/the-burial-of-jesus/"]]}
+apr={"id":"2027-04","y":2027,"m":3,"title":"Alive","theme":"Resurrection Life",
+"blurb":"Fifteen days in the empty tomb, the risen Jesus, and what it means to live as resurrection people.",
+"parts":[["The empty tomb",[
+ ["He is not here","Luke 24:1–12","The women find the stone rolled away: \"Why do you look for the living among the dead?\"","Where are you still looking for life among dead things?",[bc("Jason Britt"),"The Questions the Resurrection Answers","https://bethlehemdiscoverlife.podbean.com/e/easter-2026/"]],
+ ["Called by name","John 20:1–18","Mary weeps at the tomb until the risen Jesus speaks her name.","What would change if you heard Jesus say your name today?",["Alistair Begg","Why Are You Weeping?","https://www.truthforlife.org/resources/sermon/easter-sunday-april-2025/"]],
+ ["The road to Emmaus","Luke 24:13–35","Jesus walks with two discouraged disciples and opens the Scriptures, and their hearts burn.","Where has Jesus been walking with you that you didn't recognize Him?",["Tim Keller","He Walked Along With Them","https://gospelinlife.com/sermon/he-walked-along-with-them/"]],
+ ["Peace be with you","Luke 24:36–49","Jesus stands among the frightened disciples, shows His hands and feet, and eats with them.","What fear do you need to bring to the risen Jesus?",["R.C. Sproul","Jesus Appears","https://learn.ligonier.org/sermons/jesus-appears-luke"]],
+ ["My Lord and my God","John 20:24–31","Thomas wants proof; Jesus meets him, and Thomas worships.","What doubt would you be willing to bring honestly to Jesus?",[bc("Jason Britt"),"Why Doubt Isn't the Opposite of Faith","https://bethlehemdiscoverlife.podbean.com/e/why-doubt-isnt-the-opposite-of-faith-everyday-disciple/"]]]],
+ ["He is risen indeed",[
+ ["Do you love Me?","John 21:1–19","Over breakfast on the shore, Jesus restores Peter three times.","Where do you need Jesus to restore you, not just forgive you?",["Alistair Begg","Simon, Do You Love Me?","https://www.truthforlife.org/resources/sermon/simon-do-you-love-me/"]],
+ ["Go and make disciples","Matthew 28:1–20","All authority is His, so go and make disciples, and He is with you always.","Who is one person you could help follow Jesus this year?",["David Platt","A Christ-Directed Mission","https://radical.net/message/a-christ-directed-mission/"]],
+ ["Taken up","Acts 1:1–11","Jesus promises the Spirit, sends His followers as witnesses, and ascends.","Where is God sending you to be a witness: home, work, or farther?",["David Platt","You Will Be My Witnesses (Acts 1:8)","https://www.buzzsprout.com/112848/episodes/548883-1-you-will-be-my-witnesses-acts-1-8"]],
+ ["Of first importance","1 Corinthians 15:1–11","Christ died for our sins, was buried, was raised, and appeared to hundreds.","If someone asked you why you believe Jesus rose, what would you say?",[bc("Jason Britt"),"The Center of Our Faith","https://bethlehemdiscoverlife.podbean.com/e/the-center-of-our-faith-coming-home/"]],
+ ["If Christ is not raised","1 Corinthians 15:12–28","Without the resurrection our faith is futile; but Christ has been raised, the firstfruits.","How does the resurrection change the way you face your hardest thing?",["David Platt","The Cross and Christian Resurrection","https://radical.net/message/the-cross-and-christian-resurrection/"]]]],
+ ["Living as resurrection people",[
+ ["Where is your sting?","1 Corinthians 15:50–58","Death is swallowed up in victory, so stand firm; your labor in the Lord is not in vain.","What work feels pointless that the resurrection says isn't?",["Alistair Begg","The Good News of the Resurrection","https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"]],
+ ["Dead to sin, alive to God","Romans 6:1–14","Buried with Christ in baptism and raised to walk in newness of life.","What old habit acts like it still owns you?",[bc("Jason Britt"),"Dead or Alive","https://bethlehemdiscoverlife.podbean.com/e/dead-or-alive-essentials-20/"]],
+ ["Set your minds above","Colossians 3:1–17","Raised with Christ, set your minds on things above and put on love.","What fills your mind most days, and what would \"things above\" look like instead?",["Francis Chan","What's Your Final Destination?","https://crazylove.podbean.com/e/what-s-your-final-destination-francis-chan"]],
+ ["The power of His resurrection","Philippians 3:7–14","Paul counts everything loss to know Christ and the power of His resurrection.","What are you holding onto that looks like loss next to knowing Christ?",["John Piper","That We Might Gain Christ","https://www.desiringgod.org/messages/that-we-might-gain-christ"]],
+ ["A living hope","1 Peter 1:3–9","Born again to a living hope through the resurrection, to an inheritance that can never fade.","Where do you need living hope this week?",["John Piper","Born Again to a Living Hope","https://www.desiringgod.org/messages/born-again-to-a-living-hope"]]]]],
+"library":[
+ [bc("Jason Britt"),"The Questions the Resurrection Answers","Easter 2026: living the resurrection, not just remembering it.","https://bethlehemdiscoverlife.podbean.com/e/easter-2026/"],
+ [bc("Jason Britt"),"Why Doubt Isn't the Opposite of Faith","Thomas, honest doubt, and deep roots.","https://bethlehemdiscoverlife.podbean.com/e/why-doubt-isnt-the-opposite-of-faith-everyday-disciple/"],
+ ["Tim Keller","He Walked Along With Them","Jesus on the Emmaus road (Luke 24).","https://gospelinlife.com/sermon/he-walked-along-with-them/"],
+ ["Alistair Begg","The Good News of the Resurrection","Why the resurrection is at the center of the gospel (1 Cor 15).","https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"],
+ ["David Platt","The Cross and Christian Resurrection","Living boldly because the resurrection is real.","https://radical.net/message/the-cross-and-christian-resurrection/"],
+ ["John Piper","Born Again to a Living Hope","The inheritance the resurrection secures (1 Peter 1).","https://www.desiringgod.org/messages/born-again-to-a-living-hope"]]}
 plans=[]
-for P in (jan,feb,mar):
+for P in (jan,feb,mar,apr):
     days=[]
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})

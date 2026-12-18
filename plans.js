@@ -3283,5 +3283,1175 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-04",
+"y": 2027,
+"m": 3,
+"title": "Alive",
+"theme": "Resurrection Life",
+"blurb": "Fifteen days in the empty tomb, the risen Jesus, and what it means to live as resurrection people.",
+"library": [
+[
+"Jason Britt, Bethlehem Church",
+"The Questions the Resurrection Answers",
+"Easter 2026: living the resurrection, not just remembering it.",
+"https://bethlehemdiscoverlife.podbean.com/e/easter-2026/"
+],
+[
+"Jason Britt, Bethlehem Church",
+"Why Doubt Isn't the Opposite of Faith",
+"Thomas, honest doubt, and deep roots.",
+"https://bethlehemdiscoverlife.podbean.com/e/why-doubt-isnt-the-opposite-of-faith-everyday-disciple/"
+],
+[
+"Tim Keller",
+"He Walked Along With Them",
+"Jesus on the Emmaus road (Luke 24).",
+"https://gospelinlife.com/sermon/he-walked-along-with-them/"
+],
+[
+"Alistair Begg",
+"The Good News of the Resurrection",
+"Why the resurrection is at the center of the gospel (1 Cor 15).",
+"https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"
+],
+[
+"David Platt",
+"The Cross and Christian Resurrection",
+"Living boldly because the resurrection is real.",
+"https://radical.net/message/the-cross-and-christian-resurrection/"
+],
+[
+"John Piper",
+"Born Again to a Living Hope",
+"The inheritance the resurrection secures (1 Peter 1).",
+"https://www.desiringgod.org/messages/born-again-to-a-living-hope"
+]
+],
+"parts": [
+"The empty tomb",
+"He is risen indeed",
+"Living as resurrection people"
+],
+"days": [
+{
+"part": 0,
+"title": "He is not here",
+"ref": "Luke 24:1–12",
+"focus": "The women find the stone rolled away: \"Why do you look for the living among the dead?\"",
+"q": "Where are you still looking for life among dead things?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"The Questions the Resurrection Answers",
+"https://bethlehemdiscoverlife.podbean.com/e/easter-2026/"
+],
+"pass": [
+{
+"h": "Luke 24:1–12",
+"v": [
+[
+1,
+"On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared."
+],
+[
+2,
+"They found the stone rolled away from the tomb,"
+],
+[
+3,
+"but when they entered, they did not find the body of the Lord Jesus."
+],
+[
+4,
+"While they were puzzling over this, suddenly two men in radiant apparel stood beside them."
+],
+[
+5,
+"As the women bowed their faces to the ground in terror, the two men asked them, “Why do you look for the living among the dead?"
+],
+[
+6,
+"He is not here; He has risen! Remember how He told you while He was still in Galilee:"
+],
+[
+7,
+"‘The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.’”"
+],
+[
+8,
+"Then they remembered His words."
+],
+[
+9,
+"And when they returned from the tomb, they reported all these things to the Eleven and to all the others."
+],
+[
+10,
+"It was Mary Magdalene, Joanna, Mary the mother of James, and the other women with them who told this to the apostles."
+],
+[
+11,
+"But their words seemed like nonsense to them, and they did not believe the women."
+],
+[
+12,
+"Peter, however, got up and ran to the tomb. And after bending down and seeing only the linen cloths, he went away, wondering to himself what had happened."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Called by name",
+"ref": "John 20:1–18",
+"focus": "Mary weeps at the tomb until the risen Jesus speaks her name.",
+"q": "What would change if you heard Jesus say your name today?",
+"go": [
+"Alistair Begg",
+"Why Are You Weeping?",
+"https://www.truthforlife.org/resources/sermon/easter-sunday-april-2025/"
+],
+"pass": [
+{
+"h": "John 20:1–18",
+"v": [
+[
+1,
+"Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance."
+],
+[
+2,
+"So she came running to Simon Peter and the other disciple, the one whom Jesus loved. “They have taken the Lord out of the tomb,” she said, “and we do not know where they have put Him!”"
+],
+[
+3,
+"Then Peter and the other disciple set out for the tomb."
+],
+[
+4,
+"The two were running together, but the other disciple outran Peter and reached the tomb first."
+],
+[
+5,
+"He bent down and looked in at the linen cloths lying there, but he did not go in."
+],
+[
+6,
+"Simon Peter arrived just after him. He entered the tomb and saw the linen cloths lying there."
+],
+[
+7,
+"The cloth that had been around Jesus’ head was rolled up, lying separate from the linen cloths."
+],
+[
+8,
+"Then the other disciple, who had reached the tomb first, also went in. And he saw and believed."
+],
+[
+9,
+"For they still did not understand from the Scripture that Jesus had to rise from the dead."
+],
+[
+10,
+"Then the disciples returned to their homes."
+],
+[
+11,
+"But Mary stood outside the tomb weeping. And as she wept, she bent down to look into the tomb,"
+],
+[
+12,
+"and she saw two angels in white sitting where the body of Jesus had lain, one at the head and the other at the feet."
+],
+[
+13,
+"“Woman, why are you weeping?” they asked. “Because they have taken my Lord away,” she said, “and I do not know where they have put Him.”"
+],
+[
+14,
+"When she had said this, she turned around and saw Jesus standing there. But she did not recognize that it was Jesus."
+],
+[
+15,
+"“Woman, why are you weeping?” Jesus asked. “Whom are you seeking?” Thinking He was the gardener, she said, “Sir, if you have carried Him off, tell me where you have put Him, and I will get Him.”"
+],
+[
+16,
+"Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!” (which means “Teacher”)."
+],
+[
+17,
+"“Do not cling to Me,” Jesus said, “for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’”"
+],
+[
+18,
+"Mary Magdalene went and announced to the disciples, “I have seen the Lord!” And she told them what He had said to her."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The road to Emmaus",
+"ref": "Luke 24:13–35",
+"focus": "Jesus walks with two discouraged disciples and opens the Scriptures, and their hearts burn.",
+"q": "Where has Jesus been walking with you that you didn't recognize Him?",
+"go": [
+"Tim Keller",
+"He Walked Along With Them",
+"https://gospelinlife.com/sermon/he-walked-along-with-them/"
+],
+"pass": [
+{
+"h": "Luke 24:13–35",
+"v": [
+[
+13,
+"That same day two of them were going to a village called Emmaus, about seven miles from Jerusalem."
+],
+[
+14,
+"They were talking with each other about everything that had happened."
+],
+[
+15,
+"And as they talked and deliberated, Jesus Himself came up and walked along with them."
+],
+[
+16,
+"But their eyes were kept from recognizing Him."
+],
+[
+17,
+"He asked them, “What are you discussing so intently as you walk along?” They stood still, with sadness on their faces."
+],
+[
+18,
+"One of them, named Cleopas, asked Him, “Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?”"
+],
+[
+19,
+"“What things?” He asked. “The events involving Jesus of Nazareth,” they answered. “This man was a prophet, powerful in speech and action before God and all the people."
+],
+[
+20,
+"Our chief priests and rulers delivered Him up to the sentence of death, and they crucified Him."
+],
+[
+21,
+"But we were hoping He was the One who would redeem Israel. And besides all this, it is the third day since these things took place."
+],
+[
+22,
+"Furthermore, some of our women astounded us. They were at the tomb early this morning,"
+],
+[
+23,
+"but they did not find His body. They came and told us they had seen a vision of angels, who said that Jesus was alive."
+],
+[
+24,
+"Then some of our companions went to the tomb and found it just as the women had described. But Him they did not see.”"
+],
+[
+25,
+"Then Jesus said to them, “O foolish ones, and slow of heart to believe all that the prophets have spoken!"
+],
+[
+26,
+"Was it not necessary for the Christ to suffer these things and then to enter His glory?”"
+],
+[
+27,
+"And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself."
+],
+[
+28,
+"As they approached the village where they were headed, He seemed to be going farther."
+],
+[
+29,
+"But they pleaded with Him, “Stay with us, for it is nearly evening and the day is almost over.” So He went in to stay with them."
+],
+[
+30,
+"While He was reclining at the table with them, He took bread, spoke a blessing and broke it, and gave it to them."
+],
+[
+31,
+"Then their eyes were opened and they recognized Jesus—and He disappeared from their sight."
+],
+[
+32,
+"They asked each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?”"
+],
+[
+33,
+"And they got up that very hour and returned to Jerusalem. There they found the Eleven and those with them, gathered together"
+],
+[
+34,
+"and saying, “The Lord has indeed risen and has appeared to Simon!”"
+],
+[
+35,
+"Then the two told what had happened on the road, and how they had recognized Jesus in the breaking of the bread."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Peace be with you",
+"ref": "Luke 24:36–49",
+"focus": "Jesus stands among the frightened disciples, shows His hands and feet, and eats with them.",
+"q": "What fear do you need to bring to the risen Jesus?",
+"go": [
+"R.C. Sproul",
+"Jesus Appears",
+"https://learn.ligonier.org/sermons/jesus-appears-luke"
+],
+"pass": [
+{
+"h": "Luke 24:36–49",
+"v": [
+[
+36,
+"While they were describing these events, Jesus Himself stood among them and said, “Peace be with you.”"
+],
+[
+37,
+"But they were startled and frightened, thinking they had seen a spirit."
+],
+[
+38,
+"“Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts?"
+],
+[
+39,
+"Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have flesh and bones, as you see I have.”"
+],
+[
+40,
+"And when He had said this, He showed them His hands and feet."
+],
+[
+41,
+"While they were still in disbelief because of their joy and amazement, He asked them, “Do you have anything here to eat?”"
+],
+[
+42,
+"So they gave Him a piece of broiled fish,"
+],
+[
+43,
+"and He took it and ate it in front of them."
+],
+[
+44,
+"Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.”"
+],
+[
+45,
+"Then He opened their minds to understand the Scriptures."
+],
+[
+46,
+"And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day,"
+],
+[
+47,
+"and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem."
+],
+[
+48,
+"You are witnesses of these things."
+],
+[
+49,
+"And behold, I am sending the promise of My Father upon you. But remain in the city until you have been clothed with power from on high.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "My Lord and my God",
+"ref": "John 20:24–31",
+"focus": "Thomas wants proof; Jesus meets him, and Thomas worships.",
+"q": "What doubt would you be willing to bring honestly to Jesus?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Why Doubt Isn't the Opposite of Faith",
+"https://bethlehemdiscoverlife.podbean.com/e/why-doubt-isnt-the-opposite-of-faith-everyday-disciple/"
+],
+"pass": [
+{
+"h": "John 20:24–31",
+"v": [
+[
+24,
+"Now Thomas called Didymus, one of the Twelve, was not with the disciples when Jesus came."
+],
+[
+25,
+"So the other disciples told him, “We have seen the Lord!” But he replied, “Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe.”"
+],
+[
+26,
+"Eight days later, His disciples were once again inside with the doors locked, and Thomas was with them. Jesus came and stood among them and said, “Peace be with you.”"
+],
+[
+27,
+"Then Jesus said to Thomas, “Put your finger here and look at My hands. Reach out your hand and put it into My side. Stop doubting and believe.”"
+],
+[
+28,
+"Thomas replied, “My Lord and my God!”"
+],
+[
+29,
+"Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.”"
+],
+[
+30,
+"Jesus performed many other signs in the presence of His disciples, which are not written in this book."
+],
+[
+31,
+"But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Do you love Me?",
+"ref": "John 21:1–19",
+"focus": "Over breakfast on the shore, Jesus restores Peter three times.",
+"q": "Where do you need Jesus to restore you, not just forgive you?",
+"go": [
+"Alistair Begg",
+"Simon, Do You Love Me?",
+"https://www.truthforlife.org/resources/sermon/simon-do-you-love-me/"
+],
+"pass": [
+{
+"h": "John 21:1–19",
+"v": [
+[
+1,
+"Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He made Himself known in this way:"
+],
+[
+2,
+"Simon Peter, Thomas called Didymus, Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together."
+],
+[
+3,
+"Simon Peter told them, “I am going fishing.” “We will go with you,” they said. So they went out and got into the boat, but caught nothing that night."
+],
+[
+4,
+"Early in the morning, Jesus stood on the shore, but the disciples did not recognize that it was Jesus."
+],
+[
+5,
+"So He called out to them, “Children, do you have any fish?” “No,” they answered."
+],
+[
+6,
+"He told them, “Cast the net on the right side of the boat, and you will find some.” So they cast it there, and they were unable to haul it in because of the great number of fish."
+],
+[
+7,
+"Then the disciple whom Jesus loved said to Peter, “It is the Lord!” As soon as Simon Peter heard that it was the Lord, he put on his outer garment (for he had removed it) and jumped into the sea."
+],
+[
+8,
+"The other disciples came ashore in the boat. They dragged in the net full of fish, for they were not far from land, only about a hundred yards."
+],
+[
+9,
+"When they landed, they saw a charcoal fire there with fish on it, and some bread."
+],
+[
+10,
+"Jesus told them, “Bring some of the fish you have just caught.”"
+],
+[
+11,
+"So Simon Peter went aboard and dragged the net ashore. It was full of large fish, 153, but even with so many, the net was not torn."
+],
+[
+12,
+"“Come, have breakfast,” Jesus said to them. None of the disciples dared to ask Him, “Who are You?” They knew it was the Lord."
+],
+[
+13,
+"Jesus came and took the bread and gave it to them, and He did the same with the fish."
+],
+[
+14,
+"This was now the third time that Jesus appeared to the disciples after He was raised from the dead."
+],
+[
+15,
+"When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do you love Me more than these?” “Yes, Lord,” he answered, “You know I love You.” Jesus replied, “Feed My lambs.”"
+],
+[
+16,
+"Jesus asked a second time, “Simon son of John, do you love Me?” “Yes, Lord,” he answered, “You know I love You.” Jesus told him, “Shepherd My sheep.”"
+],
+[
+17,
+"Jesus asked a third time, “Simon son of John, do you love Me?” Peter was deeply hurt that Jesus had asked him a third time, “Do you love Me?” “Lord, You know all things,” he replied. “You know I love You.” Jesus said to him, “Feed My sheep."
+],
+[
+18,
+"Truly, truly, I tell you, when you were young, you dressed yourself and walked where you wanted; but when you are old, you will stretch out your hands, and someone else will dress you and lead you where you do not want to go.”"
+],
+[
+19,
+"Jesus said this to indicate the kind of death by which Peter would glorify God. And after He had said this, He told him, “Follow Me.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Go and make disciples",
+"ref": "Matthew 28:1–20",
+"focus": "All authority is His, so go and make disciples, and He is with you always.",
+"q": "Who is one person you could help follow Jesus this year?",
+"go": [
+"David Platt",
+"A Christ-Directed Mission",
+"https://radical.net/message/a-christ-directed-mission/"
+],
+"pass": [
+{
+"h": "Matthew 28:1–20",
+"v": [
+[
+1,
+"After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the other Mary went to see the tomb."
+],
+[
+2,
+"Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it."
+],
+[
+3,
+"His appearance was like lightning, and his clothes were white as snow."
+],
+[
+4,
+"The guards trembled in fear of him and became like dead men."
+],
+[
+5,
+"But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus, who was crucified."
+],
+[
+6,
+"He is not here; He has risen, just as He said! Come, see the place where He lay."
+],
+[
+7,
+"Then go quickly and tell His disciples, ‘He has risen from the dead and is going ahead of you into Galilee. There you will see Him.’ See, I have told you.”"
+],
+[
+8,
+"So they hurried away from the tomb in fear and great joy, and ran to tell His disciples."
+],
+[
+9,
+"Suddenly Jesus met them and said, “Greetings!” They came to Him, grasped His feet, and worshiped Him."
+],
+[
+10,
+"“Do not be afraid,” said Jesus. “Go and tell My brothers to go to Galilee. There they will see Me.”"
+],
+[
+11,
+"While the women were on their way, some of the guards went into the city and reported to the chief priests all that had happened."
+],
+[
+12,
+"And after the chief priests had met with the elders and formed a plan, they gave the soldiers a large sum of money"
+],
+[
+13,
+"and instructed them: “You are to say, ‘His disciples came by night and stole Him away while we were asleep.’"
+],
+[
+14,
+"If this report reaches the governor, we will satisfy him and keep you out of trouble.”"
+],
+[
+15,
+"So the guards took the money and did as they were instructed. And this account has been circulated among the Jews to this very day."
+],
+[
+16,
+"Meanwhile, the eleven disciples went to Galilee, to the mountain Jesus had designated."
+],
+[
+17,
+"When they saw Him, they worshiped Him, but some doubted."
+],
+[
+18,
+"Then Jesus came to them and said, “All authority in heaven and on earth has been given to Me."
+],
+[
+19,
+"Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,"
+],
+[
+20,
+"and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Taken up",
+"ref": "Acts 1:1–11",
+"focus": "Jesus promises the Spirit, sends His followers as witnesses, and ascends.",
+"q": "Where is God sending you to be a witness: home, work, or farther?",
+"go": [
+"David Platt",
+"You Will Be My Witnesses (Acts 1:8)",
+"https://www.buzzsprout.com/112848/episodes/548883-1-you-will-be-my-witnesses-acts-1-8"
+],
+"pass": [
+{
+"h": "Acts 1:1–11",
+"v": [
+[
+1,
+"In my first book, O Theophilus, I wrote about all that Jesus began to do and to teach,"
+],
+[
+2,
+"until the day He was taken up to heaven, after giving instructions through the Holy Spirit to the apostles He had chosen."
+],
+[
+3,
+"After His suffering, He presented Himself to them with many convincing proofs that He was alive. He appeared to them over a span of forty days and spoke about the kingdom of God."
+],
+[
+4,
+"And while they were gathered together, He commanded them: “Do not leave Jerusalem, but wait for the gift the Father promised, which you have heard Me discuss."
+],
+[
+5,
+"For John baptized with water, but in a few days you will be baptized with the Holy Spirit.”"
+],
+[
+6,
+"So when they came together, they asked Him, “Lord, will You at this time restore the kingdom to Israel?”"
+],
+[
+7,
+"Jesus replied, “It is not for you to know times or seasons that the Father has fixed by His own authority."
+],
+[
+8,
+"But you will receive power when the Holy Spirit comes upon you, and you will be My witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.”"
+],
+[
+9,
+"After He had said this, they watched as He was taken up, and a cloud hid Him from their sight."
+],
+[
+10,
+"They were looking intently into the sky as He was going, when suddenly two men dressed in white stood beside them."
+],
+[
+11,
+"“Men of Galilee,” they said, “why do you stand here looking into the sky? This same Jesus, who has been taken from you into heaven, will come back in the same way you have seen Him go into heaven.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Of first importance",
+"ref": "1 Corinthians 15:1–11",
+"focus": "Christ died for our sins, was buried, was raised, and appeared to hundreds.",
+"q": "If someone asked you why you believe Jesus rose, what would you say?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"The Center of Our Faith",
+"https://bethlehemdiscoverlife.podbean.com/e/the-center-of-our-faith-coming-home/"
+],
+"pass": [
+{
+"h": "1 Corinthians 15:1–11",
+"v": [
+[
+1,
+"Now, brothers, I want to remind you of the gospel I preached to you, which you received, and in which you stand firm."
+],
+[
+2,
+"By this gospel you are saved, if you hold firmly to the word I preached to you. Otherwise, you have believed in vain."
+],
+[
+3,
+"For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures,"
+],
+[
+4,
+"that He was buried, that He was raised on the third day according to the Scriptures,"
+],
+[
+5,
+"and that He appeared to Cephas and then to the Twelve."
+],
+[
+6,
+"After that, He appeared to more than five hundred brothers at once, most of whom are still living, though some have fallen asleep."
+],
+[
+7,
+"Then He appeared to James, then to all the apostles."
+],
+[
+8,
+"And last of all He appeared to me also, as to one of untimely birth."
+],
+[
+9,
+"For I am the least of the apostles and am unworthy to be called an apostle, because I persecuted the church of God."
+],
+[
+10,
+"But by the grace of God I am what I am, and His grace to me was not in vain. No, I worked harder than all of them—yet not I, but the grace of God that was with me."
+],
+[
+11,
+"Whether, then, it was I or they, this is what we preach, and this is what you believed."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "If Christ is not raised",
+"ref": "1 Corinthians 15:12–28",
+"focus": "Without the resurrection our faith is futile; but Christ has been raised, the firstfruits.",
+"q": "How does the resurrection change the way you face your hardest thing?",
+"go": [
+"David Platt",
+"The Cross and Christian Resurrection",
+"https://radical.net/message/the-cross-and-christian-resurrection/"
+],
+"pass": [
+{
+"h": "1 Corinthians 15:12–28",
+"v": [
+[
+12,
+"But if it is preached that Christ has been raised from the dead, how can some of you say that there is no resurrection of the dead?"
+],
+[
+13,
+"If there is no resurrection of the dead, then not even Christ has been raised."
+],
+[
+14,
+"And if Christ has not been raised, our preaching is worthless, and so is your faith."
+],
+[
+15,
+"In that case, we are also exposed as false witnesses about God. For we have testified about God that He raised Christ from the dead, but He did not raise Him if in fact the dead are not raised."
+],
+[
+16,
+"For if the dead are not raised, then not even Christ has been raised."
+],
+[
+17,
+"And if Christ has not been raised, your faith is futile; you are still in your sins."
+],
+[
+18,
+"Then those also who have fallen asleep in Christ have perished."
+],
+[
+19,
+"If our hope in Christ is for this life alone, we are to be pitied more than all men."
+],
+[
+20,
+"But Christ has indeed been raised from the dead, the firstfruits of those who have fallen asleep."
+],
+[
+21,
+"For since death came through a man, the resurrection of the dead comes also through a man."
+],
+[
+22,
+"For as in Adam all die, so in Christ all will be made alive."
+],
+[
+23,
+"But each in his own turn: Christ the firstfruits; then at His coming, those who belong to Him."
+],
+[
+24,
+"Then the end will come, when He hands over the kingdom to God the Father after He has destroyed all dominion, authority, and power."
+],
+[
+25,
+"For He must reign until He has put all His enemies under His feet."
+],
+[
+26,
+"The last enemy to be destroyed is death."
+],
+[
+27,
+"For “God has put everything under His feet.” Now when it says that everything has been put under Him, this clearly does not include the One who put everything under Him."
+],
+[
+28,
+"And when all things have been subjected to Him, then the Son Himself will be made subject to Him who put all things under Him, so that God may be all in all."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Where is your sting?",
+"ref": "1 Corinthians 15:50–58",
+"focus": "Death is swallowed up in victory, so stand firm; your labor in the Lord is not in vain.",
+"q": "What work feels pointless that the resurrection says isn't?",
+"go": [
+"Alistair Begg",
+"The Good News of the Resurrection",
+"https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"
+],
+"pass": [
+{
+"h": "1 Corinthians 15:50–58",
+"v": [
+[
+50,
+"Now I declare to you, brothers, that flesh and blood cannot inherit the kingdom of God, nor does the perishable inherit the imperishable."
+],
+[
+51,
+"Listen, I tell you a mystery: We will not all sleep, but we will all be changed—"
+],
+[
+52,
+"in an instant, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, the dead will be raised imperishable, and we will be changed."
+],
+[
+53,
+"For the perishable must be clothed with the imperishable, and the mortal with immortality."
+],
+[
+54,
+"When the perishable has been clothed with the imperishable and the mortal with immortality, then the saying that is written will come to pass: “Death has been swallowed up in victory.”"
+],
+[
+55,
+"“Where, O Death, is your victory? Where, O Death, is your sting?”"
+],
+[
+56,
+"The sting of death is sin, and the power of sin is the law."
+],
+[
+57,
+"But thanks be to God, who gives us the victory through our Lord Jesus Christ!"
+],
+[
+58,
+"Therefore, my beloved brothers, be steadfast and immovable. Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Dead to sin, alive to God",
+"ref": "Romans 6:1–14",
+"focus": "Buried with Christ in baptism and raised to walk in newness of life.",
+"q": "What old habit acts like it still owns you?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Dead or Alive",
+"https://bethlehemdiscoverlife.podbean.com/e/dead-or-alive-essentials-20/"
+],
+"pass": [
+{
+"h": "Romans 6:1–14",
+"v": [
+[
+1,
+"What then shall we say? Shall we continue in sin so that grace may increase?"
+],
+[
+2,
+"Certainly not! How can we who died to sin live in it any longer?"
+],
+[
+3,
+"Or aren’t you aware that all of us who were baptized into Christ Jesus were baptized into His death?"
+],
+[
+4,
+"We were therefore buried with Him through baptism into death, in order that, just as Christ was raised from the dead through the glory of the Father, we too may walk in newness of life."
+],
+[
+5,
+"For if we have been united with Him like this in His death, we will certainly also be united with Him in His resurrection."
+],
+[
+6,
+"We know that our old self was crucified with Him so that the body of sin might be rendered powerless, that we should no longer be slaves to sin."
+],
+[
+7,
+"For anyone who has died has been freed from sin."
+],
+[
+8,
+"Now if we died with Christ, we believe that we will also live with Him."
+],
+[
+9,
+"For we know that since Christ was raised from the dead, He cannot die again; death no longer has dominion over Him."
+],
+[
+10,
+"The death He died, He died to sin once for all; but the life He lives, He lives to God."
+],
+[
+11,
+"So you too must count yourselves dead to sin, but alive to God in Christ Jesus."
+],
+[
+12,
+"Therefore do not let sin reign in your mortal body so that you obey its desires."
+],
+[
+13,
+"Do not present the parts of your body to sin as instruments of wickedness, but present yourselves to God as those who have been brought from death to life; and present the parts of your body to Him as instruments of righteousness."
+],
+[
+14,
+"For sin shall not be your master, because you are not under law, but under grace."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Set your minds above",
+"ref": "Colossians 3:1–17",
+"focus": "Raised with Christ, set your minds on things above and put on love.",
+"q": "What fills your mind most days, and what would \"things above\" look like instead?",
+"go": [
+"Francis Chan",
+"What's Your Final Destination?",
+"https://crazylove.podbean.com/e/what-s-your-final-destination-francis-chan"
+],
+"pass": [
+{
+"h": "Colossians 3:1–17",
+"v": [
+[
+1,
+"Therefore, since you have been raised with Christ, strive for the things above, where Christ is seated at the right hand of God."
+],
+[
+2,
+"Set your minds on things above, not on earthly things."
+],
+[
+3,
+"For you died, and your life is now hidden with Christ in God."
+],
+[
+4,
+"When Christ, who is your life, appears, then you also will appear with Him in glory."
+],
+[
+5,
+"Put to death, therefore, the components of your earthly nature: sexual immorality, impurity, lust, evil desires, and greed, which is idolatry."
+],
+[
+6,
+"Because of these, the wrath of God is coming on the sons of disobedience."
+],
+[
+7,
+"When you lived among them, you also used to walk in these ways."
+],
+[
+8,
+"But now you must put aside all such things as these: anger, rage, malice, slander, and filthy language from your lips."
+],
+[
+9,
+"Do not lie to one another, since you have taken off the old self with its practices,"
+],
+[
+10,
+"and have put on the new self, which is being renewed in knowledge in the image of its Creator."
+],
+[
+11,
+"Here there is no Greek or Jew, circumcised or uncircumcised, barbarian, Scythian, slave, or free, but Christ is all and is in all."
+],
+[
+12,
+"Therefore, as the elect of God, holy and beloved, clothe yourselves with hearts of compassion, kindness, humility, gentleness, and patience."
+],
+[
+13,
+"Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you."
+],
+[
+14,
+"And over all these virtues put on love, which is the bond of perfect unity."
+],
+[
+15,
+"Let the peace of Christ rule in your hearts, for to this you were called as members of one body. And be thankful."
+],
+[
+16,
+"Let the word of Christ richly dwell within you as you teach and admonish one another with all wisdom, and as you sing psalms, hymns, and spiritual songs with gratitude in your hearts to God."
+],
+[
+17,
+"And whatever you do, in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father through Him."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "The power of His resurrection",
+"ref": "Philippians 3:7–14",
+"focus": "Paul counts everything loss to know Christ and the power of His resurrection.",
+"q": "What are you holding onto that looks like loss next to knowing Christ?",
+"go": [
+"John Piper",
+"That We Might Gain Christ",
+"https://www.desiringgod.org/messages/that-we-might-gain-christ"
+],
+"pass": [
+{
+"h": "Philippians 3:7–14",
+"v": [
+[
+7,
+"But whatever was gain to me I count as loss for the sake of Christ."
+],
+[
+8,
+"More than that, I count all things as loss compared to the surpassing excellence of knowing Christ Jesus my Lord, for whom I have lost all things. I consider them rubbish, that I may gain Christ"
+],
+[
+9,
+"and be found in Him, not having my own righteousness from the law, but that which is through faith in Christ, the righteousness from God on the basis of faith."
+],
+[
+10,
+"I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death,"
+],
+[
+11,
+"and so, somehow, to attain to the resurrection from the dead."
+],
+[
+12,
+"Not that I have already obtained all this, or have already been made perfect, but I press on to take hold of that for which Christ Jesus took hold of me."
+],
+[
+13,
+"Brothers, I do not consider myself yet to have taken hold of it. But one thing I do: Forgetting what is behind and straining toward what is ahead,"
+],
+[
+14,
+"I press on toward the goal to win the prize of God’s heavenly calling in Christ Jesus."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "A living hope",
+"ref": "1 Peter 1:3–9",
+"focus": "Born again to a living hope through the resurrection, to an inheritance that can never fade.",
+"q": "Where do you need living hope this week?",
+"go": [
+"John Piper",
+"Born Again to a Living Hope",
+"https://www.desiringgod.org/messages/born-again-to-a-living-hope"
+],
+"pass": [
+{
+"h": "1 Peter 1:3–9",
+"v": [
+[
+3,
+"Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead,"
+],
+[
+4,
+"and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you,"
+],
+[
+5,
+"who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time."
+],
+[
+6,
+"In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials"
+],
+[
+7,
+"so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ."
+],
+[
+8,
+"Though you have not seen Him, you love Him; and though you do not see Him now, you believe in Him and rejoice with an inexpressible and glorious joy,"
+],
+[
+9,
+"now that you are receiving the goal of your faith, the salvation of your souls."
+]
+]
+}
+]
+}
+]
 }
 ];
