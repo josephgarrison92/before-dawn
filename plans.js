@@ -11075,9 +11075,9 @@ window.PLANS=[
 "focus": "Enter His gates with thanksgiving and His courts with praise.",
 "q": "How could you come into worship this Sunday already thankful?",
 "go": [
-"Jason Britt, Bethlehem Church",
-"More Than a Song",
-"https://bethlehemdiscoverlife.podbean.com/e/more-than-a-song-we-are-bethlehem/"
+"Alistair Begg",
+"Thanksgiving 101",
+"https://truthforlife.org/resources/sermon/thanksgiving-101"
 ],
 "pass": [
 {
@@ -11114,9 +11114,9 @@ window.PLANS=[
 "focus": "Give thanks to the LORD, for He is good. His loving devotion endures forever.",
 "q": "Write your own line: \"He ___, for His loving devotion endures forever.\"",
 "go": [
-"Alistair Begg",
-"Thanksgiving 101",
-"https://truthforlife.org/resources/sermon/thanksgiving-101"
+"Jason Britt, Bethlehem Church",
+"More Than a Song",
+"https://bethlehemdiscoverlife.podbean.com/e/more-than-a-song-we-are-bethlehem/"
 ],
 "pass": [
 {
@@ -11233,9 +11233,9 @@ window.PLANS=[
 "focus": "Rejoice at all times, pray without ceasing, give thanks in every circumstance.",
 "q": "What circumstance are you finding it hardest to give thanks in?",
 "go": [
-"John Piper",
-"Glorify God by Giving Thanks",
-"https://www.desiringgod.org/solid-joys/glorify-god-by-giving-thanks"
+"Charles Stanley",
+"Thanksgiving in the Midst of Adversity",
+"https://www.intouch.org/watch/sermons/thanksgiving-in-the-midst-of-adversity"
 ],
 "pass": [
 {
@@ -11363,9 +11363,9 @@ window.PLANS=[
 "focus": "Knowing the law was signed, Daniel still kneels three times a day, prays, and gives thanks.",
 "q": "Is your thankfulness a habit that would hold up under pressure?",
 "go": [
-"Charles Stanley",
-"Thanksgiving in the Midst of Adversity",
-"https://www.intouch.org/watch/sermons/thanksgiving-in-the-midst-of-adversity"
+"John Piper",
+"Glorify God by Giving Thanks",
+"https://www.desiringgod.org/solid-joys/glorify-god-by-giving-thanks"
 ],
 "pass": [
 {
