@@ -130,8 +130,35 @@ apr={"id":"2027-04","y":2027,"m":3,"title":"Alive","theme":"Resurrection Life",
  ["Alistair Begg","The Good News of the Resurrection","Why the resurrection is at the center of the gospel (1 Cor 15).","https://www.truthforlife.org/resources/sermon/the-good-news-of-the-resurrection/"],
  ["David Platt","The Cross and Christian Resurrection","Living boldly because the resurrection is real.","https://radical.net/message/the-cross-and-christian-resurrection/"],
  ["John Piper","Born Again to a Living Hope","The inheritance the resurrection secures (1 Peter 1).","https://www.desiringgod.org/messages/born-again-to-a-living-hope"]]}
+may={"id":"2027-05","y":2027,"m":4,"title":"Wind and Fire","theme":"The Holy Spirit",
+"blurb":"Fifteen days on the Holy Spirit, leading up to Pentecost on May 16.",
+"parts":[["Promised",[
+ ["Another Advocate","John 14:15–27","Jesus promises another Advocate (Helper), the Spirit of truth, who will be with us forever.","Do you think of the Holy Spirit as a Person who helps you, or as a force?",[bc("Jason Britt"),"Help, I Need Somebody","https://bethlehemdiscoverlife.podbean.com/e/help-i-need-somebody-familiar-stranger/"]],
+ ["Better that I go","John 16:5–15","It is for our good that Jesus goes, so the Spirit can come to convict and guide into truth.","Where do you need the Spirit to guide you into truth right now?",["Alistair Begg","The Work of the Holy Spirit","https://www.truthforlife.org/resources/sermon/work-holy-spirit-john/"]],
+ ["Breath on dry bones","Ezekiel 37:1–14","God breathes His Spirit into a valley of dry bones, and they live.","What feels like dry bones in your life that only God's breath can raise?",["Tim Mackie, BibleProject","The Spirit, Breath, and Wind Behind Everything","https://bibleproject.com/podcasts/the-spirit-breath-and-wind-behind-everything/"]],
+ ["On all people","Joel 2:21–32","God promises to pour out His Spirit on sons and daughters, young and old.","Who in your life do you need to believe God can pour His Spirit on?",["David Platt","Outpouring of the Spirit (Acts 2:5–11)","https://www.buzzsprout.com/112848/episodes/13227089-outpouring-of-the-spirit-acts-2-5-11"]],
+ ["Not by might","Zechariah 4:1–10","\"Not by might nor by power, but by My Spirit,\" says the LORD.","What are you trying to do by your own might that needs His Spirit?",["Francis Chan","A Person, Not a Power","https://crazylove.podbean.com/e/a-person-not-a-power-the-holy-spirit-series-pt-4-francis-chan"]]]],
+ ["Poured out",[
+ ["Wind and fire","Acts 2:1–13","At Pentecost, wind and tongues of fire, and the Spirit fills them all.","What would it look like for the Spirit to fill an ordinary day of yours?",[bc("Jason Britt"),"Spirit-Filled People","https://bethlehemdiscoverlife.podbean.com/e/spirit-filled-people-familiar-stranger/"]],
+ ["Cut to the heart","Acts 2:14–41","Peter preaches Jesus, the crowd is cut to the heart, and three thousand are baptized.","When was the last time God's Word cut you to the heart?",["David Platt","The Church: A World-Changing Movement","https://radical.net/podcasts/radical-podcast/the-church-a-world-changing-movement/"]],
+ ["Devoted together","Acts 2:42–47","The first believers devote themselves to teaching, fellowship, the breaking of bread, and prayer.","Which of these four does your life most need right now?",["Tim Keller","The First Church","https://gospelinlife.com/sermon/the-first-church/"]],
+ ["Grant us boldness","Acts 4:23–31","Threatened, the church prays for boldness, the place is shaken, and they are filled with the Spirit.","Where do you need to pray for boldness instead of safety?",["Alistair Begg","A Timely Prayer","https://www.truthforlife.org/resources/sermon/timely-prayer/"]],
+ ["For everyone","Acts 10:34–48","God shows no favoritism: the Spirit falls on Gentiles as Peter preaches.","Who have you quietly assumed is outside God's reach?",["R.C. Sproul","The Holy Spirit to the Gentiles","https://learn.ligonier.org/sermons/holy-spirit-gentiles"]]]],
+ ["Life in the Spirit",[
+ ["No condemnation","Romans 8:1–17","No condemnation in Christ; the Spirit gives life and cries \"Abba, Father\" in us.","Do you live more like an adopted child or a nervous servant?",[bc("Jason Britt"),"Till You Know","https://bethlehemdiscoverlife.podbean.com/e/till-you-know-familiar-stranger/"]],
+ ["Help in our weakness","Romans 8:18–30","When we don't know what to pray, the Spirit intercedes for us with groans too deep for words.","What do you not know how to pray about? Bring it anyway.",["John Piper","The Spirit Helps Us in Our Weakness, Part 1","https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-1"]],
+ ["One body, many gifts","1 Corinthians 12:4–27","The same Spirit gives different gifts for the common good of one body.","What gift has God given you for others, and are you using it?",["Charles Stanley","The Holy Spirit: The Giver of Gifts","https://www.intouch.org/watch/sermons/the-holy-spirit-the-giver-of-gifts"]],
+ ["Test the spirits","1 John 4:1–13","Not every spirit is from God; the Spirit of truth confesses Jesus and leads us to love.","What voice in your life needs testing against Jesus?",[bc("Jason Britt"),"Living in a World With More Than One Spirit","https://bethlehemdiscoverlife.podbean.com/e/living-in-a-world-with-more-than-one-spirit-familiar-stranger/"]],
+ ["Be filled","Ephesians 4:29–32; 5:15–21","Do not grieve the Spirit; be filled with the Spirit, singing and giving thanks.","What grieves the Spirit in you that you could lay down this week?",["Charles Stanley","The Holy Spirit: Filling the Believer","https://www.intouch.org/listen/radio/the-holy-spirit-filling-the-believer"]]]]],
+"library":[
+ [bc("Jason Britt"),"We Got It Good","The Spirit isn't optional: stop rowing and catch the wind.","https://bethlehemdiscoverlife.podbean.com/e/we-got-it-good-familiar-stranger/"],
+ [bc("Jason Britt"),"A \"Lack\" of Power","The Spirit heals our hurts so we can help heal others.","https://bethlehemdiscoverlife.podbean.com/e/a-lack-of-power-familiar-stranger/"],
+ ["Tim Mackie, BibleProject","The Spirit, Breath, and Wind Behind Everything","Spirit as God's breath and wind, from Genesis on.","https://bibleproject.com/podcasts/the-spirit-breath-and-wind-behind-everything/"],
+ ["Francis Chan","A Person, Not a Power","The Spirit is God to surrender to, not a force to use.","https://crazylove.podbean.com/e/a-person-not-a-power-the-holy-spirit-series-pt-4-francis-chan"],
+ ["John Piper","The Spirit Helps Us in Our Weakness, Part 1","The Spirit prays for us when we don't know how.","https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-1"],
+ ["Charles Stanley","The Holy Spirit: Filling the Believer","Being filled is ongoing surrender, not a one-time event.","https://www.intouch.org/listen/radio/the-holy-spirit-filling-the-believer"]]}
 plans=[]
-for P in (jan,feb,mar,apr):
+for P in (jan,feb,mar,apr,may):
     days=[]
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})

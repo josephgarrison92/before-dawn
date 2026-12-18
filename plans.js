@@ -4453,5 +4453,1184 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-05",
+"y": 2027,
+"m": 4,
+"title": "Wind and Fire",
+"theme": "The Holy Spirit",
+"blurb": "Fifteen days on the Holy Spirit, leading up to Pentecost on May 16.",
+"library": [
+[
+"Jason Britt, Bethlehem Church",
+"We Got It Good",
+"The Spirit isn't optional: stop rowing and catch the wind.",
+"https://bethlehemdiscoverlife.podbean.com/e/we-got-it-good-familiar-stranger/"
+],
+[
+"Jason Britt, Bethlehem Church",
+"A \"Lack\" of Power",
+"The Spirit heals our hurts so we can help heal others.",
+"https://bethlehemdiscoverlife.podbean.com/e/a-lack-of-power-familiar-stranger/"
+],
+[
+"Tim Mackie, BibleProject",
+"The Spirit, Breath, and Wind Behind Everything",
+"Spirit as God's breath and wind, from Genesis on.",
+"https://bibleproject.com/podcasts/the-spirit-breath-and-wind-behind-everything/"
+],
+[
+"Francis Chan",
+"A Person, Not a Power",
+"The Spirit is God to surrender to, not a force to use.",
+"https://crazylove.podbean.com/e/a-person-not-a-power-the-holy-spirit-series-pt-4-francis-chan"
+],
+[
+"John Piper",
+"The Spirit Helps Us in Our Weakness, Part 1",
+"The Spirit prays for us when we don't know how.",
+"https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-1"
+],
+[
+"Charles Stanley",
+"The Holy Spirit: Filling the Believer",
+"Being filled is ongoing surrender, not a one-time event.",
+"https://www.intouch.org/listen/radio/the-holy-spirit-filling-the-believer"
+]
+],
+"parts": [
+"Promised",
+"Poured out",
+"Life in the Spirit"
+],
+"days": [
+{
+"part": 0,
+"title": "Another Advocate",
+"ref": "John 14:15–27",
+"focus": "Jesus promises another Advocate (Helper), the Spirit of truth, who will be with us forever.",
+"q": "Do you think of the Holy Spirit as a Person who helps you, or as a force?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Help, I Need Somebody",
+"https://bethlehemdiscoverlife.podbean.com/e/help-i-need-somebody-familiar-stranger/"
+],
+"pass": [
+{
+"h": "John 14:15–27",
+"v": [
+[
+15,
+"If you love Me, you will keep My commandments."
+],
+[
+16,
+"And I will ask the Father, and He will give you another Advocate to be with you forever—"
+],
+[
+17,
+"the Spirit of truth. The world cannot receive Him, because it neither sees Him nor knows Him. But you do know Him, for He abides with you and will be in you."
+],
+[
+18,
+"I will not leave you as orphans; I will come to you."
+],
+[
+19,
+"In a little while the world will see Me no more, but you will see Me. Because I live, you also will live."
+],
+[
+20,
+"On that day you will know that I am in My Father, and you are in Me, and I am in you."
+],
+[
+21,
+"Whoever has My commandments and keeps them is the one who loves Me. The one who loves Me will be loved by My Father, and I will love him and reveal Myself to him.”"
+],
+[
+22,
+"Judas (not Iscariot) asked Him, “Lord, why are You going to reveal Yourself to us and not to the world?”"
+],
+[
+23,
+"Jesus replied, “If anyone loves Me, he will keep My word. My Father will love him, and We will come to him and make Our home with him."
+],
+[
+24,
+"Whoever does not love Me does not keep My words. The word that you hear is not My own, but it is from the Father who sent Me."
+],
+[
+25,
+"All this I have spoken to you while I am still with you."
+],
+[
+26,
+"But the Advocate, the Holy Spirit, whom the Father will send in My name, will teach you all things and will remind you of everything I have told you."
+],
+[
+27,
+"Peace I leave with you; My peace I give to you. I do not give to you as the world gives. Do not let your hearts be troubled; do not be afraid."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Better that I go",
+"ref": "John 16:5–15",
+"focus": "It is for our good that Jesus goes, so the Spirit can come to convict and guide into truth.",
+"q": "Where do you need the Spirit to guide you into truth right now?",
+"go": [
+"Alistair Begg",
+"The Work of the Holy Spirit",
+"https://www.truthforlife.org/resources/sermon/work-holy-spirit-john/"
+],
+"pass": [
+{
+"h": "John 16:5–15",
+"v": [
+[
+5,
+"Now, however, I am going to Him who sent Me; yet none of you asks Me, ‘Where are You going?’"
+],
+[
+6,
+"Instead, your hearts are filled with sorrow because I have told you these things."
+],
+[
+7,
+"But I tell you the truth, it is for your benefit that I am going away. Unless I go away, the Advocate will not come to you; but if I go, I will send Him to you."
+],
+[
+8,
+"And when He comes, He will convict the world in regard to sin and righteousness and judgment:"
+],
+[
+9,
+"in regard to sin, because they do not believe in Me;"
+],
+[
+10,
+"in regard to righteousness, because I am going to the Father and you will no longer see Me;"
+],
+[
+11,
+"and in regard to judgment, because the prince of this world has been condemned."
+],
+[
+12,
+"I still have much to tell you, but you cannot yet bear to hear it."
+],
+[
+13,
+"However, when the Spirit of truth comes, He will guide you into all truth. For He will not speak on His own, but He will speak what He hears, and He will declare to you what is to come."
+],
+[
+14,
+"He will glorify Me by taking from what is Mine and disclosing it to you."
+],
+[
+15,
+"Everything that belongs to the Father is Mine. That is why I said that the Spirit will take from what is Mine and disclose it to you."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Breath on dry bones",
+"ref": "Ezekiel 37:1–14",
+"focus": "God breathes His Spirit into a valley of dry bones, and they live.",
+"q": "What feels like dry bones in your life that only God's breath can raise?",
+"go": [
+"Tim Mackie, BibleProject",
+"The Spirit, Breath, and Wind Behind Everything",
+"https://bibleproject.com/podcasts/the-spirit-breath-and-wind-behind-everything/"
+],
+"pass": [
+{
+"h": "Ezekiel 37:1–14",
+"v": [
+[
+1,
+"The hand of the LORD was upon me, and He brought me out by His Spirit and set me down in the middle of the valley, and it was full of bones."
+],
+[
+2,
+"He led me all around among them, and I saw a great many bones on the floor of the valley, and indeed, they were very dry."
+],
+[
+3,
+"Then He asked me, “Son of man, can these bones come to life?” “O Lord GOD,” I replied, “only You know.”"
+],
+[
+4,
+"And He said to me, “Prophesy concerning these bones and tell them, ‘Dry bones, hear the word of the LORD!"
+],
+[
+5,
+"This is what the Lord GOD says to these bones: I will cause breath to enter you, and you will come to life."
+],
+[
+6,
+"I will attach tendons to you and make flesh grow upon you and cover you with skin. I will put breath within you so that you will come to life. Then you will know that I am the LORD.’”"
+],
+[
+7,
+"So I prophesied as I had been commanded. And as I prophesied, there was suddenly a noise, a rattling, and the bones came together, bone to bone."
+],
+[
+8,
+"As I looked on, tendons appeared on them, flesh grew, and skin covered them; but there was no breath in them."
+],
+[
+9,
+"Then He said to me, “Prophesy to the breath; prophesy, son of man, and tell the breath that this is what the Lord GOD says: Come from the four winds, O breath, and breathe into these slain, so that they may live!”"
+],
+[
+10,
+"So I prophesied as He had commanded me, and the breath entered them, and they came to life and stood on their feet—a vast army."
+],
+[
+11,
+"Then He said to me, “Son of man, these bones are the whole house of Israel. Look, they are saying, ‘Our bones are dried up, and our hope has perished; we are cut off.’"
+],
+[
+12,
+"Therefore prophesy and tell them that this is what the Lord GOD says: ‘O My people, I will open your graves and bring you up from them, and I will bring you back to the land of Israel."
+],
+[
+13,
+"Then you, My people, will know that I am the LORD, when I open your graves and bring you up from them."
+],
+[
+14,
+"I will put My Spirit in you and you will live, and I will settle you in your own land. Then you will know that I, the LORD, have spoken, and I will do it, declares the LORD.’”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "On all people",
+"ref": "Joel 2:21–32",
+"focus": "God promises to pour out His Spirit on sons and daughters, young and old.",
+"q": "Who in your life do you need to believe God can pour His Spirit on?",
+"go": [
+"David Platt",
+"Outpouring of the Spirit (Acts 2:5–11)",
+"https://www.buzzsprout.com/112848/episodes/13227089-outpouring-of-the-spirit-acts-2-5-11"
+],
+"pass": [
+{
+"h": "Joel 2:21–32",
+"v": [
+[
+21,
+"Do not be afraid, O land; rejoice and be glad, for the LORD has done great things."
+],
+[
+22,
+"Do not be afraid, O beasts of the field, for the open pastures have turned green, the trees bear their fruit, and the fig tree and vine yield their best."
+],
+[
+23,
+"Be glad, O children of Zion, and rejoice in the LORD your God, for He has given you the autumn rains for your vindication. He sends you showers, both autumn and spring rains, as before."
+],
+[
+24,
+"The threshing floors will be full of grain, and the vats will overflow with new wine and oil."
+],
+[
+25,
+"I will repay you for the years eaten by locusts—the swarming locust, the young locust, the destroying locust, and the devouring locust—My great army that I sent against you."
+],
+[
+26,
+"You will have plenty to eat, until you are satisfied. You will praise the name of the LORD your God, who has worked wonders for you. My people will never again be put to shame."
+],
+[
+27,
+"Then you will know that I am present in Israel and that I am the LORD your God, and there is no other. My people will never again be put to shame."
+],
+[
+28,
+"And afterward, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your old men will dream dreams, your young men will see visions."
+],
+[
+29,
+"Even on My menservants and maidservants, I will pour out My Spirit in those days."
+],
+[
+30,
+"I will show wonders in the heavens and on the earth, blood and fire and columns of smoke."
+],
+[
+31,
+"The sun will be turned to darkness and the moon to blood before the coming of the great and awesome Day of the LORD."
+],
+[
+32,
+"And everyone who calls on the name of the LORD will be saved; for on Mount Zion and in Jerusalem there will be deliverance, as the LORD has promised, among the remnant called by the LORD."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Not by might",
+"ref": "Zechariah 4:1–10",
+"focus": "\"Not by might nor by power, but by My Spirit,\" says the LORD.",
+"q": "What are you trying to do by your own might that needs His Spirit?",
+"go": [
+"Francis Chan",
+"A Person, Not a Power",
+"https://crazylove.podbean.com/e/a-person-not-a-power-the-holy-spirit-series-pt-4-francis-chan"
+],
+"pass": [
+{
+"h": "Zechariah 4:1–10",
+"v": [
+[
+1,
+"Then the angel who was speaking with me returned and woke me, as a man is awakened from his sleep."
+],
+[
+2,
+"“What do you see?” he asked. “I see a solid gold lampstand,” I replied, “with a bowl at the top and seven lamps on it, with seven spouts to the lamps."
+],
+[
+3,
+"There are also two olive trees beside it, one on the right side of the bowl and the other on its left.”"
+],
+[
+4,
+"“What are these, my lord?” I asked the angel who was speaking with me."
+],
+[
+5,
+"“Do you not know what they are?” replied the angel. “No, my lord,” I answered."
+],
+[
+6,
+"So he said to me, “This is the word of the LORD to Zerubbabel: Not by might nor by power, but by My Spirit, says the LORD of Hosts."
+],
+[
+7,
+"What are you, O great mountain? Before Zerubbabel you will become a plain. Then he will bring forth the capstone accompanied by shouts of ‘Grace, grace to it!’”"
+],
+[
+8,
+"Then the word of the LORD came to me, saying,"
+],
+[
+9,
+"“The hands of Zerubbabel have laid the foundation of this house, and his hands will complete it. Then you will know that the LORD of Hosts has sent me to you."
+],
+[
+10,
+"For who has despised the day of small things? But these seven eyes of the LORD, which scan the whole earth, will rejoice when they see the plumb line in the hand of Zerubbabel.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Wind and fire",
+"ref": "Acts 2:1–13",
+"focus": "At Pentecost, wind and tongues of fire, and the Spirit fills them all.",
+"q": "What would it look like for the Spirit to fill an ordinary day of yours?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Spirit-Filled People",
+"https://bethlehemdiscoverlife.podbean.com/e/spirit-filled-people-familiar-stranger/"
+],
+"pass": [
+{
+"h": "Acts 2:1–13",
+"v": [
+[
+1,
+"When the day of Pentecost came, they were all together in one place."
+],
+[
+2,
+"Suddenly a sound like a mighty rushing wind came from heaven and filled the whole house where they were sitting."
+],
+[
+3,
+"They saw tongues like flames of fire that separated and came to rest on each of them."
+],
+[
+4,
+"And they were all filled with the Holy Spirit and began to speak in other tongues as the Spirit enabled them."
+],
+[
+5,
+"Now there were dwelling in Jerusalem God-fearing Jews from every nation under heaven."
+],
+[
+6,
+"And when this sound rang out, a crowd came together in bewilderment, because each one heard them speaking his own language."
+],
+[
+7,
+"Astounded and amazed, they asked, “Are not all these who are speaking Galileans?"
+],
+[
+8,
+"How is it then that each of us hears them in his own native language?"
+],
+[
+9,
+"Parthians, Medes, and Elamites; residents of Mesopotamia, Judea and Cappadocia, Pontus and Asia,"
+],
+[
+10,
+"Phrygia and Pamphylia, Egypt and the parts of Libya near Cyrene; visitors from Rome,"
+],
+[
+11,
+"both Jews and converts to Judaism; Cretans and Arabs—we hear them declaring the wonders of God in our own tongues!”"
+],
+[
+12,
+"Astounded and perplexed, they asked one another, “What does this mean?”"
+],
+[
+13,
+"But others mocked them and said, “They are drunk on new wine!”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Cut to the heart",
+"ref": "Acts 2:14–41",
+"focus": "Peter preaches Jesus, the crowd is cut to the heart, and three thousand are baptized.",
+"q": "When was the last time God's Word cut you to the heart?",
+"go": [
+"David Platt",
+"The Church: A World-Changing Movement",
+"https://radical.net/podcasts/radical-podcast/the-church-a-world-changing-movement/"
+],
+"pass": [
+{
+"h": "Acts 2:14–41",
+"v": [
+[
+14,
+"Then Peter stood up with the Eleven, lifted up his voice, and addressed the crowd: “Men of Judea and all who dwell in Jerusalem, let this be known to you, and listen carefully to my words."
+],
+[
+15,
+"These men are not drunk, as you suppose. It is only the third hour of the day!"
+],
+[
+16,
+"No, this is what was spoken by the prophet Joel:"
+],
+[
+17,
+"‘In the last days, God says, I will pour out My Spirit on all people. Your sons and daughters will prophesy, your young men will see visions, your old men will dream dreams."
+],
+[
+18,
+"Even on My menservants and maidservants I will pour out My Spirit in those days, and they will prophesy."
+],
+[
+19,
+"I will show wonders in the heavens above and signs on the earth below, blood and fire and billows of smoke."
+],
+[
+20,
+"The sun will be turned to darkness, and the moon to blood, before the coming of the great and glorious Day of the Lord."
+],
+[
+21,
+"And everyone who calls on the name of the Lord will be saved.’"
+],
+[
+22,
+"Men of Israel, listen to this message: Jesus of Nazareth was a man certified by God to you by miracles, wonders, and signs, which God did among you through Him, as you yourselves know."
+],
+[
+23,
+"He was delivered up by God’s set plan and foreknowledge, and you, by the hands of the lawless, put Him to death by nailing Him to the cross."
+],
+[
+24,
+"But God raised Him from the dead, releasing Him from the agony of death, because it was impossible for death to keep Him in its grip."
+],
+[
+25,
+"David says about Him: ‘I saw the Lord always before me; because He is at my right hand, I will not be shaken."
+],
+[
+26,
+"Therefore my heart is glad and my tongue rejoices; my body also will dwell in hope,"
+],
+[
+27,
+"because You will not abandon my soul to Hades, nor will You let Your Holy One see decay."
+],
+[
+28,
+"You have made known to me the paths of life; You will fill me with joy in Your presence.’"
+],
+[
+29,
+"Brothers, I can tell you with confidence that the patriarch David died and was buried, and his tomb is with us to this day."
+],
+[
+30,
+"But he was a prophet and knew that God had promised him on oath that He would place one of his descendants on his throne."
+],
+[
+31,
+"Foreseeing this, David spoke about the resurrection of the Christ, that He was not abandoned to Hades, nor did His body see decay."
+],
+[
+32,
+"God has raised this Jesus to life, to which we are all witnesses."
+],
+[
+33,
+"Exalted, then, to the right hand of God, He has received from the Father the promised Holy Spirit and has poured out what you now see and hear."
+],
+[
+34,
+"For David did not ascend into heaven, but he himself says: ‘The Lord said to my Lord, “Sit at My right hand"
+],
+[
+35,
+"until I make Your enemies a footstool for Your feet.”’"
+],
+[
+36,
+"Therefore let all Israel know with certainty that God has made this Jesus, whom you crucified, both Lord and Christ!”"
+],
+[
+37,
+"When the people heard this, they were cut to the heart and asked Peter and the other apostles, “Brothers, what shall we do?”"
+],
+[
+38,
+"Peter replied, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins, and you will receive the gift of the Holy Spirit."
+],
+[
+39,
+"This promise belongs to you and your children and to all who are far off—to all whom the Lord our God will call to Himself.”"
+],
+[
+40,
+"With many other words he testified, and he urged them, “Be saved from this corrupt generation.”"
+],
+[
+41,
+"Those who embraced his message were baptized, and about three thousand were added to the believers that day."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Devoted together",
+"ref": "Acts 2:42–47",
+"focus": "The first believers devote themselves to teaching, fellowship, the breaking of bread, and prayer.",
+"q": "Which of these four does your life most need right now?",
+"go": [
+"Tim Keller",
+"The First Church",
+"https://gospelinlife.com/sermon/the-first-church/"
+],
+"pass": [
+{
+"h": "Acts 2:42–47",
+"v": [
+[
+42,
+"They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer."
+],
+[
+43,
+"A sense of awe came over everyone, and the apostles performed many wonders and signs."
+],
+[
+44,
+"All the believers were together and had everything in common."
+],
+[
+45,
+"Selling their possessions and goods, they shared with anyone who was in need."
+],
+[
+46,
+"With one accord they continued to meet daily in the temple courts and to break bread from house to house, sharing their meals with gladness and sincerity of heart,"
+],
+[
+47,
+"praising God and enjoying the favor of all the people. And the Lord added to their number daily those who were being saved."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Grant us boldness",
+"ref": "Acts 4:23–31",
+"focus": "Threatened, the church prays for boldness, the place is shaken, and they are filled with the Spirit.",
+"q": "Where do you need to pray for boldness instead of safety?",
+"go": [
+"Alistair Begg",
+"A Timely Prayer",
+"https://www.truthforlife.org/resources/sermon/timely-prayer/"
+],
+"pass": [
+{
+"h": "Acts 4:23–31",
+"v": [
+[
+23,
+"On their release, Peter and John returned to their own people and reported everything that the chief priests and elders had said to them."
+],
+[
+24,
+"When the believers heard this, they lifted up their voices to God with one accord. “Sovereign Lord,” they said, “You made the heaven and the earth and the sea and everything in them."
+],
+[
+25,
+"You spoke by the Holy Spirit through the mouth of Your servant, our father David: ‘Why do the nations rage and the peoples plot in vain?"
+],
+[
+26,
+"The kings of the earth take their stand and the rulers gather together against the Lord and against His Anointed One.’"
+],
+[
+27,
+"In fact, this is the very city where Herod and Pontius Pilate conspired with the Gentiles and the people of Israel against Your holy servant Jesus, whom You anointed."
+],
+[
+28,
+"They carried out what Your hand and will had decided beforehand would happen."
+],
+[
+29,
+"And now, Lord, consider their threats, and enable Your servants to speak Your word with complete boldness,"
+],
+[
+30,
+"as You stretch out Your hand to heal and perform signs and wonders through the name of Your holy servant Jesus.”"
+],
+[
+31,
+"After they had prayed, their meeting place was shaken, and they were all filled with the Holy Spirit and spoke the word of God boldly."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "For everyone",
+"ref": "Acts 10:34–48",
+"focus": "God shows no favoritism: the Spirit falls on Gentiles as Peter preaches.",
+"q": "Who have you quietly assumed is outside God's reach?",
+"go": [
+"R.C. Sproul",
+"The Holy Spirit to the Gentiles",
+"https://learn.ligonier.org/sermons/holy-spirit-gentiles"
+],
+"pass": [
+{
+"h": "Acts 10:34–48",
+"v": [
+[
+34,
+"Then Peter began to speak: “I now truly understand that God does not show favoritism,"
+],
+[
+35,
+"but welcomes those from every nation who fear Him and do what is right."
+],
+[
+36,
+"He has sent this message to the people of Israel, proclaiming the gospel of peace through Jesus Christ, who is Lord of all."
+],
+[
+37,
+"You yourselves know what has happened throughout Judea, beginning in Galilee with the baptism that John proclaimed:"
+],
+[
+38,
+"how God anointed Jesus of Nazareth with the Holy Spirit and with power, and how Jesus went around doing good and healing all who were oppressed by the devil, because God was with Him."
+],
+[
+39,
+"We are witnesses of all that He did, both in the land of the Jews and in Jerusalem. And although they put Him to death by hanging Him on a tree,"
+],
+[
+40,
+"God raised Him up on the third day and caused Him to be seen—"
+],
+[
+41,
+"not by all the people, but by the witnesses God had chosen beforehand, by us who ate and drank with Him after He rose from the dead."
+],
+[
+42,
+"And He commanded us to preach to the people and to testify that He is the One appointed by God to judge the living and the dead."
+],
+[
+43,
+"All the prophets testify about Him that everyone who believes in Him receives forgiveness of sins through His name.”"
+],
+[
+44,
+"While Peter was still speaking these words, the Holy Spirit fell upon all who heard his message."
+],
+[
+45,
+"All the circumcised believers who had accompanied Peter were astounded that the gift of the Holy Spirit had been poured out even on the Gentiles."
+],
+[
+46,
+"For they heard them speaking in tongues and exalting God. Then Peter said,"
+],
+[
+47,
+"“Can anyone withhold the water to baptize these people? They have received the Holy Spirit just as we have!”"
+],
+[
+48,
+"So he ordered that they be baptized in the name of Jesus Christ. Then they asked him to stay for a few days."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "No condemnation",
+"ref": "Romans 8:1–17",
+"focus": "No condemnation in Christ; the Spirit gives life and cries \"Abba, Father\" in us.",
+"q": "Do you live more like an adopted child or a nervous servant?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Till You Know",
+"https://bethlehemdiscoverlife.podbean.com/e/till-you-know-familiar-stranger/"
+],
+"pass": [
+{
+"h": "Romans 8:1–17",
+"v": [
+[
+1,
+"Therefore, there is now no condemnation for those who are in Christ Jesus."
+],
+[
+2,
+"For in Christ Jesus the law of the Spirit of life set you free from the law of sin and death."
+],
+[
+3,
+"For what the law was powerless to do in that it was weakened by the flesh, God did by sending His own Son in the likeness of sinful man, as an offering for sin. He thus condemned sin in the flesh,"
+],
+[
+4,
+"so that the righteous standard of the law might be fulfilled in us, who do not walk according to the flesh but according to the Spirit."
+],
+[
+5,
+"Those who live according to the flesh set their minds on the things of the flesh; but those who live according to the Spirit set their minds on the things of the Spirit."
+],
+[
+6,
+"The mind of the flesh is death, but the mind of the Spirit is life and peace,"
+],
+[
+7,
+"because the mind of the flesh is hostile to God: It does not submit to God’s law, nor can it do so."
+],
+[
+8,
+"Those controlled by the flesh cannot please God."
+],
+[
+9,
+"You, however, are controlled not by the flesh, but by the Spirit, if the Spirit of God lives in you. And if anyone does not have the Spirit of Christ, he does not belong to Christ."
+],
+[
+10,
+"But if Christ is in you, your body is dead because of sin, yet your spirit is alive because of righteousness."
+],
+[
+11,
+"And if the Spirit of Him who raised Jesus from the dead is living in you, He who raised Christ Jesus from the dead will also give life to your mortal bodies through His Spirit, who lives in you."
+],
+[
+12,
+"Therefore, brothers, we have an obligation, but it is not to the flesh, to live according to it."
+],
+[
+13,
+"For if you live according to the flesh, you will die; but if by the Spirit you put to death the deeds of the body, you will live."
+],
+[
+14,
+"For all who are led by the Spirit of God are sons of God."
+],
+[
+15,
+"For you did not receive a spirit of slavery that returns you to fear, but you received the Spirit of adoption to sonship, by whom we cry, “Abba! Father!”"
+],
+[
+16,
+"The Spirit Himself testifies with our spirit that we are God’s children."
+],
+[
+17,
+"And if we are children, then we are heirs: heirs of God and co-heirs with Christ—if indeed we suffer with Him, so that we may also be glorified with Him."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Help in our weakness",
+"ref": "Romans 8:18–30",
+"focus": "When we don't know what to pray, the Spirit intercedes for us with groans too deep for words.",
+"q": "What do you not know how to pray about? Bring it anyway.",
+"go": [
+"John Piper",
+"The Spirit Helps Us in Our Weakness, Part 1",
+"https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-1"
+],
+"pass": [
+{
+"h": "Romans 8:18–30",
+"v": [
+[
+18,
+"I consider that our present sufferings are not comparable to the glory that will be revealed in us."
+],
+[
+19,
+"The creation waits in eager expectation for the revelation of the sons of God."
+],
+[
+20,
+"For the creation was subjected to futility, not by its own will, but because of the One who subjected it, in hope"
+],
+[
+21,
+"that the creation itself will be set free from its bondage to decay and brought into the glorious freedom of the children of God."
+],
+[
+22,
+"We know that the whole creation has been groaning together in the pains of childbirth until the present time."
+],
+[
+23,
+"Not only that, but we ourselves, who have the firstfruits of the Spirit, groan inwardly as we wait eagerly for our adoption as sons, the redemption of our bodies."
+],
+[
+24,
+"For in this hope we were saved; but hope that is seen is no hope at all. Who hopes for what he can already see?"
+],
+[
+25,
+"But if we hope for what we do not yet see, we wait for it patiently."
+],
+[
+26,
+"In the same way, the Spirit helps us in our weakness. For we do not know how we ought to pray, but the Spirit Himself intercedes for us with groans too deep for words."
+],
+[
+27,
+"And He who searches our hearts knows the mind of the Spirit, because the Spirit intercedes for the saints according to the will of God."
+],
+[
+28,
+"And we know that God works all things together for the good of those who love Him, who are called according to His purpose."
+],
+[
+29,
+"For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers."
+],
+[
+30,
+"And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "One body, many gifts",
+"ref": "1 Corinthians 12:4–27",
+"focus": "The same Spirit gives different gifts for the common good of one body.",
+"q": "What gift has God given you for others, and are you using it?",
+"go": [
+"Charles Stanley",
+"The Holy Spirit: The Giver of Gifts",
+"https://www.intouch.org/watch/sermons/the-holy-spirit-the-giver-of-gifts"
+],
+"pass": [
+{
+"h": "1 Corinthians 12:4–27",
+"v": [
+[
+4,
+"There are different gifts, but the same Spirit."
+],
+[
+5,
+"There are different ministries, but the same Lord."
+],
+[
+6,
+"There are different ways of working, but the same God works all things in all people."
+],
+[
+7,
+"Now to each one the manifestation of the Spirit is given for the common good."
+],
+[
+8,
+"To one there is given through the Spirit the message of wisdom, to another the message of knowledge by the same Spirit,"
+],
+[
+9,
+"to another faith by the same Spirit, to another gifts of healing by that one Spirit,"
+],
+[
+10,
+"to another the working of miracles, to another prophecy, to another distinguishing between spirits, to another speaking in various tongues, and to still another the interpretation of tongues."
+],
+[
+11,
+"All these are the work of one and the same Spirit, who apportions them to each one as He determines."
+],
+[
+12,
+"The body is a unit, though it is composed of many parts. And although its parts are many, they all form one body. So it is with Christ."
+],
+[
+13,
+"For in one Spirit we were all baptized into one body, whether Jews or Greeks, slave or free, and we were all given one Spirit to drink."
+],
+[
+14,
+"For the body does not consist of one part, but of many."
+],
+[
+15,
+"If the foot should say, “Because I am not a hand, I do not belong to the body,” that would not make it any less a part of the body."
+],
+[
+16,
+"And if the ear should say, “Because I am not an eye, I do not belong to the body,” that would not make it any less a part of the body."
+],
+[
+17,
+"If the whole body were an eye, where would the sense of hearing be? If the whole body were an ear, where would the sense of smell be?"
+],
+[
+18,
+"But in fact, God has arranged the members of the body, every one of them, according to His design."
+],
+[
+19,
+"If they were all one part, where would the body be?"
+],
+[
+20,
+"As it is, there are many parts, but one body."
+],
+[
+21,
+"The eye cannot say to the hand, “I do not need you.” Nor can the head say to the feet, “I do not need you.”"
+],
+[
+22,
+"On the contrary, the parts of the body that seem to be weaker are indispensable,"
+],
+[
+23,
+"and the parts we consider less honorable, we treat with greater honor. And our unpresentable parts are treated with special modesty,"
+],
+[
+24,
+"whereas our presentable parts have no such need. But God has composed the body and has given greater honor to the parts that lacked it,"
+],
+[
+25,
+"so that there should be no division in the body, but that its members should have mutual concern for one another."
+],
+[
+26,
+"If one part suffers, every part suffers with it; if one part is honored, every part rejoices with it."
+],
+[
+27,
+"Now you are the body of Christ, and each of you is a member of it."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Test the spirits",
+"ref": "1 John 4:1–13",
+"focus": "Not every spirit is from God; the Spirit of truth confesses Jesus and leads us to love.",
+"q": "What voice in your life needs testing against Jesus?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Living in a World With More Than One Spirit",
+"https://bethlehemdiscoverlife.podbean.com/e/living-in-a-world-with-more-than-one-spirit-familiar-stranger/"
+],
+"pass": [
+{
+"h": "1 John 4:1–13",
+"v": [
+[
+1,
+"Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world."
+],
+[
+2,
+"By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God,"
+],
+[
+3,
+"and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you have heard is coming and which is already in the world at this time."
+],
+[
+4,
+"You, little children, are from God and have overcome them, because greater is He who is in you than he who is in the world."
+],
+[
+5,
+"They are of the world. That is why they speak from the world’s perspective, and the world listens to them."
+],
+[
+6,
+"We are from God. Whoever knows God listens to us; whoever is not from God does not listen to us. That is how we know the Spirit of truth and the spirit of deception."
+],
+[
+7,
+"Beloved, let us love one another, because love comes from God. Everyone who loves has been born of God and knows God."
+],
+[
+8,
+"Whoever does not love does not know God, because God is love."
+],
+[
+9,
+"This is how God’s love was revealed among us: God sent His one and only Son into the world, so that we might live through Him."
+],
+[
+10,
+"And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins."
+],
+[
+11,
+"Beloved, if God so loved us, we also ought to love one another."
+],
+[
+12,
+"No one has ever seen God; but if we love one another, God remains in us, and His love is perfected in us."
+],
+[
+13,
+"By this we know that we remain in Him, and He in us: He has given us of His Spirit."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Be filled",
+"ref": "Ephesians 4:29–32; 5:15–21",
+"focus": "Do not grieve the Spirit; be filled with the Spirit, singing and giving thanks.",
+"q": "What grieves the Spirit in you that you could lay down this week?",
+"go": [
+"Charles Stanley",
+"The Holy Spirit: Filling the Believer",
+"https://www.intouch.org/listen/radio/the-holy-spirit-filling-the-believer"
+],
+"pass": [
+{
+"h": "Ephesians 4:29–32",
+"v": [
+[
+29,
+"Let no unwholesome talk come out of your mouths, but only what is helpful for building up the one in need and bringing grace to those who listen."
+],
+[
+30,
+"And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption."
+],
+[
+31,
+"Get rid of all bitterness, rage and anger, outcry and slander, along with every form of malice."
+],
+[
+32,
+"Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you."
+]
+]
+},
+{
+"h": "Ephesians 5:15–21",
+"v": [
+[
+15,
+"Pay careful attention, then, to how you walk, not as unwise but as wise,"
+],
+[
+16,
+"redeeming the time, because the days are evil."
+],
+[
+17,
+"Therefore do not be foolish, but understand what the Lord’s will is."
+],
+[
+18,
+"Do not get drunk on wine, which leads to reckless indiscretion. Instead, be filled with the Spirit."
+],
+[
+19,
+"Speak to one another with psalms, hymns, and spiritual songs. Sing and make music in your hearts to the Lord,"
+],
+[
+20,
+"always giving thanks to God the Father for everything in the name of our Lord Jesus Christ."
+],
+[
+21,
+"Submit to one another out of reverence for Christ."
+]
+]
+}
+]
+}
+]
 }
 ];
