@@ -319,8 +319,35 @@ nov={"id":"2027-11","y":2027,"m":10,"title":"Give Thanks","theme":"Gratitude and
  ["Francis Chan","When Jesus Is Known, Giving Is Easy","Why knowing Jesus frees us to give.","https://www.crazylove.org/messages/142"],
  ["Charles Stanley","Thanksgiving Every Day","Making thanks a daily habit, not a once-a-year holiday.","https://www.intouch.org/watch/sermons/thanksgiving-every-day"],
  ["Tim Mackie, BibleProject","God as the Generous Host","Reading Genesis through God's generosity, and our urge to grab.","https://bibleproject.com/podcasts/god-generous-host/"]]}
+dec={"id":"2027-12","y":2027,"m":11,"title":"Promised","theme":"Advent and the coming King",
+"blurb":"Fifteen days of Advent: the promises, the waiting, and the Word made flesh.",
+"parts":[["The promise",[
+ ["God with us","Isaiah 7:10–14","The Lord Himself gives a sign: the virgin will give birth to a son and call Him Immanuel.","Where do you most need to know that God is with you this season?",[bc("Jason Britt"),"Happiest or Hardest Time of the Year?","https://bethlehemdiscoverlife.podbean.com/e/happiest-or-hardest-time-of-the-year-christmas-at-bethlehem/"]],
+ ["Unto us a child","Isaiah 9:1–7","The people walking in darkness have seen a great light: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.","Which of His four names do you need most right now?",["Tim Keller","Light in the Darkness","https://gospelinlife.com/sermon/light-in-the-darkness"]],
+ ["A shoot from the stump","Isaiah 11:1–10","From a cut-down family tree, a Branch will grow, full of the Spirit, bringing a world where the wolf lives with the lamb.","What feels like a dead stump that you need God to bring new life from?",["Tim Mackie, BibleProject","David, Isaiah, and New Eden","https://bibleproject.com/podcasts/david-isaiah-and-new-eden/"]],
+ ["Small among the clans","Micah 5:2–5","Out of little Bethlehem comes a ruler whose origins are from eternity, and He will be our peace.","Where do you feel too small for God to use?",["David Platt","Prince of Peace (Micah 5:2–5)","https://www.buzzsprout.com/112848/episodes/17166215-prince-of-peace-micah-5-2-5"]],
+ ["The days are coming","Jeremiah 23:5–6; 33:14–16","God promises a righteous Branch from David: \"The LORD Our Righteousness.\"","What promise of God are you still waiting to see fulfilled?",[bc("Jason Britt"),"New Beginnings","https://bethlehemdiscoverlife.podbean.com/e/new-beginnings-christmas-at-bethlehem/"]]]],
+ ["Waiting",[
+ ["Your prayer has been heard","Luke 1:5–25","After years of waiting, old Zechariah hears, \"Do not be afraid... your prayer has been heard.\"","What long-prayed prayer do you need to keep bringing to God?",["Bryce Crawford","Luke Series Chapter 1 (EP 149)","https://www.tapesearch.com/episode/luke-series-chapter-1-ep-149/NhVhZmP6ZtaJKuY4bdicqG"]],
+ ["The Lord's servant","Luke 1:26–38","No word from God will ever fail, and Mary answers, \"May it happen to me according to your word.\"","What would it look like to say Mary's yes to God this week?",[bc("Matt Piland"),"Christmas at Bethlehem (December 22, 2024)","https://bethlehemdiscoverlife.podbean.com/e/christmas-at-bethlehem-sunday-december-22nd-2024/"]],
+ ["My soul magnifies the Lord","Luke 1:39–56","Mary sings of a God who lifts the humble and fills the hungry.","What has God done that makes your soul want to sing?",["John Piper","Meditation on the Magnificent","https://www.desiringgod.org/messages/meditation-on-the-magnificent"]],
+ ["He will save His people","Matthew 1:18–25","Joseph obeys in the dark, and names the child Jesus, because He will save His people from their sins.","Where is God asking you to obey before you understand?",["Bryce Crawford","The Christmas Story Is Darker Than You Think (Matthew 1 and 2)","https://podcasts.apple.com/us/podcast/the-christmas-story-is-darker-than-you-think-matthew-1-and-2/id1597229142?i=1000805115381"]],
+ ["My eyes have seen","Luke 2:25–38","Simeon and Anna waited their whole lives, and finally hold the salvation God promised.","How can you wait for Jesus with the same hope Simeon and Anna had?",["R.C. Sproul","Song of Simeon","https://learn.ligonier.org/sermons/song-simeon"]]]],
+ ["The Word made flesh",[
+ ["The Word became flesh","John 1:1–14","The Word who was with God and was God became flesh and made His dwelling among us.","What does it mean to you that God came close enough to touch?",[bc("Jason Britt"),"Somebody, Nobody","https://bethlehemdiscoverlife.podbean.com/e/somebody-nobody-christmas-at-bethlehem/"]],
+ ["No room","Luke 2:1–7","The Son of God is born in Bethlehem and laid in a manger, because there was no room in the inn.","Is there room for Jesus in your December, or is it already full?",[bc("Matt Piland"),"Jewish Hospitality","https://bethlehemdiscoverlife.podbean.com/e/jewish-hospitality-christmas-at-bethlehem/"]],
+ ["Good news of great joy","Luke 2:8–20","To ordinary shepherds: \"Today in the city of David a Savior has been born to you.\"","Who could you share this good news of great joy with this Christmas?",["Alistair Begg","A Savior, Christ the Lord","https://www.truthforlife.org/resources/sermon/savior-christ-lord/"]],
+ ["They worshiped Him","Matthew 2:1–12","Wise men travel far to worship the child, while Jerusalem's experts stay home.","What would it cost you to go out of your way to worship Jesus this week?",["Tim Keller","The Magi and Jesus","https://gospelinlife.com/sermon/the-magi-and-jesus"]],
+ ["He emptied Himself","Philippians 2:5–11","Though He was God, Jesus emptied Himself, became a servant, and every knee will bow to Him.","Where could you follow Jesus' humility this Christmas?",[bc("Jason Britt"),"Is and Isn't","https://bethlehemdiscoverlife.podbean.com/e/is-and-isn-t-love-came-down/"]]]]],
+"library":[
+ ["Philip Anthony Mitchell","Identified With Us (Matthew 3:3–17)","Jesus stepping into the water with sinners.","https://podcasts.apple.com/us/podcast/identified-with-us-matthew-3-3-17-philip-anthony-mitchell/id1788235375?i=1000783890530"],
+ ["Francis Chan","The Simple, Powerful Truth of Christmas","Why the incarnation still changes everything.","https://crazylove.podbean.com/e/the-simple-powerful-truth-of-christmas-francis-chan"],
+ ["John Piper","Good News of Great Joy","A free Advent devotional, one short reading a day.","https://www.desiringgod.org/great-joy"],
+ ["Tim Mackie, BibleProject","Advent podcast series","Hope, peace, joy, and love through the whole Bible.","https://bibleproject.com/podcasts/series/advent/"],
+ ["Tim Keller","His Name Shall Be Called","Isaiah 9 and what God's gift of Jesus says about Him.","https://gospelinlife.com/sermon/his-name-shall-be-called-christmas"],
+ ["Bryce Crawford","Luke Series Chapter 2 (EP 150)","A walk through Luke 2, from the manger to the temple.","https://www.tapesearch.com/episode/luke-series-chapter-2-ep-150/VBfZP5FfdjoE8nWoCDpHsg"]]}
 plans=[]
-for P in (jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov):
+for P in (jan,feb,mar,apr,may,jun,jul,aug,sep,oct,nov,dec):
     days=[]
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})

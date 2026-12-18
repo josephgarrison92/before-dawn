@@ -11804,5 +11804,980 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-12",
+"y": 2027,
+"m": 11,
+"title": "Promised",
+"theme": "Advent and the coming King",
+"blurb": "Fifteen days of Advent: the promises, the waiting, and the Word made flesh.",
+"library": [
+[
+"Philip Anthony Mitchell",
+"Identified With Us (Matthew 3:3–17)",
+"Jesus stepping into the water with sinners.",
+"https://podcasts.apple.com/us/podcast/identified-with-us-matthew-3-3-17-philip-anthony-mitchell/id1788235375?i=1000783890530"
+],
+[
+"Francis Chan",
+"The Simple, Powerful Truth of Christmas",
+"Why the incarnation still changes everything.",
+"https://crazylove.podbean.com/e/the-simple-powerful-truth-of-christmas-francis-chan"
+],
+[
+"John Piper",
+"Good News of Great Joy",
+"A free Advent devotional, one short reading a day.",
+"https://www.desiringgod.org/great-joy"
+],
+[
+"Tim Mackie, BibleProject",
+"Advent podcast series",
+"Hope, peace, joy, and love through the whole Bible.",
+"https://bibleproject.com/podcasts/series/advent/"
+],
+[
+"Tim Keller",
+"His Name Shall Be Called",
+"Isaiah 9 and what God's gift of Jesus says about Him.",
+"https://gospelinlife.com/sermon/his-name-shall-be-called-christmas"
+],
+[
+"Bryce Crawford",
+"Luke Series Chapter 2 (EP 150)",
+"A walk through Luke 2, from the manger to the temple.",
+"https://www.tapesearch.com/episode/luke-series-chapter-2-ep-150/VBfZP5FfdjoE8nWoCDpHsg"
+]
+],
+"parts": [
+"The promise",
+"Waiting",
+"The Word made flesh"
+],
+"days": [
+{
+"part": 0,
+"title": "God with us",
+"ref": "Isaiah 7:10–14",
+"focus": "The Lord Himself gives a sign: the virgin will give birth to a son and call Him Immanuel.",
+"q": "Where do you most need to know that God is with you this season?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Happiest or Hardest Time of the Year?",
+"https://bethlehemdiscoverlife.podbean.com/e/happiest-or-hardest-time-of-the-year-christmas-at-bethlehem/"
+],
+"pass": [
+{
+"h": "Isaiah 7:10–14",
+"v": [
+[
+10,
+"Again the LORD spoke to Ahaz, saying,"
+],
+[
+11,
+"“Ask for a sign from the LORD your God, whether from the depths of Sheol or the heights of heaven.”"
+],
+[
+12,
+"But Ahaz replied, “I will not ask; I will not test the LORD.”"
+],
+[
+13,
+"Then Isaiah said, “Hear now, O house of David! Is it not enough to try the patience of men? Will you try the patience of my God as well?"
+],
+[
+14,
+"Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Unto us a child",
+"ref": "Isaiah 9:1–7",
+"focus": "The people walking in darkness have seen a great light: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.",
+"q": "Which of His four names do you need most right now?",
+"go": [
+"Tim Keller",
+"Light in the Darkness",
+"https://gospelinlife.com/sermon/light-in-the-darkness"
+],
+"pass": [
+{
+"h": "Isaiah 9:1–7",
+"v": [
+[
+1,
+"Nevertheless, there will be no more gloom for those in distress. In the past He humbled the land of Zebulun and the land of Naphtali, but in the future He will honor the Way of the Sea, beyond the Jordan, Galilee of the nations:"
+],
+[
+2,
+"The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned."
+],
+[
+3,
+"You have enlarged the nation and increased its joy. The people rejoice before You as they rejoice at harvest time, as men rejoice in dividing the plunder."
+],
+[
+4,
+"For as in the day of Midian You have shattered the yoke of their burden, the bar across their shoulders, and the rod of their oppressor."
+],
+[
+5,
+"For every trampling boot of battle and every garment rolled in blood will be burned as fuel for the fire."
+],
+[
+6,
+"For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+],
+[
+7,
+"Of the increase of His government and peace there will be no end. He will reign on the throne of David and over his kingdom, to establish and sustain it with justice and righteousness from that time and forevermore. The zeal of the LORD of Hosts will accomplish this."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "A shoot from the stump",
+"ref": "Isaiah 11:1–10",
+"focus": "From a cut-down family tree, a Branch will grow, full of the Spirit, bringing a world where the wolf lives with the lamb.",
+"q": "What feels like a dead stump that you need God to bring new life from?",
+"go": [
+"Tim Mackie, BibleProject",
+"David, Isaiah, and New Eden",
+"https://bibleproject.com/podcasts/david-isaiah-and-new-eden/"
+],
+"pass": [
+{
+"h": "Isaiah 11:1–10",
+"v": [
+[
+1,
+"Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit."
+],
+[
+2,
+"The Spirit of the LORD will rest on Him—the Spirit of wisdom and understanding, the Spirit of counsel and strength, the Spirit of knowledge and fear of the LORD."
+],
+[
+3,
+"And He will delight in the fear of the LORD. He will not judge by what His eyes see, and He will not decide by what His ears hear,"
+],
+[
+4,
+"but with righteousness He will judge the poor, and with equity He will decide for the lowly of the earth. He will strike the earth with the rod of His mouth and slay the wicked with the breath of His lips."
+],
+[
+5,
+"Righteousness will be the belt around His hips, and faithfulness the sash around His waist."
+],
+[
+6,
+"The wolf will live with the lamb, and the leopard will lie down with the goat; the calf and young lion and fatling will be together, and a little child will lead them."
+],
+[
+7,
+"The cow will graze with the bear, their young will lie down together, and the lion will eat straw like the ox."
+],
+[
+8,
+"The infant will play by the cobra’s den, and the toddler will reach into the viper’s nest."
+],
+[
+9,
+"They will neither harm nor destroy on all My holy mountain, for the earth will be full of the knowledge of the LORD as the sea is full of water."
+],
+[
+10,
+"On that day the Root of Jesse will stand as a banner for the peoples. The nations will seek Him, and His place of rest will be glorious."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Small among the clans",
+"ref": "Micah 5:2–5",
+"focus": "Out of little Bethlehem comes a ruler whose origins are from eternity, and He will be our peace.",
+"q": "Where do you feel too small for God to use?",
+"go": [
+"David Platt",
+"Prince of Peace (Micah 5:2–5)",
+"https://www.buzzsprout.com/112848/episodes/17166215-prince-of-peace-micah-5-2-5"
+],
+"pass": [
+{
+"h": "Micah 5:2–5",
+"v": [
+[
+2,
+"But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel—One whose origins are of old, from the days of eternity."
+],
+[
+3,
+"Therefore Israel will be abandoned until she who is in labor has given birth; then the rest of His brothers will return to the children of Israel."
+],
+[
+4,
+"He will stand and shepherd His flock in the strength of the LORD, in the majestic name of the LORD His God. And they will dwell securely, for then His greatness will extend to the ends of the earth."
+],
+[
+5,
+"And He will be our peace when Assyria invades our land and tramples our citadels. We will raise against it seven shepherds, even eight leaders of men."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The days are coming",
+"ref": "Jeremiah 23:5–6; 33:14–16",
+"focus": "God promises a righteous Branch from David: \"The LORD Our Righteousness.\"",
+"q": "What promise of God are you still waiting to see fulfilled?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"New Beginnings",
+"https://bethlehemdiscoverlife.podbean.com/e/new-beginnings-christmas-at-bethlehem/"
+],
+"pass": [
+{
+"h": "Jeremiah 23:5–6",
+"v": [
+[
+5,
+"Behold, the days are coming, declares the LORD, when I will raise up for David a righteous Branch, and He will reign wisely as King and will administer justice and righteousness in the land."
+],
+[
+6,
+"In His days Judah will be saved, and Israel will dwell securely. And this is His name by which He will be called: The LORD Our Righteousness."
+]
+]
+},
+{
+"h": "Jeremiah 33:14–16",
+"v": [
+[
+14,
+"Behold, the days are coming, declares the LORD, when I will fulfill the gracious promise that I have spoken to the house of Israel and the house of Judah."
+],
+[
+15,
+"In those days and at that time I will cause to sprout for David a righteous Branch, and He will administer justice and righteousness in the land."
+],
+[
+16,
+"In those days Judah will be saved, and Jerusalem will dwell securely, and this is the name by which it will be called: The LORD Our Righteousness."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Your prayer has been heard",
+"ref": "Luke 1:5–25",
+"focus": "After years of waiting, old Zechariah hears, \"Do not be afraid... your prayer has been heard.\"",
+"q": "What long-prayed prayer do you need to keep bringing to God?",
+"go": [
+"Bryce Crawford",
+"Luke Series Chapter 1 (EP 149)",
+"https://www.tapesearch.com/episode/luke-series-chapter-1-ep-149/NhVhZmP6ZtaJKuY4bdicqG"
+],
+"pass": [
+{
+"h": "Luke 1:5–25",
+"v": [
+[
+5,
+"In the time of Herod king of Judea there was a priest named Zechariah, who belonged to the priestly division of Abijah, and whose wife Elizabeth was a descendant of Aaron."
+],
+[
+6,
+"Both of them were righteous in the sight of God, walking blamelessly in all the commandments and decrees of the Lord."
+],
+[
+7,
+"But they had no children, because Elizabeth was barren, and they were both well along in years."
+],
+[
+8,
+"One day while Zechariah’s division was on duty and he was serving as priest before God,"
+],
+[
+9,
+"he was chosen by lot, according to the custom of the priesthood, to enter the temple of the Lord and burn incense."
+],
+[
+10,
+"And at the hour of the incense offering, the whole congregation was praying outside."
+],
+[
+11,
+"Just then an angel of the Lord appeared to Zechariah, standing at the right side of the altar of incense."
+],
+[
+12,
+"When Zechariah saw him, he was startled and gripped with fear."
+],
+[
+13,
+"But the angel said to him, “Do not be afraid, Zechariah, because your prayer has been heard. Your wife Elizabeth will bear you a son, and you are to give him the name John."
+],
+[
+14,
+"He will be a joy and delight to you, and many will rejoice at his birth,"
+],
+[
+15,
+"for he will be great in the sight of the Lord. He shall never take wine or strong drink, and he will be filled with the Holy Spirit even from his mother’s womb."
+],
+[
+16,
+"Many of the sons of Israel he will turn back to the Lord their God."
+],
+[
+17,
+"And he will go on before the Lord in the spirit and power of Elijah, to turn the hearts of the fathers to their children and the disobedient to the wisdom of the righteous—to make ready a people prepared for the Lord.”"
+],
+[
+18,
+"“How can I be sure of this?” Zechariah asked the angel. “I am an old man, and my wife is well along in years.”"
+],
+[
+19,
+"“I am Gabriel,” replied the angel. “I stand in the presence of God, and I have been sent to speak to you and to bring you this good news."
+],
+[
+20,
+"And now you will be silent and unable to speak until the day this comes to pass, because you did not believe my words, which will be fulfilled at their proper time.”"
+],
+[
+21,
+"Meanwhile, the people were waiting for Zechariah and wondering why he took so long in the temple."
+],
+[
+22,
+"When he came out and was unable to speak to them, they realized he had seen a vision in the temple. He kept making signs to them but remained unable to speak."
+],
+[
+23,
+"And when the days of his service were complete, he returned home."
+],
+[
+24,
+"After these days, his wife Elizabeth became pregnant and for five months remained in seclusion. She declared,"
+],
+[
+25,
+"“The Lord has done this for me. In these days He has shown me favor and taken away my disgrace among the people.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "The Lord's servant",
+"ref": "Luke 1:26–38",
+"focus": "No word from God will ever fail, and Mary answers, \"May it happen to me according to your word.\"",
+"q": "What would it look like to say Mary's yes to God this week?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Christmas at Bethlehem (December 22, 2024)",
+"https://bethlehemdiscoverlife.podbean.com/e/christmas-at-bethlehem-sunday-december-22nd-2024/"
+],
+"pass": [
+{
+"h": "Luke 1:26–38",
+"v": [
+[
+26,
+"In the sixth month, God sent the angel Gabriel to a town in Galilee called Nazareth,"
+],
+[
+27,
+"to a virgin pledged in marriage to a man named Joseph, who was of the house of David. And the virgin’s name was Mary."
+],
+[
+28,
+"The angel appeared to her and said, “Greetings, you who are highly favored! The Lord is with you.”"
+],
+[
+29,
+"Mary was greatly troubled at his words and wondered what kind of greeting this might be."
+],
+[
+30,
+"So the angel told her, “Do not be afraid, Mary, for you have found favor with God."
+],
+[
+31,
+"Behold, you will conceive and give birth to a son, and you are to give Him the name Jesus."
+],
+[
+32,
+"He will be great and will be called the Son of the Most High. The Lord God will give Him the throne of His father David,"
+],
+[
+33,
+"and He will reign over the house of Jacob forever. His kingdom will never end!”"
+],
+[
+34,
+"“How can this be,” Mary asked the angel, “since I am a virgin?”"
+],
+[
+35,
+"The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God."
+],
+[
+36,
+"Look, even Elizabeth your relative has conceived a son in her old age, and she who was called barren is in her sixth month."
+],
+[
+37,
+"For no word from God will ever fail.”"
+],
+[
+38,
+"“I am the Lord’s servant,” Mary answered. “May it happen to me according to your word.” Then the angel left her."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "My soul magnifies the Lord",
+"ref": "Luke 1:39–56",
+"focus": "Mary sings of a God who lifts the humble and fills the hungry.",
+"q": "What has God done that makes your soul want to sing?",
+"go": [
+"John Piper",
+"Meditation on the Magnificent",
+"https://www.desiringgod.org/messages/meditation-on-the-magnificent"
+],
+"pass": [
+{
+"h": "Luke 1:39–56",
+"v": [
+[
+39,
+"In those days Mary got ready and hurried to a town in the hill country of Judah,"
+],
+[
+40,
+"where she entered the home of Zechariah and greeted Elizabeth."
+],
+[
+41,
+"When Elizabeth heard Mary’s greeting, the baby leaped in her womb, and Elizabeth was filled with the Holy Spirit."
+],
+[
+42,
+"In a loud voice she exclaimed, “Blessed are you among women, and blessed is the fruit of your womb!"
+],
+[
+43,
+"And why am I so honored, that the mother of my Lord should come to me?"
+],
+[
+44,
+"For as soon as the sound of your greeting reached my ears, the baby in my womb leaped for joy."
+],
+[
+45,
+"Blessed is she who has believed that the Lord’s word to her will be fulfilled.”"
+],
+[
+46,
+"Then Mary said: “My soul magnifies the Lord,"
+],
+[
+47,
+"and my spirit rejoices in God my Savior!"
+],
+[
+48,
+"For He has looked with favor on the humble state of His servant. From now on all generations will call me blessed."
+],
+[
+49,
+"For the Mighty One has done great things for me. Holy is His name."
+],
+[
+50,
+"His mercy extends to those who fear Him, from generation to generation."
+],
+[
+51,
+"He has performed mighty deeds with His arm; He has scattered those who are proud in the thoughts of their hearts."
+],
+[
+52,
+"He has brought down rulers from their thrones, but has exalted the humble."
+],
+[
+53,
+"He has filled the hungry with good things, but has sent the rich away empty."
+],
+[
+54,
+"He has helped His servant Israel, remembering to be merciful,"
+],
+[
+55,
+"as He promised to our fathers, to Abraham and his descendants forever.”"
+],
+[
+56,
+"Mary stayed with Elizabeth for about three months and then returned home."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "He will save His people",
+"ref": "Matthew 1:18–25",
+"focus": "Joseph obeys in the dark, and names the child Jesus, because He will save His people from their sins.",
+"q": "Where is God asking you to obey before you understand?",
+"go": [
+"Bryce Crawford",
+"The Christmas Story Is Darker Than You Think (Matthew 1 and 2)",
+"https://podcasts.apple.com/us/podcast/the-christmas-story-is-darker-than-you-think-matthew-1-and-2/id1597229142?i=1000805115381"
+],
+"pass": [
+{
+"h": "Matthew 1:18–25",
+"v": [
+[
+18,
+"This is how the birth of Jesus Christ came about: His mother Mary was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit."
+],
+[
+19,
+"Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly."
+],
+[
+20,
+"But after he had pondered these things, an angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace Mary as your wife, for the One conceived in her is from the Holy Spirit."
+],
+[
+21,
+"She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”"
+],
+[
+22,
+"All this took place to fulfill what the Lord had said through the prophet:"
+],
+[
+23,
+"“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”)."
+],
+[
+24,
+"When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as his wife."
+],
+[
+25,
+"But he had no union with her until she gave birth to a Son. And he gave Him the name Jesus."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "My eyes have seen",
+"ref": "Luke 2:25–38",
+"focus": "Simeon and Anna waited their whole lives, and finally hold the salvation God promised.",
+"q": "How can you wait for Jesus with the same hope Simeon and Anna had?",
+"go": [
+"R.C. Sproul",
+"Song of Simeon",
+"https://learn.ligonier.org/sermons/song-simeon"
+],
+"pass": [
+{
+"h": "Luke 2:25–38",
+"v": [
+[
+25,
+"Now there was a man in Jerusalem named Simeon, who was righteous and devout. He was waiting for the consolation of Israel, and the Holy Spirit was upon him."
+],
+[
+26,
+"The Holy Spirit had revealed to him that he would not see death before he had seen the Lord’s Christ."
+],
+[
+27,
+"Led by the Spirit, he went into the temple courts. And when the parents brought in the child Jesus to do for Him what was customary under the Law,"
+],
+[
+28,
+"Simeon took Him in his arms and blessed God, saying:"
+],
+[
+29,
+"“Sovereign Lord, as You have promised, You now dismiss Your servant in peace."
+],
+[
+30,
+"For my eyes have seen Your salvation,"
+],
+[
+31,
+"which You have prepared in the sight of all people,"
+],
+[
+32,
+"a light for revelation to the Gentiles, and for glory to Your people Israel.”"
+],
+[
+33,
+"The Child’s father and mother were amazed at what was spoken about Him."
+],
+[
+34,
+"Then Simeon blessed them and said to His mother Mary: “Behold, this Child is appointed to cause the rise and fall of many in Israel, and to be a sign that will be spoken against,"
+],
+[
+35,
+"so that the thoughts of many hearts will be revealed—and a sword will pierce your soul as well.”"
+],
+[
+36,
+"There was also a prophetess named Anna, the daughter of Phanuel, of the tribe of Asher, who was well along in years. She had been married for seven years,"
+],
+[
+37,
+"and then was a widow to the age of eighty-four. She never left the temple, but worshiped night and day, fasting and praying."
+],
+[
+38,
+"Coming forward at that moment, she gave thanks to God and spoke about the Child to all who were waiting for the redemption of Jerusalem."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "The Word became flesh",
+"ref": "John 1:1–14",
+"focus": "The Word who was with God and was God became flesh and made His dwelling among us.",
+"q": "What does it mean to you that God came close enough to touch?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Somebody, Nobody",
+"https://bethlehemdiscoverlife.podbean.com/e/somebody-nobody-christmas-at-bethlehem/"
+],
+"pass": [
+{
+"h": "John 1:1–14",
+"v": [
+[
+1,
+"In the beginning was the Word, and the Word was with God, and the Word was God."
+],
+[
+2,
+"He was with God in the beginning."
+],
+[
+3,
+"Through Him all things were made, and without Him nothing was made that has been made."
+],
+[
+4,
+"In Him was life, and that life was the light of men."
+],
+[
+5,
+"The Light shines in the darkness, and the darkness has not overcome it."
+],
+[
+6,
+"There came a man who was sent from God. His name was John."
+],
+[
+7,
+"He came as a witness to testify about the Light, so that through him everyone might believe."
+],
+[
+8,
+"He himself was not the Light, but he came to testify about the Light."
+],
+[
+9,
+"The true Light, who gives light to everyone, was coming into the world."
+],
+[
+10,
+"He was in the world, and though the world was made through Him, the world did not recognize Him."
+],
+[
+11,
+"He came to His own, and His own did not receive Him."
+],
+[
+12,
+"But to all who did receive Him, to those who believed in His name, He gave the right to become children of God—"
+],
+[
+13,
+"children born not of blood, nor of the desire or will of man, but born of God."
+],
+[
+14,
+"The Word became flesh and made His dwelling among us. We have seen His glory, the glory of the one and only Son from the Father, full of grace and truth."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "No room",
+"ref": "Luke 2:1–7",
+"focus": "The Son of God is born in Bethlehem and laid in a manger, because there was no room in the inn.",
+"q": "Is there room for Jesus in your December, or is it already full?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Jewish Hospitality",
+"https://bethlehemdiscoverlife.podbean.com/e/jewish-hospitality-christmas-at-bethlehem/"
+],
+"pass": [
+{
+"h": "Luke 2:1–7",
+"v": [
+[
+1,
+"Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire."
+],
+[
+2,
+"This was the first census to take place while Quirinius was governor of Syria."
+],
+[
+3,
+"And everyone went to his own town to register."
+],
+[
+4,
+"So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David."
+],
+[
+5,
+"He went there to register with Mary, who was pledged to him in marriage and was expecting a child."
+],
+[
+6,
+"While they were there, the time came for her Child to be born."
+],
+[
+7,
+"And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Good news of great joy",
+"ref": "Luke 2:8–20",
+"focus": "To ordinary shepherds: \"Today in the city of David a Savior has been born to you.\"",
+"q": "Who could you share this good news of great joy with this Christmas?",
+"go": [
+"Alistair Begg",
+"A Savior, Christ the Lord",
+"https://www.truthforlife.org/resources/sermon/savior-christ-lord/"
+],
+"pass": [
+{
+"h": "Luke 2:8–20",
+"v": [
+[
+8,
+"And there were shepherds residing in the fields nearby, keeping watch over their flocks by night."
+],
+[
+9,
+"Just then an angel of the Lord stood before them, and the glory of the Lord shone around them, and they were terrified."
+],
+[
+10,
+"But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people:"
+],
+[
+11,
+"Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+],
+[
+12,
+"And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in a manger.”"
+],
+[
+13,
+"And suddenly there appeared with the angel a great multitude of the heavenly host, praising God and saying:"
+],
+[
+14,
+"“Glory to God in the highest, and on earth peace to men on whom His favor rests!”"
+],
+[
+15,
+"When the angels had left them and gone into heaven, the shepherds said to one another, “Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.”"
+],
+[
+16,
+"So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger."
+],
+[
+17,
+"After they had seen the Child, they spread the message they had received about Him."
+],
+[
+18,
+"And all who heard it were amazed at what the shepherds said to them."
+],
+[
+19,
+"But Mary treasured up all these things and pondered them in her heart."
+],
+[
+20,
+"The shepherds returned, glorifying and praising God for all they had heard and seen, which was just as the angel had told them."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "They worshiped Him",
+"ref": "Matthew 2:1–12",
+"focus": "Wise men travel far to worship the child, while Jerusalem's experts stay home.",
+"q": "What would it cost you to go out of your way to worship Jesus this week?",
+"go": [
+"Tim Keller",
+"The Magi and Jesus",
+"https://gospelinlife.com/sermon/the-magi-and-jesus"
+],
+"pass": [
+{
+"h": "Matthew 2:1–12",
+"v": [
+[
+1,
+"After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem,"
+],
+[
+2,
+"asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.”"
+],
+[
+3,
+"When King Herod heard this, he was disturbed, and all Jerusalem with him."
+],
+[
+4,
+"And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born."
+],
+[
+5,
+"“In Bethlehem in Judea,” they replied, “for this is what the prophet has written:"
+],
+[
+6,
+"‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’”"
+],
+[
+7,
+"Then Herod called the Magi secretly and learned from them the exact time the star had appeared."
+],
+[
+8,
+"And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him.”"
+],
+[
+9,
+"After they had heard the king, they went on their way, and the star they had seen in the east went ahead of them until it stood over the place where the Child was."
+],
+[
+10,
+"When they saw the star, they rejoiced with great delight."
+],
+[
+11,
+"On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh."
+],
+[
+12,
+"And having been warned in a dream not to return to Herod, they withdrew to their country by another route."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "He emptied Himself",
+"ref": "Philippians 2:5–11",
+"focus": "Though He was God, Jesus emptied Himself, became a servant, and every knee will bow to Him.",
+"q": "Where could you follow Jesus' humility this Christmas?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Is and Isn't",
+"https://bethlehemdiscoverlife.podbean.com/e/is-and-isn-t-love-came-down/"
+],
+"pass": [
+{
+"h": "Philippians 2:5–11",
+"v": [
+[
+5,
+"Let this mind be in you which was also in Christ Jesus:"
+],
+[
+6,
+"Who, existing in the form of God, did not consider equality with God something to be grasped,"
+],
+[
+7,
+"but emptied Himself, taking the form of a servant, being made in human likeness."
+],
+[
+8,
+"And being found in appearance as a man, He humbled Himself and became obedient to death—even death on a cross."
+],
+[
+9,
+"Therefore God exalted Him to the highest place and gave Him the name above all names,"
+],
+[
+10,
+"that at the name of Jesus every knee should bow, in heaven and on earth and under the earth,"
+],
+[
+11,
+"and every tongue confess that Jesus Christ is Lord, to the glory of God the Father."
+]
+]
+}
+]
+}
+]
 }
 ];
