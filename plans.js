@@ -9715,5 +9715,2094 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-10",
+"y": 2027,
+"m": 9,
+"title": "Grace and Peace",
+"theme": "The letters of Paul",
+"blurb": "Fifteen days with Paul: his story, his letters to churches, and his letters to friends.",
+"library": [
+[
+"Philip Anthony Mitchell",
+"To You in Christ (Ephesians 1:1–2)",
+"How Paul opens his letters: grace and peace.",
+"https://podcasts.apple.com/us/podcast/in-christ-to-you-in-christ-ephesians-1-1-2-philip-anthony/id1788235375?i=1000793283399"
+],
+[
+"Philip Anthony Mitchell",
+"Sealed in Christ (Ephesians 1:11–14)",
+"The Spirit as God's seal and guarantee.",
+"https://podcasts.apple.com/us/podcast/in-christ-sealed-in-christ-ephesians-1-11-14-philip/id1788235375?i=1000798188488"
+],
+[
+"Jason Britt, Bethlehem Church",
+"Step Off the Ladder",
+"Galatians 4: God stepped down to rescue us, so we can stop climbing.",
+"https://bethlehemdiscoverlife.podbean.com/e/step-off-the-ladder-one-of-us-week-2-december-14-2026/"
+],
+[
+"Spencer Haynes, Bethlehem Church",
+"Dead People Don't Climb Ladders",
+"Ephesians 2: grace is the only way to life.",
+"https://bethlehemdiscoverlife.podbean.com/e/dead-people-don-t-climb-ladders-one-of-us-week-1-december-6th-2026/"
+],
+[
+"Tim Keller",
+"The Rescue",
+"Galatians and the gospel that rescues us.",
+"https://gospelinlife.com/sermon/the-rescue/"
+],
+[
+"John Piper",
+"Romans: The Greatest Letter Ever Written",
+"Piper's full sermon series on Romans, for anyone who wants to keep going.",
+"https://www.desiringgod.org/series/romans-the-greatest-letter-ever-written"
+]
+],
+"parts": [
+"Paul's story",
+"Letters to churches",
+"Letters to friends"
+],
+"days": [
+{
+"part": 0,
+"title": "Saul, Saul",
+"ref": "Acts 9:1–19",
+"focus": "On the road to Damascus, the man hunting Christians meets the risen Jesus.",
+"q": "Who do you think is \"too far gone\" for Jesus to reach?",
+"go": [
+"R.C. Sproul",
+"Paul's Conversion",
+"https://learn.ligonier.org/sermons/pauls-conversion"
+],
+"pass": [
+{
+"h": "Acts 9:1–19",
+"v": [
+[
+1,
+"Meanwhile, Saul was still breathing out murderous threats against the disciples of the Lord. He approached the high priest"
+],
+[
+2,
+"and requested letters to the synagogues in Damascus, so that if he found any men or women belonging to the Way, he could bring them as prisoners to Jerusalem."
+],
+[
+3,
+"As Saul drew near to Damascus on his journey, suddenly a light from heaven flashed around him."
+],
+[
+4,
+"He fell to the ground and heard a voice say to him, “Saul, Saul, why do you persecute Me?”"
+],
+[
+5,
+"“Who are You, Lord?” Saul asked. “I am Jesus, whom you are persecuting,” He replied."
+],
+[
+6,
+"“Now get up and go into the city, and you will be told what you must do.”"
+],
+[
+7,
+"The men traveling with Saul stood there speechless. They heard the voice but did not see anyone."
+],
+[
+8,
+"Saul got up from the ground, but when he opened his eyes he could not see a thing. So they led him by the hand into Damascus."
+],
+[
+9,
+"For three days he was without sight, and he did not eat or drink anything."
+],
+[
+10,
+"In Damascus there was a disciple named Ananias. The Lord spoke to him in a vision, “Ananias!” “Here I am, Lord,” he answered."
+],
+[
+11,
+"“Get up!” the Lord told him. “Go to the house of Judas on Straight Street and ask for a man from Tarsus named Saul, for he is praying."
+],
+[
+12,
+"In a vision he has seen a man named Ananias come and place his hands on him to restore his sight.”"
+],
+[
+13,
+"But Ananias answered, “Lord, many people have told me about this man and all the harm he has done to Your saints in Jerusalem."
+],
+[
+14,
+"And now he is here with authority from the chief priests to arrest all who call on Your name.”"
+],
+[
+15,
+"“Go!” said the Lord. “This man is My chosen instrument to carry My name before the Gentiles and their kings, and before the people of Israel."
+],
+[
+16,
+"I will show him how much he must suffer for My name.”"
+],
+[
+17,
+"So Ananias went to the house, and when he arrived, he placed his hands on Saul. “Brother Saul,” he said, “the Lord Jesus, who appeared to you on the road as you were coming here, has sent me so that you may see again and be filled with the Holy Spirit.”"
+],
+[
+18,
+"At that instant, something like scales fell from Saul’s eyes, and his sight was restored. He got up and was baptized,"
+],
+[
+19,
+"and after taking some food, he regained his strength. And he spent several days with the disciples in Damascus."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Not from man",
+"ref": "Galatians 1:11–24",
+"focus": "Paul's gospel came by revelation from Jesus Christ, and the churches praised God for the change in him.",
+"q": "What would people who knew the old you say God has changed?",
+"go": [
+"Tim Keller",
+"No Other Gospel",
+"https://gospelinlife.com/sermon/no-other-gospel/"
+],
+"pass": [
+{
+"h": "Galatians 1:11–24",
+"v": [
+[
+11,
+"For I want you to know, brothers, that the gospel I preached was not devised by man."
+],
+[
+12,
+"I did not receive it from any man, nor was I taught it; rather, I received it by revelation from Jesus Christ."
+],
+[
+13,
+"For you have heard of my former way of life in Judaism, how severely I persecuted the church of God and tried to destroy it."
+],
+[
+14,
+"I was advancing in Judaism beyond many of my contemporaries and was extremely zealous for the traditions of my fathers."
+],
+[
+15,
+"But when God, who set me apart from my mother’s womb and called me by His grace, was pleased"
+],
+[
+16,
+"to reveal His Son in me so that I might preach Him among the Gentiles, I did not rush to consult with flesh and blood,"
+],
+[
+17,
+"nor did I go up to Jerusalem to the apostles who came before me, but I went into Arabia and later returned to Damascus."
+],
+[
+18,
+"Only after three years did I go up to Jerusalem to confer with Cephas, and I stayed with him fifteen days."
+],
+[
+19,
+"But I saw none of the other apostles except James, the Lord’s brother."
+],
+[
+20,
+"I assure you before God that what I am writing to you is no lie."
+],
+[
+21,
+"Later I went to the regions of Syria and Cilicia."
+],
+[
+22,
+"I was personally unknown, however, to the churches of Judea that are in Christ."
+],
+[
+23,
+"They only heard the account: “The man who formerly persecuted us is now preaching the faith he once tried to destroy.”"
+],
+[
+24,
+"And they glorified God because of me."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Loss for Christ",
+"ref": "Philippians 3:4–14",
+"focus": "Paul counts his whole résumé as loss compared to the surpassing excellence of knowing Christ.",
+"q": "What are you holding onto that you'd need to count as loss to gain Christ?",
+"go": [
+"John Piper",
+"That We Might Gain Christ",
+"https://www.desiringgod.org/messages/that-we-might-gain-christ"
+],
+"pass": [
+{
+"h": "Philippians 3:4–14",
+"v": [
+[
+4,
+"though I myself could have such confidence. If anyone else thinks he has grounds for confidence in the flesh, I have more:"
+],
+[
+5,
+"circumcised on the eighth day, of the people of Israel, of the tribe of Benjamin; a Hebrew of Hebrews; as to the law, a Pharisee;"
+],
+[
+6,
+"as to zeal, persecuting the church; as to righteousness in the law, faultless."
+],
+[
+7,
+"But whatever was gain to me I count as loss for the sake of Christ."
+],
+[
+8,
+"More than that, I count all things as loss compared to the surpassing excellence of knowing Christ Jesus my Lord, for whom I have lost all things. I consider them rubbish, that I may gain Christ"
+],
+[
+9,
+"and be found in Him, not having my own righteousness from the law, but that which is through faith in Christ, the righteousness from God on the basis of faith."
+],
+[
+10,
+"I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death,"
+],
+[
+11,
+"and so, somehow, to attain to the resurrection from the dead."
+],
+[
+12,
+"Not that I have already obtained all this, or have already been made perfect, but I press on to take hold of that for which Christ Jesus took hold of me."
+],
+[
+13,
+"Brothers, I do not consider myself yet to have taken hold of it. But one thing I do: Forgetting what is behind and straining toward what is ahead,"
+],
+[
+14,
+"I press on toward the goal to win the prize of God’s heavenly calling in Christ Jesus."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The worst of sinners",
+"ref": "1 Timothy 1:12–17",
+"focus": "Christ Jesus came to save sinners, of whom Paul says he is the worst, to show His perfect patience.",
+"q": "Do you believe your past is the place God most wants to show His mercy?",
+"go": [
+"Alistair Begg",
+"The Worst Sinner of Them All",
+"https://www.truthforlife.org/resources/sermon/the-worst-sinner-of-them-all/"
+],
+"pass": [
+{
+"h": "1 Timothy 1:12–17",
+"v": [
+[
+12,
+"I thank Christ Jesus our Lord, who has strengthened me, that He considered me faithful and appointed me to service."
+],
+[
+13,
+"I was formerly a blasphemer, a persecutor, and a violent man; yet because I had acted in ignorance and unbelief, I was shown mercy."
+],
+[
+14,
+"And the grace of our Lord overflowed to me, along with the faith and love that are in Christ Jesus."
+],
+[
+15,
+"This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst."
+],
+[
+16,
+"But for this very reason I was shown mercy, so that in me, the worst of sinners, Christ Jesus might display His perfect patience as an example to those who would believe in Him for eternal life."
+],
+[
+17,
+"Now to the King eternal, immortal, and invisible, the only God, be honor and glory forever and ever. Amen."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Strength in weakness",
+"ref": "2 Corinthians 11:23–30; 12:7–10",
+"focus": "Beaten, shipwrecked, and given a thorn, Paul hears: \"My grace is sufficient for you.\"",
+"q": "What weakness are you hiding that God might want to show His power through?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Change the Scoreboard",
+"https://bethlehemdiscoverlife.podbean.com/e/change-the-scoreboard-good-news-week-8-october-4th-2026/"
+],
+"pass": [
+{
+"h": "2 Corinthians 11:23–30",
+"v": [
+[
+23,
+"Are they servants of Christ? (I am speaking as if I were out of my mind.) I am so much more: in harder labor, in more imprisonments, in worse beatings, in frequent danger of death."
+],
+[
+24,
+"Five times I received from the Jews the forty lashes minus one."
+],
+[
+25,
+"Three times I was beaten with rods, once I was stoned, three times I was shipwrecked. I spent a night and a day in the open sea."
+],
+[
+26,
+"In my frequent journeys, I have been in danger from rivers and from bandits, in danger from my countrymen and from the Gentiles, in danger in the city and in the country, in danger on the sea and among false brothers,"
+],
+[
+27,
+"in labor and toil and often without sleep, in hunger and thirst and often without food, in cold and exposure."
+],
+[
+28,
+"Apart from these external trials, I face daily the pressure of my concern for all the churches."
+],
+[
+29,
+"Who is weak, and I am not weak? Who is led into sin, and I do not burn with grief?"
+],
+[
+30,
+"If I must boast, I will boast of the things that show my weakness."
+]
+]
+},
+{
+"h": "2 Corinthians 12:7–10",
+"v": [
+[
+7,
+"or because of these surpassingly great revelations. So to keep me from becoming conceited, I was given a thorn in my flesh, a messenger of Satan, to torment me."
+],
+[
+8,
+"Three times I pleaded with the Lord to take it away from me."
+],
+[
+9,
+"But He said to me, “My grace is sufficient for you, for My power is perfected in weakness.” Therefore I will boast all the more gladly in my weaknesses, so that the power of Christ may rest on me."
+],
+[
+10,
+"That is why, for the sake of Christ, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Not ashamed",
+"ref": "Romans 1:16–17; 3:21–26",
+"focus": "The gospel is God's power to save, and His righteousness comes as a gift through faith in Jesus.",
+"q": "Where are you still trying to earn what God gives as a gift?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Faith in the Finished Work",
+"https://bethlehemdiscoverlife.podbean.com/e/faith-in-the-finished-work-essentials/"
+],
+"pass": [
+{
+"h": "Romans 1:16–17",
+"v": [
+[
+16,
+"I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek."
+],
+[
+17,
+"For the gospel reveals the righteousness of God that comes by faith from start to finish, just as it is written: “The righteous will live by faith.”"
+]
+]
+},
+{
+"h": "Romans 3:21–26",
+"v": [
+[
+21,
+"But now, apart from the law, the righteousness of God has been revealed, as attested by the Law and the Prophets."
+],
+[
+22,
+"And this righteousness from God comes through faith in Jesus Christ to all who believe. There is no distinction,"
+],
+[
+23,
+"for all have sinned and fall short of the glory of God,"
+],
+[
+24,
+"and are justified freely by His grace through the redemption that is in Christ Jesus."
+],
+[
+25,
+"God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand."
+],
+[
+26,
+"He did this to demonstrate His righteousness at the present time, so as to be just and to justify the one who has faith in Jesus."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Peace with God",
+"ref": "Romans 5:1–11",
+"focus": "Justified through faith, we have peace with God; while we were still sinners, Christ died for us.",
+"q": "How would today feel different if you really believed you are at peace with God?",
+"go": [
+"David Platt",
+"Peace with God (Romans 5:1)",
+"https://radical.net/podcasts/pray-the-word/peace-with-god-romans-51"
+],
+"pass": [
+{
+"h": "Romans 5:1–11",
+"v": [
+[
+1,
+"Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ,"
+],
+[
+2,
+"through whom we have gained access by faith into this grace in which we stand. And we rejoice in the hope of the glory of God."
+],
+[
+3,
+"Not only that, but we also rejoice in our sufferings, because we know that suffering produces perseverance;"
+],
+[
+4,
+"perseverance, character; and character, hope."
+],
+[
+5,
+"And hope does not disappoint us, because God has poured out His love into our hearts through the Holy Spirit, whom He has given us."
+],
+[
+6,
+"For at just the right time, while we were still powerless, Christ died for the ungodly."
+],
+[
+7,
+"Very rarely will anyone die for a righteous man, though for a good man someone might possibly dare to die."
+],
+[
+8,
+"But God proves His love for us in this: While we were still sinners, Christ died for us."
+],
+[
+9,
+"Therefore, since we have now been justified by His blood, how much more shall we be saved from wrath through Him!"
+],
+[
+10,
+"For if, when we were enemies of God, we were reconciled to Him through the death of His Son, how much more, having been reconciled, shall we be saved through His life!"
+],
+[
+11,
+"Not only that, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received reconciliation."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Nothing can separate",
+"ref": "Romans 8:28–39",
+"focus": "If God is for us, who can be against us? Nothing can separate us from His love in Christ.",
+"q": "What fear would lose its grip if you believed nothing can separate you from God's love?",
+"go": [
+"John Piper",
+"God Did Not Spare His Own Son",
+"https://www.desiringgod.org/messages/god-did-not-spare-his-own-son"
+],
+"pass": [
+{
+"h": "Romans 8:28–39",
+"v": [
+[
+28,
+"And we know that God works all things together for the good of those who love Him, who are called according to His purpose."
+],
+[
+29,
+"For those God foreknew, He also predestined to be conformed to the image of His Son, so that He would be the firstborn among many brothers."
+],
+[
+30,
+"And those He predestined, He also called; those He called, He also justified; those He justified, He also glorified."
+],
+[
+31,
+"What then shall we say in response to these things? If God is for us, who can be against us?"
+],
+[
+32,
+"He who did not spare His own Son but gave Him up for us all, how will He not also, along with Him, freely give us all things?"
+],
+[
+33,
+"Who will bring any charge against God’s elect? It is God who justifies."
+],
+[
+34,
+"Who is there to condemn us? For Christ Jesus, who died, and more than that was raised to life, is at the right hand of God—and He is interceding for us."
+],
+[
+35,
+"Who shall separate us from the love of Christ? Shall trouble or distress or persecution or famine or nakedness or danger or sword?"
+],
+[
+36,
+"As it is written: “For Your sake we face death all day long; we are considered as sheep to be slaughtered.”"
+],
+[
+37,
+"No, in all these things we are more than conquerors through Him who loved us."
+],
+[
+38,
+"For I am convinced that neither death nor life, neither angels nor principalities, neither the present nor the future, nor any powers,"
+],
+[
+39,
+"neither height nor depth, nor anything else in all creation, will be able to separate us from the love of God that is in Christ Jesus our Lord."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "The most excellent way",
+"ref": "1 Corinthians 13:1–13",
+"focus": "Without love, gifts and knowledge and sacrifice are nothing. Love is patient, love is kind.",
+"q": "Which line of 1 Corinthians 13 is hardest for you to live right now?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"The Most Excellent Way",
+"https://bethlehemdiscoverlife.podbean.com/e/the-most-excellent-way-good-news-week-7-september-27th-2026/"
+],
+"pass": [
+{
+"h": "1 Corinthians 13:1–13",
+"v": [
+[
+1,
+"If I speak in the tongues of men and of angels, but have not love, I am only a ringing gong or a clanging cymbal."
+],
+[
+2,
+"If I have the gift of prophecy and can fathom all mysteries and all knowledge, and if I have absolute faith so as to move mountains, but have not love, I am nothing."
+],
+[
+3,
+"If I give all I possess to the poor and exult in the surrender of my body, but have not love, I gain nothing."
+],
+[
+4,
+"Love is patient, love is kind. It does not envy, it does not boast, it is not proud."
+],
+[
+5,
+"It is not rude, it is not self-seeking, it is not easily angered, it keeps no account of wrongs."
+],
+[
+6,
+"Love takes no pleasure in evil, but rejoices in the truth."
+],
+[
+7,
+"It bears all things, believes all things, hopes all things, endures all things."
+],
+[
+8,
+"Love never fails. But where there are prophecies, they will cease; where there are tongues, they will be restrained; where there is knowledge, it will be dismissed."
+],
+[
+9,
+"For we know in part and we prophesy in part,"
+],
+[
+10,
+"but when the perfect comes, the partial passes away."
+],
+[
+11,
+"When I was a child, I talked like a child, I thought like a child, I reasoned like a child. When I became a man, I set aside childish ways."
+],
+[
+12,
+"Now we see but a dim reflection as in a mirror; then we shall see face to face. Now I know in part; then I shall know fully, even as I am fully known."
+],
+[
+13,
+"And now these three remain: faith, hope, and love; but the greatest of these is love."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Every spiritual blessing",
+"ref": "Ephesians 1:3–14",
+"focus": "Chosen, adopted, redeemed, forgiven, and sealed: every spiritual blessing is ours in Christ.",
+"q": "Which of these blessings do you most need to remember today?",
+"go": [
+"Philip Anthony Mitchell",
+"Blessed in Christ (Ephesians 1:3–6)",
+"https://podcasts.apple.com/us/podcast/in-christ-blessed-in-christ-ephesians-1-3-6-philip/id1788235375?i=1000793283212"
+],
+"pass": [
+{
+"h": "Ephesians 1:3–14",
+"v": [
+[
+3,
+"Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly realms."
+],
+[
+4,
+"For He chose us in Him before the foundation of the world to be holy and blameless in His presence. In love"
+],
+[
+5,
+"He predestined us for adoption as His sons through Jesus Christ, according to the good pleasure of His will,"
+],
+[
+6,
+"to the praise of His glorious grace, which He has freely given us in the Beloved One."
+],
+[
+7,
+"In Him we have redemption through His blood, the forgiveness of our trespasses, according to the riches of His grace"
+],
+[
+8,
+"that He lavished on us with all wisdom and understanding."
+],
+[
+9,
+"And He has made known to us the mystery of His will according to His good pleasure, which He purposed in Christ"
+],
+[
+10,
+"as a plan for the fullness of time, to bring all things in heaven and on earth together in Christ."
+],
+[
+11,
+"In Him we were also chosen as God’s own, having been predestined according to the plan of Him who works out everything by the counsel of His will,"
+],
+[
+12,
+"in order that we, who were the first to hope in Christ, would be for the praise of His glory."
+],
+[
+13,
+"And in Him, having heard and believed the word of truth—the gospel of your salvation—you were sealed with the promised Holy Spirit,"
+],
+[
+14,
+"who is the pledge of our inheritance until the redemption of those who are God’s possession, to the praise of His glory."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "More than a slave",
+"ref": "Philemon 1:4–21",
+"focus": "Paul asks Philemon to welcome back his runaway slave Onesimus as a dear brother.",
+"q": "Who do you need to welcome back as a brother or sister in Christ?",
+"go": [
+"BibleProject",
+"Philemon (video overview)",
+"https://bibleproject.com/videos/philemon/"
+],
+"pass": [
+{
+"h": "Philemon 1:4–21",
+"v": [
+[
+4,
+"I always thank my God, remembering you in my prayers,"
+],
+[
+5,
+"because I hear about your faith in the Lord Jesus and your love for all the saints."
+],
+[
+6,
+"I pray that your partnership in the faith may become effective as you fully acknowledge every good thing that is ours in Christ."
+],
+[
+7,
+"I take great joy and encouragement in your love, because you, brother, have refreshed the hearts of the saints."
+],
+[
+8,
+"So although in Christ I am bold enough to order you to do what is proper,"
+],
+[
+9,
+"I prefer to appeal on the basis of love. For I, Paul, am now aged, and a prisoner of Christ Jesus as well."
+],
+[
+10,
+"I appeal to you for my child Onesimus, whose father I became while I was in chains."
+],
+[
+11,
+"Formerly he was useless to you, but now he has become useful both to you and to me."
+],
+[
+12,
+"I am sending back to you him who is my very heart."
+],
+[
+13,
+"I would have liked to keep him with me, so that on your behalf he could minister to me in my chains for the gospel."
+],
+[
+14,
+"But I did not want to do anything without your consent, so that your goodness will not be out of compulsion, but by your own free will."
+],
+[
+15,
+"For perhaps this is why he was separated from you for a while, so that you might have him back for good—"
+],
+[
+16,
+"no longer as a slave, but better than a slave, as a beloved brother. He is especially beloved to me, but even more so to you, both in person and in the Lord."
+],
+[
+17,
+"So if you consider me a partner, receive him as you would receive me."
+],
+[
+18,
+"But if he has wronged you in any way or owes you anything, charge it to my account."
+],
+[
+19,
+"I, Paul, write this with my own hand. I will repay it—not to mention that you owe me your very self."
+],
+[
+20,
+"Yes, brother, let me have some benefit from you in the Lord. Refresh my heart in Christ."
+],
+[
+21,
+"Confident of your obedience, I write to you, knowing that you will do even more than I ask."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Train for godliness",
+"ref": "1 Timothy 4:6–16",
+"focus": "Train yourself for godliness, and set an example in speech, conduct, love, faith, and purity.",
+"q": "What is one spiritual habit you could \"train\" in this month?",
+"go": [
+"David Platt",
+"Be an Example (1 Timothy 4:12)",
+"https://www.buzzsprout.com/112848/episodes/13849425-be-an-example-1-timothy-4-12"
+],
+"pass": [
+{
+"h": "1 Timothy 4:6–16",
+"v": [
+[
+6,
+"By pointing out these things to the brothers, you will be a good servant of Christ Jesus, nourished by the words of faith and sound instruction that you have followed."
+],
+[
+7,
+"But reject irreverent, silly myths. Instead, train yourself for godliness."
+],
+[
+8,
+"For physical exercise is of limited value, but godliness is valuable in every way, holding promise for the present life and for the one to come."
+],
+[
+9,
+"This is a trustworthy saying, worthy of full acceptance."
+],
+[
+10,
+"To this end we labor and strive, because we have set our hope on the living God, who is the Savior of everyone, and especially of those who believe."
+],
+[
+11,
+"Command and teach these things."
+],
+[
+12,
+"Let no one despise your youth, but set an example for the believers in speech, in conduct, in love, in faith, in purity."
+],
+[
+13,
+"Until I come, devote yourself to the public reading of Scripture, to exhortation, and to teaching."
+],
+[
+14,
+"Do not neglect the gift that is in you, which was given you through the prophecy spoken over you at the laying on of the hands of the elders."
+],
+[
+15,
+"Be diligent in these matters and absorbed in them, so that your progress will be evident to all."
+],
+[
+16,
+"Pay close attention to your life and to your teaching. Persevere in these things, for by so doing you will save both yourself and those who hear you."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Fan into flame",
+"ref": "2 Timothy 1:3–14",
+"focus": "Fan into flame the gift of God; He gave us a spirit of power, love, and self-control, not fear.",
+"q": "What gift of God in you has cooled and needs fanning into flame?",
+"go": [
+"Charles Stanley",
+"Rekindling the Flame of Our Ministry",
+"https://www.intouch.org/watch/sermons/rekindling-the-flame-of-our-ministry"
+],
+"pass": [
+{
+"h": "2 Timothy 1:3–14",
+"v": [
+[
+3,
+"I thank God, whom I serve with a clear conscience as did my forefathers, as I constantly remember you night and day in my prayers."
+],
+[
+4,
+"Recalling your tears, I long to see you so that I may be filled with joy."
+],
+[
+5,
+"I am reminded of your sincere faith, which first dwelt in your grandmother Lois and your mother Eunice, and I am convinced is in you as well."
+],
+[
+6,
+"For this reason I remind you to fan into flame the gift of God, which is in you through the laying on of my hands."
+],
+[
+7,
+"For God has not given us a spirit of fear, but of power, love, and self-control."
+],
+[
+8,
+"So do not be ashamed of the testimony of our Lord, or of me, His prisoner. Instead, join me in suffering for the gospel by the power of God."
+],
+[
+9,
+"He has saved us and called us to a holy calling, not because of our works, but by His own purpose and by the grace He granted us in Christ Jesus before time began."
+],
+[
+10,
+"And now He has revealed this grace through the appearing of our Savior, Christ Jesus, who has abolished death and illuminated the way to life and immortality through the gospel,"
+],
+[
+11,
+"to which I was appointed as a preacher, an apostle, and a teacher."
+],
+[
+12,
+"For this reason, even though I suffer as I do, I am not ashamed; for I know whom I have believed, and I am convinced that He is able to guard what I have entrusted to Him for that day."
+],
+[
+13,
+"Hold on to the pattern of sound teaching you have heard from me, with the faith and love that are in Christ Jesus."
+],
+[
+14,
+"Guard the treasure entrusted to you, with the help of the Holy Spirit who dwells in us."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "God-breathed",
+"ref": "2 Timothy 3:10–17",
+"focus": "All Scripture is God-breathed and useful, so the man of God is fully equipped for every good work.",
+"q": "How has Scripture corrected or trained you this year?",
+"go": [
+"David Platt",
+"The Power of Scripture (2 Timothy 3:16–17)",
+"https://www.buzzsprout.com/112848/episodes/13879104-the-power-of-scripture-2-timothy-3-16-17"
+],
+"pass": [
+{
+"h": "2 Timothy 3:10–17",
+"v": [
+[
+10,
+"You, however, have observed my teaching, my conduct, my purpose, my faith, my patience, my love, my perseverance,"
+],
+[
+11,
+"my persecutions, and the sufferings that came upon me in Antioch, Iconium, and Lystra. What persecutions I endured! Yet the Lord rescued me from all of them."
+],
+[
+12,
+"Indeed, all who desire to live godly lives in Christ Jesus will be persecuted,"
+],
+[
+13,
+"while evil men and imposters go from bad to worse, deceiving and being deceived."
+],
+[
+14,
+"But as for you, continue in the things you have learned and firmly believed, since you know from whom you have learned them."
+],
+[
+15,
+"From infancy you have known the Holy Scriptures, which are able to make you wise for salvation through faith in Christ Jesus."
+],
+[
+16,
+"All Scripture is God-breathed and is useful for instruction, for conviction, for correction, and for training in righteousness,"
+],
+[
+17,
+"so that the man of God may be complete, fully equipped for every good work."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Finished the race",
+"ref": "2 Timothy 4:1–8",
+"focus": "Near the end, Paul writes: I have fought the good fight, I have finished the race, I have kept the faith.",
+"q": "What would you want to be able to say at the end of your race?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"What Race Are You Running?",
+"https://bethlehemdiscoverlife.podbean.com/e/what-race-are-you-running-good-news-week-6-september-13th-2026/"
+],
+"pass": [
+{
+"h": "2 Timothy 4:1–8",
+"v": [
+[
+1,
+"I charge you in the presence of God and of Christ Jesus, who will judge the living and the dead, and in view of His appearing and His kingdom:"
+],
+[
+2,
+"Preach the word; be prepared in season and out of season; reprove, rebuke, and encourage with every form of patient instruction."
+],
+[
+3,
+"For the time will come when men will not tolerate sound doctrine, but with itching ears they will gather around themselves teachers to suit their own desires."
+],
+[
+4,
+"So they will turn their ears away from the truth and turn aside to myths."
+],
+[
+5,
+"But you, be sober in all things, endure hardship, do the work of an evangelist, fulfill your ministry."
+],
+[
+6,
+"For I am already being poured out like a drink offering, and the time of my departure is at hand."
+],
+[
+7,
+"I have fought the good fight, I have finished the race, I have kept the faith."
+],
+[
+8,
+"From now on there is laid up for me the crown of righteousness, which the Lord, the righteous Judge, will award to me on that day—and not only to me, but to all who crave His appearing."
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "2027-11",
+"y": 2027,
+"m": 10,
+"title": "Give Thanks",
+"theme": "Gratitude and generosity",
+"blurb": "Fifteen days on remembering what God has done, giving thanks in everything, and living generously.",
+"library": [
+[
+"Jason Britt, Bethlehem Church",
+"One Heart, One Soul",
+"When the church is at its best, God does what only God can do.",
+"https://bethlehemdiscoverlife.podbean.com/e/one-heart-one-soul-won-t-back-down/"
+],
+[
+"Bryce Crawford",
+"Luke Series Chapter 17 (EP 165)",
+"A walk through Luke 17, including the ten lepers.",
+"https://www.tapesearch.com/episode/luke-series-chapter-17-ep-165/MNgUyB74tzpzSv7knWacPY"
+],
+[
+"Tim Mackie, BibleProject",
+"Abundance or Scarcity",
+"Generosity in Scripture, starting from Jesus on worry in Luke 12.",
+"https://bibleproject.com/podcasts/abundance-or-scarcity/"
+],
+[
+"Francis Chan",
+"When Jesus Is Known, Giving Is Easy",
+"Why knowing Jesus frees us to give.",
+"https://www.crazylove.org/messages/142"
+],
+[
+"Charles Stanley",
+"Thanksgiving Every Day",
+"Making thanks a daily habit, not a once-a-year holiday.",
+"https://www.intouch.org/watch/sermons/thanksgiving-every-day"
+],
+[
+"Tim Mackie, BibleProject",
+"God as the Generous Host",
+"Reading Genesis through God's generosity, and our urge to grab.",
+"https://bibleproject.com/podcasts/god-generous-host/"
+]
+],
+"parts": [
+"Remember",
+"Give thanks in everything",
+"Generous living"
+],
+"days": [
+{
+"part": 0,
+"title": "Do not forget",
+"ref": "Deuteronomy 8:1–18",
+"focus": "When you eat and are satisfied, bless the LORD, and be careful not to forget Him.",
+"q": "What good thing in your life have you started to take for granted?",
+"go": [
+"David Platt",
+"Not by Bread Alone (Deuteronomy 8:3)",
+"https://radical.net/podcasts/pray-the-word/not-by-bread-alone-deuteronomy-83"
+],
+"pass": [
+{
+"h": "Deuteronomy 8:1–18",
+"v": [
+[
+1,
+"You must carefully follow every commandment I am giving you today, so that you may live and multiply, and enter and possess the land that the LORD swore to give your fathers."
+],
+[
+2,
+"Remember that these forty years the LORD your God led you all the way in the wilderness, so that He might humble you and test you in order to know what was in your heart, whether or not you would keep His commandments."
+],
+[
+3,
+"He humbled you, and in your hunger He gave you manna to eat, which neither you nor your fathers had known, so that you might understand that man does not live on bread alone, but on every word that comes from the mouth of the LORD."
+],
+[
+4,
+"Your clothing did not wear out and your feet did not swell during these forty years."
+],
+[
+5,
+"So know in your heart that just as a man disciplines his son, so the LORD your God disciplines you."
+],
+[
+6,
+"Therefore you shall keep the commandments of the LORD your God, walking in His ways and fearing Him."
+],
+[
+7,
+"For the LORD your God is bringing you into a good land, a land of brooks and fountains and springs that flow through the valleys and hills;"
+],
+[
+8,
+"a land of wheat, barley, vines, fig trees, and pomegranates; a land of olive oil and honey;"
+],
+[
+9,
+"a land where you will eat food without scarcity, where you will lack nothing; a land whose rocks are iron and whose hills are ready to be mined for copper."
+],
+[
+10,
+"When you eat and are satisfied, you are to bless the LORD your God for the good land that He has given you."
+],
+[
+11,
+"Be careful not to forget the LORD your God by failing to keep His commandments and ordinances and statutes, which I am giving you this day."
+],
+[
+12,
+"Otherwise, when you eat and are satisfied, when you build fine houses in which to dwell,"
+],
+[
+13,
+"and when your herds and flocks grow large and your silver and gold increase and all that you have is multiplied,"
+],
+[
+14,
+"then your heart will become proud, and you will forget the LORD your God who brought you out of the land of Egypt, out of the house of slavery."
+],
+[
+15,
+"He led you through the vast and terrifying wilderness with its venomous snakes and scorpions, a thirsty and waterless land. He brought you water from the rock of flint."
+],
+[
+16,
+"He fed you in the wilderness with manna that your fathers had not known, in order to humble you and test you, so that in the end He might cause you to prosper."
+],
+[
+17,
+"You might say in your heart, “The power and strength of my hands have made this wealth for me.”"
+],
+[
+18,
+"But remember that it is the LORD your God who gives you the power to gain wealth, in order to confirm His covenant that He swore to your fathers even to this day."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "All His benefits",
+"ref": "Psalm 103:1–22",
+"focus": "Bless the LORD, O my soul, and do not forget all His kind deeds.",
+"q": "List three of God's \"kind deeds\" toward you this year.",
+"go": [
+"Kevin Miller, Bethlehem Church",
+"Remember the Benefits",
+"https://bethlehemdiscoverlife.podbean.com/e/remember-the-benefits-summer-at-bethlehem-a-series-in-psalms/"
+],
+"pass": [
+{
+"h": "Psalm 103:1–22",
+"v": [
+[
+1,
+"Of David. Bless the LORD, O my soul; all that is within me, bless His holy name."
+],
+[
+2,
+"Bless the LORD, O my soul, and do not forget all His kind deeds—"
+],
+[
+3,
+"He who forgives all your iniquities and heals all your diseases,"
+],
+[
+4,
+"who redeems your life from the Pit and crowns you with loving devotion and compassion,"
+],
+[
+5,
+"who satisfies you with good things, so that your youth is renewed like the eagle’s."
+],
+[
+6,
+"The LORD executes righteousness and justice for all the oppressed."
+],
+[
+7,
+"He made known His ways to Moses, His deeds to the people of Israel."
+],
+[
+8,
+"The LORD is compassionate and gracious, slow to anger, abounding in loving devotion."
+],
+[
+9,
+"He will not always accuse us, nor harbor His anger forever."
+],
+[
+10,
+"He has not dealt with us according to our sins or repaid us according to our iniquities."
+],
+[
+11,
+"For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him."
+],
+[
+12,
+"As far as the east is from the west, so far has He removed our transgressions from us."
+],
+[
+13,
+"As a father has compassion on his children, so the LORD has compassion on those who fear Him."
+],
+[
+14,
+"For He knows our frame; He is mindful that we are dust."
+],
+[
+15,
+"As for man, his days are like grass—he blooms like a flower of the field;"
+],
+[
+16,
+"when the wind passes over, it vanishes, and its place remembers it no more."
+],
+[
+17,
+"But from everlasting to everlasting the loving devotion of the LORD extends to those who fear Him, and His righteousness to their children’s children—"
+],
+[
+18,
+"to those who keep His covenant and remember to obey His precepts."
+],
+[
+19,
+"The LORD has established His throne in heaven, and His kingdom rules over all."
+],
+[
+20,
+"Bless the LORD, all His angels mighty in strength who carry out His word, who hearken to the voice of His command."
+],
+[
+21,
+"Bless the LORD, all His hosts, you servants who do His will."
+],
+[
+22,
+"Bless the LORD, all His works in all places of His dominion. Bless the LORD, O my soul!"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The one who came back",
+"ref": "Luke 17:11–19",
+"focus": "Ten lepers are healed, and only one comes back praising God.",
+"q": "What has God done for you that you never went back to thank Him for?",
+"go": [
+"CJ Moneke, Bethlehem Church",
+"Gratitude",
+"https://bethlehemdiscoverlife.podbean.com/e/gratitude-november-29-2026/"
+],
+"pass": [
+{
+"h": "Luke 17:11–19",
+"v": [
+[
+11,
+"While Jesus was on His way to Jerusalem, He was passing between Samaria and Galilee."
+],
+[
+12,
+"As He entered one of the villages, He was met by ten lepers. They stood at a distance"
+],
+[
+13,
+"and raised their voices, shouting, “Jesus, Master, have mercy on us!”"
+],
+[
+14,
+"When Jesus saw them, He said, “Go, show yourselves to the priests.” And as they were on their way, they were cleansed."
+],
+[
+15,
+"When one of them saw that he was healed, he came back, praising God in a loud voice."
+],
+[
+16,
+"He fell facedown at Jesus’ feet in thanksgiving to Him—and he was a Samaritan."
+],
+[
+17,
+"“Were not all ten cleansed?” Jesus asked. “Where then are the other nine?"
+],
+[
+18,
+"Was no one found except this foreigner to return and give glory to God?”"
+],
+[
+19,
+"Then Jesus said to him, “Rise and go; your faith has made you well!”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Enter with thanksgiving",
+"ref": "Psalm 100:1–5",
+"focus": "Enter His gates with thanksgiving and His courts with praise.",
+"q": "How could you come into worship this Sunday already thankful?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"More Than a Song",
+"https://bethlehemdiscoverlife.podbean.com/e/more-than-a-song-we-are-bethlehem/"
+],
+"pass": [
+{
+"h": "Psalm 100:1–5",
+"v": [
+[
+1,
+"A Psalm of thanksgiving. Make a joyful noise to the LORD, all the earth."
+],
+[
+2,
+"Serve the LORD with gladness; come into His presence with joyful songs."
+],
+[
+3,
+"Know that the LORD is God. It is He who made us, and we are His; we are His people, and the sheep of His pasture."
+],
+[
+4,
+"Enter His gates with thanksgiving and His courts with praise; give thanks to Him and bless His name."
+],
+[
+5,
+"For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "His love endures forever",
+"ref": "Psalm 136:1–9; 136:23–26",
+"focus": "Give thanks to the LORD, for He is good. His loving devotion endures forever.",
+"q": "Write your own line: \"He ___, for His loving devotion endures forever.\"",
+"go": [
+"Alistair Begg",
+"Thanksgiving 101",
+"https://truthforlife.org/resources/sermon/thanksgiving-101"
+],
+"pass": [
+{
+"h": "Psalm 136:1–9",
+"v": [
+[
+1,
+"Give thanks to the LORD, for He is good. His loving devotion endures forever."
+],
+[
+2,
+"Give thanks to the God of gods. His loving devotion endures forever."
+],
+[
+3,
+"Give thanks to the Lord of lords. His loving devotion endures forever."
+],
+[
+4,
+"He alone does great wonders. His loving devotion endures forever."
+],
+[
+5,
+"By His insight He made the heavens. His loving devotion endures forever."
+],
+[
+6,
+"He spread out the earth upon the waters. His loving devotion endures forever."
+],
+[
+7,
+"He made the great lights—His loving devotion endures forever."
+],
+[
+8,
+"the sun to rule the day, His loving devotion endures forever."
+],
+[
+9,
+"the moon and stars to govern the night. His loving devotion endures forever."
+]
+]
+},
+{
+"h": "Psalm 136:23–26",
+"v": [
+[
+23,
+"He remembered us in our low estate His loving devotion endures forever."
+],
+[
+24,
+"and freed us from our enemies. His loving devotion endures forever."
+],
+[
+25,
+"He gives food to every creature. His loving devotion endures forever."
+],
+[
+26,
+"Give thanks to the God of heaven! His loving devotion endures forever."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "With thanksgiving",
+"ref": "Philippians 4:4–9",
+"focus": "Rejoice in the Lord always, and in everything, with thanksgiving, bring your requests to God.",
+"q": "What worry could you turn into a prayer with thanksgiving today?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Joy",
+"https://bethlehemdiscoverlife.podbean.com/e/joy-thanksgiving/"
+],
+"pass": [
+{
+"h": "Philippians 4:4–9",
+"v": [
+[
+4,
+"Rejoice in the Lord always. I will say it again: Rejoice!"
+],
+[
+5,
+"Let your gentleness be apparent to all. The Lord is near."
+],
+[
+6,
+"Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God."
+],
+[
+7,
+"And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+],
+[
+8,
+"Finally, brothers, whatever is true, whatever is honorable, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think on these things."
+],
+[
+9,
+"Whatever you have learned or received or heard from me, or seen in me, put it into practice. And the God of peace will be with you."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "In every circumstance",
+"ref": "1 Thessalonians 5:16–24",
+"focus": "Rejoice at all times, pray without ceasing, give thanks in every circumstance.",
+"q": "What circumstance are you finding it hardest to give thanks in?",
+"go": [
+"John Piper",
+"Glorify God by Giving Thanks",
+"https://www.desiringgod.org/solid-joys/glorify-god-by-giving-thanks"
+],
+"pass": [
+{
+"h": "1 Thessalonians 5:16–24",
+"v": [
+[
+16,
+"Rejoice at all times."
+],
+[
+17,
+"Pray without ceasing."
+],
+[
+18,
+"Give thanks in every circumstance, for this is God’s will for you in Christ Jesus."
+],
+[
+19,
+"Do not extinguish the Spirit."
+],
+[
+20,
+"Do not treat prophecies with contempt,"
+],
+[
+21,
+"but test all things. Hold fast to what is good."
+],
+[
+22,
+"Abstain from every form of evil."
+],
+[
+23,
+"Now may the God of peace Himself sanctify you completely, and may your entire spirit, soul, and body be kept blameless at the coming of our Lord Jesus Christ."
+],
+[
+24,
+"The One who calls you is faithful, and He will do it."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Overflowing",
+"ref": "Colossians 2:6–7; Ephesians 5:18–20",
+"focus": "Rooted in Christ and overflowing with thankfulness, always giving thanks for everything.",
+"q": "What would it look like for thanks to overflow in your home this week?",
+"go": [
+"Charles Stanley",
+"Overflowing with Gratitude",
+"https://www.intouch.org/watch/sermons/overflowing-with-gratitude"
+],
+"pass": [
+{
+"h": "Colossians 2:6–7",
+"v": [
+[
+6,
+"Therefore, just as you have received Christ Jesus as Lord, continue to walk in Him,"
+],
+[
+7,
+"rooted and built up in Him, established in the faith as you were taught, and overflowing with thankfulness."
+]
+]
+},
+{
+"h": "Ephesians 5:18–20",
+"v": [
+[
+18,
+"Do not get drunk on wine, which leads to reckless indiscretion. Instead, be filled with the Spirit."
+],
+[
+19,
+"Speak to one another with psalms, hymns, and spiritual songs. Sing and make music in your hearts to the Lord,"
+],
+[
+20,
+"always giving thanks to God the Father for everything in the name of our Lord Jesus Christ."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Yet I will rejoice",
+"ref": "Habakkuk 3:17–19",
+"focus": "Though the fig tree does not bud and the fields yield no food, yet I will rejoice in the LORD.",
+"q": "What \"though\" are you facing, and can you add \"yet I will rejoice\"?",
+"go": [
+"David Platt",
+"Rejoicing in Despair (Habakkuk 3:17–18)",
+"https://www.buzzsprout.com/112848/episodes/11834536-rejoicing-in-despair-habakkuk-3-17-18"
+],
+"pass": [
+{
+"h": "Habakkuk 3:17–19",
+"v": [
+[
+17,
+"Though the fig tree does not bud and no fruit is on the vines, though the olive crop fails and the fields produce no food, though the sheep are cut off from the fold and no cattle are in the stalls,"
+],
+[
+18,
+"yet I will exult in the LORD; I will rejoice in the God of my salvation!"
+],
+[
+19,
+"GOD the Lord is my strength; He makes my feet like those of a deer; He makes me walk upon the heights! For the choirmaster. With stringed instruments."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Just as he had done before",
+"ref": "Daniel 6:6–23",
+"focus": "Knowing the law was signed, Daniel still kneels three times a day, prays, and gives thanks.",
+"q": "Is your thankfulness a habit that would hold up under pressure?",
+"go": [
+"Charles Stanley",
+"Thanksgiving in the Midst of Adversity",
+"https://www.intouch.org/watch/sermons/thanksgiving-in-the-midst-of-adversity"
+],
+"pass": [
+{
+"h": "Daniel 6:6–23",
+"v": [
+[
+6,
+"So the administrators and satraps went together to the king and said, “O King Darius, may you live forever!"
+],
+[
+7,
+"All the royal administrators, prefects, satraps, advisers, and governors have agreed that the king should establish an ordinance and enforce a decree that for thirty days anyone who petitions any god or man except you, O king, will be thrown into the den of lions."
+],
+[
+8,
+"Therefore, O king, establish the decree and sign the document so that it cannot be changed—in accordance with the law of the Medes and Persians, which cannot be repealed.”"
+],
+[
+9,
+"Therefore King Darius signed the written decree."
+],
+[
+10,
+"Now when Daniel learned that the document had been signed, he went into his house, where the windows of his upper room opened toward Jerusalem, and three times a day he got down on his knees, prayed, and gave thanks to his God, just as he had done before."
+],
+[
+11,
+"Then these men went as a group and found Daniel petitioning and imploring his God."
+],
+[
+12,
+"So they approached the king and asked about his royal decree: “Did you not sign a decree that for thirty days any man who petitions any god or man except you, O king, will be thrown into the den of lions?” The king replied, “According to the law of the Medes and Persians the order stands, and it cannot be repealed.”"
+],
+[
+13,
+"Then they told the king, “Daniel, one of the exiles from Judah, shows no regard for you, O king, or for the decree that you have signed. He still makes his petition three times a day.”"
+],
+[
+14,
+"As soon as the king heard this, he was deeply distressed and set his mind on delivering Daniel, and he labored until sundown to rescue him."
+],
+[
+15,
+"Then the men approached the king together and said to him, “Remember, O king, that by the law of the Medes and Persians no decree or ordinance established by the king can be changed.”"
+],
+[
+16,
+"So the king gave the order, and they brought Daniel and threw him into the den of lions. The king said to Daniel, “May your God, whom you serve continually, deliver you!”"
+],
+[
+17,
+"A stone was brought and placed over the mouth of the den, and the king sealed it with his own signet ring and with the rings of his nobles, so that nothing concerning Daniel could be changed."
+],
+[
+18,
+"Then the king went to his palace and spent the night fasting. No entertainment was brought before him, and sleep fled from him."
+],
+[
+19,
+"At the first light of dawn, the king got up and hurried to the den of lions."
+],
+[
+20,
+"When he reached the den, he cried out in a voice of anguish, “O Daniel, servant of the living God, has your God, whom you serve continually, been able to deliver you from the lions?”"
+],
+[
+21,
+"Then Daniel replied, “O king, may you live forever!"
+],
+[
+22,
+"My God sent His angel and shut the mouths of the lions. They have not hurt me, for I was found innocent in His sight, and I have done no wrong against you, O king.”"
+],
+[
+23,
+"The king was overjoyed and gave orders to lift Daniel out of the den, and when Daniel was lifted out of the den, no wounds whatsoever were found on him, because he had trusted in his God."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "The grace of giving",
+"ref": "2 Corinthians 8:1–9",
+"focus": "Out of poverty the Macedonians gave generously, because Christ became poor so we could become rich.",
+"q": "How does what Jesus gave you change how you see what you have?",
+"go": [
+"Francis Chan",
+"God's Grace, Your Generosity",
+"https://crazylove.podbean.com/e/god-s-grace-your-generosity-francis-chan"
+],
+"pass": [
+{
+"h": "2 Corinthians 8:1–9",
+"v": [
+[
+1,
+"Now, brothers, we want you to know about the grace that God has given the churches of Macedonia."
+],
+[
+2,
+"In the terrible ordeal they suffered, their abundant joy and deep poverty overflowed into rich generosity."
+],
+[
+3,
+"For I testify that they gave according to their ability and even beyond it. Of their own accord,"
+],
+[
+4,
+"they earnestly pleaded with us for the privilege of sharing in this service to the saints."
+],
+[
+5,
+"And not only did they do as we expected, but they gave themselves first to the Lord and then to us, through the will of God."
+],
+[
+6,
+"So we urged Titus to help complete your act of grace, just as he had started it."
+],
+[
+7,
+"But just as you excel in everything—in faith, in speech, in knowledge, in complete earnestness, and in the love we inspired in you—see that you also excel in this grace of giving."
+],
+[
+8,
+"I am not giving a command, but I am testing the sincerity of your love through the earnestness of others."
+],
+[
+9,
+"For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "A cheerful giver",
+"ref": "2 Corinthians 9:6–15",
+"focus": "Whoever sows generously will reap generously, for God loves a cheerful giver.",
+"q": "What would cheerful giving look like for you this month?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Generous People = Generous Church",
+"https://bethlehemdiscoverlife.podbean.com/e/generous-people-generous-church-we-are-bethlehem/"
+],
+"pass": [
+{
+"h": "2 Corinthians 9:6–15",
+"v": [
+[
+6,
+"Remember this: Whoever sows sparingly will also reap sparingly, and whoever sows generously will also reap generously."
+],
+[
+7,
+"Each one should give what he has decided in his heart to give, not out of regret or compulsion. For God loves a cheerful giver."
+],
+[
+8,
+"And God is able to make all grace abound to you, so that in all things, at all times, having all that you need, you will abound in every good work."
+],
+[
+9,
+"As it is written: “He has scattered abroad His gifts to the poor; His righteousness endures forever.”"
+],
+[
+10,
+"Now He who supplies seed to the sower and bread for food will supply and multiply your store of seed and will increase the harvest of your righteousness."
+],
+[
+11,
+"You will be enriched in every way to be generous on every occasion, and through us your generosity will produce thanksgiving to God."
+],
+[
+12,
+"For this ministry of service is not only supplying the needs of the saints but is also overflowing in many expressions of thanksgiving to God."
+],
+[
+13,
+"Because of the proof this ministry provides, the saints will glorify God for your obedient confession of the gospel of Christ, and for the generosity of your contribution to them and to all the others."
+],
+[
+14,
+"And their prayers for you will express their affection for you, because of the surpassing grace God has given you."
+],
+[
+15,
+"Thanks be to God for His indescribable gift!"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "One thing you lack",
+"ref": "Luke 18:18–30",
+"focus": "A rich ruler asks about eternal life, and becomes very sad when Jesus asks for his wealth.",
+"q": "What possession would be hardest for you to hold loosely?",
+"go": [
+"Tim Keller",
+"The Grace of Generosity",
+"https://gospelinlife.com/sermon/the-grace-of-generosity/"
+],
+"pass": [
+{
+"h": "Luke 18:18–30",
+"v": [
+[
+18,
+"Then a certain ruler asked Him, “Good Teacher, what must I do to inherit eternal life?”"
+],
+[
+19,
+"“Why do you call Me good?” Jesus replied. “No one is good except God alone."
+],
+[
+20,
+"You know the commandments: ‘Do not commit adultery, do not murder, do not steal, do not bear false witness, honor your father and mother.’”"
+],
+[
+21,
+"“All these I have kept from my youth,” he said."
+],
+[
+22,
+"On hearing this, Jesus told him, “You still lack one thing: Sell everything you own and give to the poor, and you will have treasure in heaven. Then come, follow Me.”"
+],
+[
+23,
+"But when the ruler heard this, he became very sad, because he was extremely wealthy."
+],
+[
+24,
+"Seeing the man’s sadness, Jesus said, “How hard it is for the rich to enter the kingdom of God!"
+],
+[
+25,
+"Indeed, it is easier for a camel to pass through the eye of a needle than for a rich man to enter the kingdom of God.”"
+],
+[
+26,
+"Those who heard this asked, “Who then can be saved?”"
+],
+[
+27,
+"But Jesus said, “What is impossible with man is possible with God.”"
+],
+[
+28,
+"“Look,” said Peter, “we have left all we had to follow You.”"
+],
+[
+29,
+"“Truly I tell you,” Jesus replied, “no one who has left home or wife or brothers or parents or children for the sake of the kingdom of God"
+],
+[
+30,
+"will fail to receive many times more in this age—and in the age to come, eternal life.”"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "They shared everything",
+"ref": "Acts 2:42–47; 4:32–35",
+"focus": "The early believers were one in heart and soul, and there were no needy ones among them.",
+"q": "Who in your church family could you share with this week?",
+"go": [
+"Philip Anthony Mitchell",
+"The True Church (Acts 2:42–47)",
+"https://podcasts.apple.com/us/podcast/acts-i-ii-the-true-church-acts-2-42-47-philip-anthony-mitchell/id1788235375?i=1000770599537"
+],
+"pass": [
+{
+"h": "Acts 2:42–47",
+"v": [
+[
+42,
+"They devoted themselves to the apostles’ teaching and to the fellowship, to the breaking of bread and to prayer."
+],
+[
+43,
+"A sense of awe came over everyone, and the apostles performed many wonders and signs."
+],
+[
+44,
+"All the believers were together and had everything in common."
+],
+[
+45,
+"Selling their possessions and goods, they shared with anyone who was in need."
+],
+[
+46,
+"With one accord they continued to meet daily in the temple courts and to break bread from house to house, sharing their meals with gladness and sincerity of heart,"
+],
+[
+47,
+"praising God and enjoying the favor of all the people. And the Lord added to their number daily those who were being saved."
+]
+]
+},
+{
+"h": "Acts 4:32–35",
+"v": [
+[
+32,
+"The multitude of believers was one in heart and soul. No one claimed that any of his possessions was his own, but they shared everything they owned."
+],
+[
+33,
+"With great power the apostles continued to give their testimony about the resurrection of the Lord Jesus. And abundant grace was upon them all."
+],
+[
+34,
+"There were no needy ones among them, because those who owned lands or houses would sell their property, bring the proceeds from the sales,"
+],
+[
+35,
+"and lay them at the apostles’ feet for distribution to anyone as he had need."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Rich toward God",
+"ref": "Luke 12:13–34",
+"focus": "Life is not about possessions; seek His kingdom, and store treasure in heaven.",
+"q": "Where is your treasure right now, and where is your heart?",
+"go": [
+"Bryce Crawford",
+"Luke Series Chapter 12 (EP 66)",
+"https://www.tapesearch.com/episode/luke-series-chapter-12-ep-66/XMAkT3ahyUpfp792RNbcKL"
+],
+"pass": [
+{
+"h": "Luke 12:13–34",
+"v": [
+[
+13,
+"Someone in the crowd said to Him, “Teacher, tell my brother to divide the inheritance with me.”"
+],
+[
+14,
+"But Jesus replied, “Man, who appointed Me judge or executor between you?”"
+],
+[
+15,
+"And He said to them, “Watch out! Guard yourselves against every form of greed, for one’s life does not consist in the abundance of his possessions.”"
+],
+[
+16,
+"Then He told them a parable: “The ground of a certain rich man produced an abundance."
+],
+[
+17,
+"So he thought to himself, ‘What shall I do, since I have nowhere to store my crops?’"
+],
+[
+18,
+"Then he said, ‘This is what I will do: I will tear down my barns and will build bigger ones, and there I will store up all my grain and my goods."
+],
+[
+19,
+"Then I will say to myself, “You have plenty of good things laid up for many years. Take it easy. Eat, drink, and be merry!”’"
+],
+[
+20,
+"But God said to him, ‘You fool! This very night your life will be required of you. Then who will own what you have accumulated?’"
+],
+[
+21,
+"This is how it will be for anyone who stores up treasure for himself but is not rich toward God.”"
+],
+[
+22,
+"Then Jesus said to His disciples, “Therefore I tell you, do not worry about your life, what you will eat, or about your body, what you will wear."
+],
+[
+23,
+"For life is more than food, and the body more than clothes."
+],
+[
+24,
+"Consider the ravens: They do not sow or reap, they have no storehouse or barn; yet God feeds them. How much more valuable you are than the birds!"
+],
+[
+25,
+"Who of you by worrying can add a single hour to his life?"
+],
+[
+26,
+"So if you cannot do such a small thing, why do you worry about the rest?"
+],
+[
+27,
+"Consider how the lilies grow: They do not labor or spin. Yet I tell you, not even Solomon in all his glory was adorned like one of these."
+],
+[
+28,
+"If that is how God clothes the grass of the field, which is here today and tomorrow is thrown into the furnace, how much more will He clothe you, O you of little faith!"
+],
+[
+29,
+"And do not be concerned about what you will eat or drink. Do not worry about it."
+],
+[
+30,
+"For the Gentiles of the world strive after all these things, and your Father knows that you need them."
+],
+[
+31,
+"But seek His kingdom, and these things will be added unto you."
+],
+[
+32,
+"Do not be afraid, little flock, for your Father is pleased to give you the kingdom."
+],
+[
+33,
+"Sell your possessions and give to the poor. Provide yourselves with purses that will not wear out, an inexhaustible treasure in heaven, where no thief approaches and no moth destroys."
+],
+[
+34,
+"For where your treasure is, there your heart will be also."
+]
+]
+}
+]
+}
+]
 }
 ];
