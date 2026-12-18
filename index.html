@@ -85,6 +85,16 @@ nav.tabs a.on{background:var(--card);color:var(--ink)}
 footer{margin-top:36px;font-size:13px;color:var(--soft)}
 .months{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}.months button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:14px}.months button.locked{color:var(--soft);border-style:dashed;cursor:default}.months button.on{background:var(--plum);border-color:var(--plum);color:#fff}
 .go.lib{margin:12px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.tile{display:block;border-radius:18px;overflow:hidden;background:var(--card);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
+.tart{height:110px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.tart .tm{font-family:"Young Serif",Georgia,serif;font-size:30px;line-height:1}
+.tart .td{font-size:14px;opacity:.85}
+.tbody{padding:14px 16px 16px;display:grid;gap:6px}
+.tbody b{font-size:18px}
+.tile.locked{filter:grayscale(1);opacity:.6;cursor:default}
+.lock{font-weight:600;font-size:14px;color:var(--soft)}
+a.tile:hover{border-color:var(--coral)}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s}}
 </style>
@@ -101,7 +111,7 @@ footer{margin-top:36px;font-size:13px;color:var(--soft)}
   </form>
 </div>
 <nav class="tabs" id="tabs">
-  <a href="#home" id="t-home">Plan</a>
+  <a href="#home" id="t-home">Home</a>
   <a href="#deeper" id="t-deeper">Go deeper</a>
   <a href="#group" id="t-group">Group</a>
 </nav>
@@ -166,15 +176,26 @@ const sky=`<svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-
 </svg>`;
 const app=document.getElementById("app");
 const months=()=>PLANS.length>1?`<div class="months" role="tablist" aria-label="Monthly plans">${PLANS.map(p=>isOpen(p)?`<button role="tab" data-plan="${p.id}" aria-selected="${p.id===plan().id}" class="${p.id===plan().id?"on":""}">${MON[p.m]}</button>`:`<button class="locked" disabled aria-disabled="true">${MON[p.m]} · opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</button>`).join("")}</div>`:"";
-function home(){
+function planView(){
  const p=plan(),c=countFor(p,st.done),pct=Math.round(c/15*100),tn=todayN(p);
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>${MON[p.m]} ${p.y} · ${esc(p.title)}${p.title.toLowerCase().includes(p.theme.toLowerCase())?"":": "+esc(p.theme)}</p></div></header>
- <div class="wrap"><div class="prog">${months()}<div class="progRow"><span><span class="big">${c}</span> <span class="muted">of 15 days read in ${MON[p.m]}</span></span><span class="muted">${st.name?"Hi, "+esc(st.name):""}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>
+ <div class="wrap"><div class="prog"><a class="back" href="#home">← All months</a><div class="progRow" style="margin-top:14px"><span><span class="big">${c}</span> <span class="muted">of 15 days read in ${MON[p.m]}</span></span><span class="muted">${st.name?"Hi, "+esc(st.name):""}</span></div><div class="bar"><i style="width:${pct}%"></i></div></div>
  ${p.parts.map((t,pi)=>`<section class="part"><h2>${esc(t)}</h2>${p.days.map((d,i)=>d.part!==pi?"":`<div class="day${i+1===tn?" today":""}"><span class="n">${i+1}</span><a class="t" href="#day-${i+1}"><b>${esc(d.title)}</b><span>${esc(d.ref)} · ${dateOf(p,i+1)}</span></a><button class="chk${isDone(p,i+1)?" on":""}" data-n="${i+1}" aria-pressed="${isDone(p,i+1)}" aria-label="Mark day ${i+1} complete">${check}</button></div>`).join("")}</section>`).join("")}
+ <footer>Your progress saves on this phone and is shared with the group by first name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
+const TILE=[["#2b1a3f","#e8775a"],["#2f3a4f","#9aa6b8"],["#3b2a4a","#c98fb0"],["#1f4a3f","#e0c36a"],["#5a2e52","#f0a35e"],["#2d3f5c","#7cc0c9"]];
+function tile(p){
+ const open=isOpen(p),c=countFor(p,st.done),col=TILE[p.m%TILE.length],tn=todayN(p);
+ const inner=`<div class="tart" style="background:linear-gradient(160deg,${col[0]} 15%,${col[1]})"><span class="tm">${MON[p.m]}</span><span class="td">${SHORT[p.m]} 1–15</span></div>
+ <div class="tbody"><b>${esc(p.title)}</b><span class="muted">${esc(p.theme)}</span>
+ ${open?`<div class="bar"><i style="width:${Math.round(c/15*100)}%"></i></div><span class="muted">${c} of 15 read${tn?` · Day ${tn} today`:""}</span>`:`<span class="lock">Opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`}</div>`;
+ return open?`<a class="tile" href="#plan" data-plan="${p.id}">${inner}</a>`:`<div class="tile locked" aria-disabled="true">${inner}</div>`}
+function home(){
+ return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>A new 15-day reading plan each month${st.name?" · Hi, "+esc(st.name):""}</p></div></header>
+ <div class="wrap"><div class="prog"><div class="tiles">${PLANS.map(tile).join("")}</div></div>
  <footer>Your progress saves on this phone and is shared with the group by first name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 function day(n){
  const p=plan(),d=p.days[n-1],g=d.go,on=isDone(p,n);
- return `<div class="wrap"><div class="top"><a class="back" href="#home">← Plan</a></div>
+ return `<div class="wrap"><div class="top"><a class="back" href="#plan">← ${esc(p.title)}</a></div>
  <div class="dayHead"><p class="muted">${esc(p.title)} · Day ${n} of 15 · ${dateOf(p,n)}</p><h1>${esc(d.title)}</h1><div class="ref">${esc(d.ref)}</div></div>
  <p class="focus">${esc(d.focus)}</p>
  <div class="passage">${d.pass.map(s=>`<h3>${esc(s.h)}</h3><p>${s.v.map(v=>`<sup>${v[0]}</sup> ${esc(v[1])}`).join(" ")}</p>`).join("")}<small>Berean Standard Bible · <a href="${esvUrl(d.ref)}">Compare in the ESV on esv.org</a></small></div>
@@ -202,12 +223,12 @@ function groupView(){
 function render(){
  const h=location.hash.slice(1)||"home",m=h.match(/^day-(\d+)$/);
  const n=m?Math.min(15,Math.max(1,+m[1])):0;
- app.innerHTML=n?day(n):h==="group"?groupView():h==="deeper"?deeperView():home();
- for(const t of ["home","deeper","group"])document.getElementById("t-"+t).className=((t==="home"&&(n||h==="home"))||t===h)?"on":"";
+ app.innerHTML=n?day(n):h==="plan"?planView():h==="group"?groupView():h==="deeper"?deeperView():home();
+ for(const t of ["home","deeper","group"])document.getElementById("t-"+t).className=((t==="home"&&(n||h==="home"||h==="plan"))||t===h)?"on":"";
  document.getElementById("welcome").hidden=!!st.name;
 }
 app.addEventListener("click",e=>{
- const pl=e.target.closest("[data-plan]");if(pl){st.plan=pl.dataset.plan===autoPlan().id?"":pl.dataset.plan;save();render();return}
+ const pl=e.target.closest("[data-plan]");if(pl){st.plan=pl.dataset.plan===autoPlan().id?"":pl.dataset.plan;save();if(!pl.classList.contains("tile"))render();return}
  const b=e.target.closest("[data-n]");if(b)toggle(+b.dataset.n)});
 document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render();sync()}});
 addEventListener("hashchange",()=>{render();scrollTo(0,0);if(location.hash==="#group")loadGroup()});
