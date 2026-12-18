@@ -5632,5 +5632,1305 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-06",
+"y": 2027,
+"m": 5,
+"title": "Wait on the Lord",
+"theme": "Patience in the Old Testament",
+"blurb": "Fifteen days in Genesis with people who waited on God: Noah, Abraham and Sarah, Jacob, and Joseph.",
+"library": [
+[
+"Matt Piland, Bethlehem Church",
+"Waiting on the Lord",
+"Stillness is about being, not doing.",
+"https://bethlehemdiscoverlife.podbean.com/e/waiting-on-the-lord-summer-at-bethlehem-a-series-in-psalms/"
+],
+[
+"Kevin Miller, Bethlehem Church",
+"Trust in the Lord",
+"Trusting God one step at a time, with Joseph as an example.",
+"https://bethlehemdiscoverlife.podbean.com/e/trust-in-the-lord-summer-at-bethlehem-week-6-july-5th-2026/"
+],
+[
+"Jason Britt, Bethlehem Church",
+"Nobody/Somebody",
+"God wants to use your story for His glory.",
+"https://bethlehemdiscoverlife.podbean.com/e/nobodysomebody-same-god/"
+],
+[
+"Tim Keller",
+"A Con Artist's Struggle",
+"Jacob wrestles God until dawn and wins by losing.",
+"https://gospelinlife.com/sermon/a-con-artists-struggle/"
+],
+[
+"Alistair Begg",
+"Pitching Tents and Building Altars",
+"Holding loosely to everything but God (Genesis 12).",
+"https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"
+],
+[
+"Charles Stanley",
+"When God Says Wait",
+"What waiting on God's timing requires.",
+"https://intouch.org/watch/sermons/when-god-says-wait-2"
+]
+],
+"parts": [
+"Noah and Abraham",
+"The promise kept",
+"Joseph"
+],
+"days": [
+{
+"part": 0,
+"title": "Building before the rain",
+"ref": "Genesis 6:9–22",
+"focus": "Noah walks with God and builds an ark long before a drop of rain falls.",
+"q": "What is God asking you to keep building before you can see why?",
+"go": [
+"David Platt",
+"Obeying All that God Commands (Genesis 7:5)",
+"https://radical.net/podcasts/pray-the-word/obeying-all-that-god-commands-genesis-75/"
+],
+"pass": [
+{
+"h": "Genesis 6:9–22",
+"v": [
+[
+9,
+"This is the account of Noah. Noah was a righteous man, blameless in his generation; Noah walked with God."
+],
+[
+10,
+"And Noah had three sons: Shem, Ham, and Japheth."
+],
+[
+11,
+"Now the earth was corrupt in the sight of God, and full of violence."
+],
+[
+12,
+"And God looked upon the earth and saw that it was corrupt; for all living creatures on the earth had corrupted their ways."
+],
+[
+13,
+"Then God said to Noah, “The end of all living creatures has come before Me, because through them the earth is full of violence. Now behold, I will destroy both them and the earth."
+],
+[
+14,
+"Make for yourself an ark of gopher wood; make rooms in the ark and coat it with pitch inside and out."
+],
+[
+15,
+"And this is how you are to build it: The ark is to be 300 cubits long, 50 cubits wide, and 30 cubits high."
+],
+[
+16,
+"You are to make a roof for the ark, finish its walls a cubit from the top, place a door in the side of the ark, and build lower, middle, and upper decks."
+],
+[
+17,
+"And behold, I will bring floodwaters upon the earth to destroy every creature under the heavens that has the breath of life. Everything on the earth will perish."
+],
+[
+18,
+"But I will establish My covenant with you, and you will enter the ark—you and your sons and your wife and your sons’ wives with you."
+],
+[
+19,
+"And you are to bring two of every living creature into the ark—male and female—to keep them alive with you."
+],
+[
+20,
+"Two of every kind of bird and animal and crawling creature will come to you to be kept alive."
+],
+[
+21,
+"You are also to take for yourself every kind of food that is eaten and gather it as food for yourselves and for the animals.”"
+],
+[
+22,
+"So Noah did everything precisely as God had commanded him."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "God remembered Noah",
+"ref": "Genesis 8:1–22",
+"focus": "After months on the water, God remembers Noah, and Noah waits for the dove before he steps out.",
+"q": "Do you feel forgotten in a waiting season? What does \"God remembered\" mean for you?",
+"go": [
+"Charles Stanley",
+"When God Says Wait",
+"https://intouch.org/watch/sermons/when-god-says-wait-2"
+],
+"pass": [
+{
+"h": "Genesis 8:1–22",
+"v": [
+[
+1,
+"But God remembered Noah and all the animals and livestock that were with him in the ark. And God sent a wind over the earth, and the waters began to subside."
+],
+[
+2,
+"The springs of the deep and the floodgates of the heavens were closed, and the rain from the sky was restrained."
+],
+[
+3,
+"The waters receded steadily from the earth, and after 150 days the waters had gone down."
+],
+[
+4,
+"On the seventeenth day of the seventh month, the ark came to rest on the mountains of Ararat."
+],
+[
+5,
+"And the waters continued to recede until the tenth month, and on the first day of the tenth month the tops of the mountains became visible."
+],
+[
+6,
+"After forty days Noah opened the window he had made in the ark"
+],
+[
+7,
+"and sent out a raven. It kept flying back and forth until the waters had dried up from the earth."
+],
+[
+8,
+"Then Noah sent out a dove to see if the waters had receded from the surface of the ground."
+],
+[
+9,
+"But the dove found no place to rest her foot, and she returned to him in the ark, because the waters were still covering the surface of all the earth. So he reached out his hand and brought her back inside the ark."
+],
+[
+10,
+"Noah waited seven more days and again sent out the dove from the ark."
+],
+[
+11,
+"And behold, the dove returned to him in the evening with a freshly plucked olive leaf in her beak. So Noah knew that the waters had receded from the earth."
+],
+[
+12,
+"And Noah waited seven more days and sent out the dove again, but this time she did not return to him."
+],
+[
+13,
+"In Noah’s six hundred and first year, on the first day of the first month, the waters had dried up from the earth. So Noah removed the covering from the ark and saw that the surface of the ground was dry."
+],
+[
+14,
+"By the twenty-seventh day of the second month, the earth was fully dry."
+],
+[
+15,
+"Then God said to Noah,"
+],
+[
+16,
+"“Come out of the ark, you and your wife, along with your sons and their wives."
+],
+[
+17,
+"Bring out all the living creatures that are with you—birds, livestock, and everything that crawls upon the ground—so that they can spread out over the earth and be fruitful and multiply upon it.”"
+],
+[
+18,
+"So Noah came out, along with his sons and his wife and his sons’ wives."
+],
+[
+19,
+"Every living creature, every creeping thing, and every bird—everything that moves upon the earth—came out of the ark, kind by kind."
+],
+[
+20,
+"Then Noah built an altar to the LORD. And taking from every kind of clean animal and clean bird, he offered burnt offerings on the altar."
+],
+[
+21,
+"When the LORD smelled the pleasing aroma, He said in His heart, “Never again will I curse the ground because of man, even though every inclination of his heart is evil from his youth. And never again will I destroy all living creatures as I have done."
+],
+[
+22,
+"As long as the earth endures, seedtime and harvest, cold and heat, summer and winter, day and night shall never cease.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Go to the land I will show you",
+"ref": "Genesis 12:1–9",
+"focus": "Abram leaves home at 75 with a promise and no map.",
+"q": "What step of obedience are you waiting to take until you see more?",
+"go": [
+"Alistair Begg",
+"Pitching Tents and Building Altars",
+"https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"
+],
+"pass": [
+{
+"h": "Genesis 12:1–9",
+"v": [
+[
+1,
+"Then the LORD said to Abram, “Leave your country, your kindred, and your father’s household, and go to the land I will show you."
+],
+[
+2,
+"I will make you into a great nation, and I will bless you; I will make your name great, so that you will be a blessing."
+],
+[
+3,
+"I will bless those who bless you and curse those who curse you; and all the families of the earth will be blessed through you.”"
+],
+[
+4,
+"So Abram departed, as the LORD had directed him, and Lot went with him. Abram was seventy-five years old when he left Haran."
+],
+[
+5,
+"And Abram took his wife Sarai, his nephew Lot, and all the possessions and people they had acquired in Haran, and set out for the land of Canaan. When they came to the land of Canaan,"
+],
+[
+6,
+"Abram traveled through the land as far as the site of the Oak of Moreh at Shechem. And at that time the Canaanites were in the land."
+],
+[
+7,
+"Then the LORD appeared to Abram and said, “I will give this land to your offspring.” So Abram built an altar there to the LORD, who had appeared to him."
+],
+[
+8,
+"From there Abram moved on to the hill country east of Bethel and pitched his tent, with Bethel to the west and Ai to the east. There he built an altar to the LORD, and he called on the name of the LORD."
+],
+[
+9,
+"And Abram journeyed on toward the Negev."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Count the stars",
+"ref": "Genesis 15:1–6",
+"focus": "Still childless, Abram believes God's promise, and it is credited to him as righteousness.",
+"q": "What promise of God are you finding hard to keep believing?",
+"go": [
+"David Platt",
+"Our Shield and Our Reward (Genesis 15:1)",
+"https://www.buzzsprout.com/112848/episodes/16317930-our-shield-our-reward-genesis-15-1"
+],
+"pass": [
+{
+"h": "Genesis 15:1–6",
+"v": [
+[
+1,
+"After these events, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield, your very great reward.”"
+],
+[
+2,
+"But Abram replied, “O Lord GOD, what can You give me, since I remain childless, and the heir of my house is Eliezer of Damascus?”"
+],
+[
+3,
+"Abram continued, “Behold, You have given me no offspring, so a servant in my household will be my heir.”"
+],
+[
+4,
+"Then the word of the LORD came to Abram, saying, “This one will not be your heir, but one who comes from your own body will be your heir.”"
+],
+[
+5,
+"And the LORD took him outside and said, “Now look to the heavens and count the stars, if you are able.” Then He told him, “So shall your offspring be.”"
+],
+[
+6,
+"Abram believed the LORD, and it was credited to him as righteousness."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Running ahead of God",
+"ref": "Genesis 16:1–16",
+"focus": "Tired of waiting, Sarai and Abram take matters into their own hands, and God still sees Hagar.",
+"q": "Where are you tempted to force an answer instead of waiting for God's?",
+"go": [
+"Charles Stanley",
+"How Should We Wait?",
+"https://www.intouch.org/watch/sermons/how-should-we-wait"
+],
+"pass": [
+{
+"h": "Genesis 16:1–16",
+"v": [
+[
+1,
+"Now Abram’s wife Sarai had borne him no children, but she had an Egyptian maidservant named Hagar."
+],
+[
+2,
+"So Sarai said to Abram, “Look now, the LORD has prevented me from bearing children. Please go to my maidservant; perhaps I can build a family by her.” And Abram listened to the voice of Sarai."
+],
+[
+3,
+"So after he had lived in Canaan for ten years, his wife Sarai took her Egyptian maidservant Hagar and gave her to Abram to be his wife."
+],
+[
+4,
+"And he slept with Hagar, and she conceived. But when Hagar realized that she was pregnant, she began to despise her mistress."
+],
+[
+5,
+"Then Sarai said to Abram, “May the wrong done to me be upon you! I delivered my servant into your arms, and ever since she saw that she was pregnant, she has treated me with contempt. May the LORD judge between you and me.”"
+],
+[
+6,
+"“Here,” said Abram, “your servant is in your hands. Do whatever you want with her.” Then Sarai treated Hagar so harshly that she fled from her."
+],
+[
+7,
+"Now the angel of the LORD found Hagar by a spring of water in the desert—the spring along the road to Shur."
+],
+[
+8,
+"“Hagar, servant of Sarai,” he said, “where have you come from, and where are you going?” “I am running away from my mistress Sarai,” she replied."
+],
+[
+9,
+"So the angel of the LORD told her, “Return to your mistress and submit to her authority.”"
+],
+[
+10,
+"Then the angel added, “I will greatly multiply your offspring so that they will be too numerous to count.”"
+],
+[
+11,
+"The angel of the LORD proceeded: “Behold, you have conceived and will bear a son. And you shall name him Ishmael, for the LORD has heard your cry of affliction."
+],
+[
+12,
+"He will be a wild donkey of a man, and his hand will be against everyone, and everyone’s hand against him; he will live in hostility toward all his brothers.”"
+],
+[
+13,
+"So Hagar gave this name to the LORD who had spoken to her: “You are the God who sees me,” for she said, “Here I have seen the One who sees me!”"
+],
+[
+14,
+"Therefore the well was called Beer-lahai-roi. It is located between Kadesh and Bered."
+],
+[
+15,
+"And Hagar bore Abram a son, and Abram gave the name Ishmael to the son she had borne."
+],
+[
+16,
+"Abram was eighty-six years old when Hagar bore Ishmael to him."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Is anything too hard?",
+"ref": "Genesis 18:1–15",
+"focus": "Sarah laughs at the promise of a son, and God asks, \"Is anything too difficult for the LORD?\"",
+"q": "What have you quietly decided is too hard for God?",
+"go": [
+"John Piper",
+"Is Anything Too Hard for God?",
+"https://www.desiringgod.org/messages/is-anything-too-hard-for-god"
+],
+"pass": [
+{
+"h": "Genesis 18:1–15",
+"v": [
+[
+1,
+"Then the LORD appeared to Abraham by the Oaks of Mamre in the heat of the day, while he was sitting at the entrance of his tent."
+],
+[
+2,
+"And Abraham looked up and saw three men standing nearby. When he saw them, he ran from the entrance of his tent to meet them and bowed low to the ground."
+],
+[
+3,
+"“My lord,” said Abraham, “if I have found favor in your sight, please do not pass your servant by."
+],
+[
+4,
+"Let a little water be brought, that you may wash your feet and rest yourselves under the tree."
+],
+[
+5,
+"And I will bring a bit of bread so that you may refresh yourselves. This is why you have passed your servant’s way. After that, you may continue on your way.” “Yes,” they replied, “you may do as you have said.”"
+],
+[
+6,
+"So Abraham hurried into the tent and said to Sarah, “Quick! Prepare three seahs of fine flour, knead it, and bake some bread.”"
+],
+[
+7,
+"Meanwhile, Abraham ran to the herd, selected a tender and choice calf, and gave it to a servant, who hurried to prepare it."
+],
+[
+8,
+"Then Abraham brought curds and milk and the calf that had been prepared, and he set them before the men and stood by them under the tree as they ate."
+],
+[
+9,
+"“Where is your wife Sarah?” they asked. “There, in the tent,” he replied."
+],
+[
+10,
+"Then the LORD said, “I will surely return to you at this time next year, and your wife Sarah will have a son!” Now Sarah was behind him, listening at the entrance to the tent."
+],
+[
+11,
+"And Abraham and Sarah were already old and well along in years; Sarah had passed the age of childbearing."
+],
+[
+12,
+"So she laughed to herself, saying, “After I am worn out and my master is old, will I now have this pleasure?”"
+],
+[
+13,
+"And the LORD asked Abraham, “Why did Sarah laugh and say, ‘Can I really bear a child when I am old?’"
+],
+[
+14,
+"Is anything too difficult for the LORD? At the appointed time I will return to you—in about a year—and Sarah will have a son.”"
+],
+[
+15,
+"But Sarah was afraid, so she denied it and said, “I did not laugh.” “No,” replied the LORD, “but you did laugh.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "At the very time God promised",
+"ref": "Genesis 21:1–7",
+"focus": "Twenty-five years after the promise, Isaac is born \"at the very time God had promised,\" and Sarah laughs for joy.",
+"q": "What has God done right on His timing in your life that you can thank Him for?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Waiting on the Lord",
+"https://bethlehemdiscoverlife.podbean.com/e/waiting-on-the-lord-summer-at-bethlehem-a-series-in-psalms/"
+],
+"pass": [
+{
+"h": "Genesis 21:1–7",
+"v": [
+[
+1,
+"Now the LORD attended to Sarah as He had said, and the LORD did for Sarah what He had promised."
+],
+[
+2,
+"So Sarah conceived and bore a son to Abraham in his old age, at the very time God had promised."
+],
+[
+3,
+"And Abraham gave the name Isaac to the son Sarah bore to him."
+],
+[
+4,
+"When his son Isaac was eight days old, Abraham circumcised him, as God had commanded him."
+],
+[
+5,
+"Abraham was a hundred years old when his son Isaac was born to him."
+],
+[
+6,
+"Then Sarah said, “God has made me laugh, and everyone who hears of this will laugh with me.”"
+],
+[
+7,
+"She added, “Who would have told Abraham that Sarah would nurse children? Yet I have borne him a son in his old age.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "The LORD will provide",
+"ref": "Genesis 22:1–14",
+"focus": "God tests Abraham, and on the mountain He provides the ram.",
+"q": "What are you holding so tightly that you'd struggle to lay it before God?",
+"go": [
+"Alistair Begg",
+"Faith Put to the Test, Part Two",
+"https://www.truthforlife.org/resources/sermon/faith-put-to-the-test-pt-2/"
+],
+"pass": [
+{
+"h": "Genesis 22:1–14",
+"v": [
+[
+1,
+"Some time later God tested Abraham and said to him, “Abraham!” “Here I am,” he answered."
+],
+[
+2,
+"“Take your son,” God said, “your only son Isaac, whom you love, and go to the land of Moriah. Offer him there as a burnt offering on one of the mountains, which I will show you.”"
+],
+[
+3,
+"So Abraham got up early the next morning, saddled his donkey, and took along two of his servants and his son Isaac. He split the wood for a burnt offering and set out for the place God had designated."
+],
+[
+4,
+"On the third day Abraham looked up and saw the place in the distance."
+],
+[
+5,
+"“Stay here with the donkey,” Abraham told his servants. “The boy and I will go over there to worship, and then we will return to you.”"
+],
+[
+6,
+"Abraham took the wood for the burnt offering and placed it on his son Isaac. He himself carried the fire and the sacrificial knife, and the two of them walked on together."
+],
+[
+7,
+"Then Isaac said to his father Abraham, “My father!” “Here I am, my son,” he replied. “The fire and the wood are here,” said Isaac, “but where is the lamb for the burnt offering?”"
+],
+[
+8,
+"Abraham answered, “God Himself will provide the lamb for the burnt offering, my son.” And the two walked on together."
+],
+[
+9,
+"When they arrived at the place God had designated, Abraham built the altar there and arranged the wood. He bound his son Isaac and placed him on the altar, atop the wood."
+],
+[
+10,
+"Then Abraham reached out his hand and took the knife to slaughter his son."
+],
+[
+11,
+"Just then the angel of the LORD called out to him from heaven, “Abraham, Abraham!” “Here I am,” he replied."
+],
+[
+12,
+"“Do not lay a hand on the boy or do anything to him,” said the angel, “for now I know that you fear God, since you have not withheld your only son from me.”"
+],
+[
+13,
+"Then Abraham looked up and saw behind him a ram in a thicket, caught by its horns. So he went and took the ram and offered it as a burnt offering in place of his son."
+],
+[
+14,
+"And Abraham called that place The LORD Will Provide. So to this day it is said, “On the mountain of the LORD it will be provided.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Seven years like a few days",
+"ref": "Genesis 29:15–35",
+"focus": "Jacob works seven years for Rachel, is deceived, and works seven more, while unloved Leah learns to praise.",
+"q": "What are you hoping a person or a goal will give you that only God can?",
+"go": [
+"Tim Keller",
+"The Struggle for Love",
+"https://gospelinlife.com/sermon/the-struggle-for-love/"
+],
+"pass": [
+{
+"h": "Genesis 29:15–35",
+"v": [
+[
+15,
+"Laban said to him, “Just because you are my relative, should you work for nothing? Tell me what your wages should be.”"
+],
+[
+16,
+"Now Laban had two daughters; the older was named Leah, and the younger was named Rachel."
+],
+[
+17,
+"Leah had weak eyes, but Rachel was shapely and beautiful."
+],
+[
+18,
+"Since Jacob loved Rachel, he answered, “I will serve you seven years for your younger daughter Rachel.”"
+],
+[
+19,
+"Laban replied, “Better that I give her to you than to another. Stay here with me.”"
+],
+[
+20,
+"So Jacob served seven years for Rachel, yet it seemed but a few days because of his love for her."
+],
+[
+21,
+"Finally Jacob said to Laban, “Grant me my wife, for my time is complete, and I want to sleep with her.”"
+],
+[
+22,
+"So Laban invited all the men of that place and prepared a feast."
+],
+[
+23,
+"But when evening came, Laban took his daughter Leah and gave her to Jacob, and he slept with her."
+],
+[
+24,
+"And Laban gave his servant girl Zilpah to his daughter Leah as her maidservant."
+],
+[
+25,
+"When morning came, there was Leah! “What have you done to me?” Jacob said to Laban. “Wasn’t it for Rachel that I served you? Why have you deceived me?”"
+],
+[
+26,
+"Laban replied, “It is not our custom here to give the younger daughter in marriage before the older."
+],
+[
+27,
+"Finish this week’s celebration, and we will give you the younger one in return for another seven years of work.”"
+],
+[
+28,
+"And Jacob did just that. He finished the week’s celebration, and Laban gave him his daughter Rachel as his wife."
+],
+[
+29,
+"Laban also gave his servant girl Bilhah to his daughter Rachel as her maidservant."
+],
+[
+30,
+"Jacob slept with Rachel as well, and indeed, he loved Rachel more than Leah. So he worked for Laban another seven years."
+],
+[
+31,
+"When the LORD saw that Leah was unloved, He opened her womb; but Rachel was barren."
+],
+[
+32,
+"And Leah conceived and gave birth to a son, and she named him Reuben, for she said, “The LORD has seen my affliction. Surely my husband will love me now.”"
+],
+[
+33,
+"Again she conceived and gave birth to a son, and she said, “Because the LORD has heard that I am unloved, He has given me this son as well.” So she named him Simeon."
+],
+[
+34,
+"Once again Leah conceived and gave birth to a son, and she said, “Now at last my husband will become attached to me, because I have borne him three sons.” So he was named Levi."
+],
+[
+35,
+"And once more she conceived and gave birth to a son and said, “This time I will praise the LORD.” So she named him Judah. Then Leah stopped having children."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Wrestling until dawn",
+"ref": "Genesis 32:22–32",
+"focus": "Jacob wrestles with God through the night and won't let go until He blesses him.",
+"q": "What are you wrestling with God about? Will you hold on until dawn?",
+"go": [
+"Tim Keller",
+"A Con Artist's Struggle",
+"https://gospelinlife.com/sermon/a-con-artists-struggle/"
+],
+"pass": [
+{
+"h": "Genesis 32:22–32",
+"v": [
+[
+22,
+"During the night Jacob got up and took his two wives, his two maidservants, and his eleven sons, and crossed the ford of the Jabbok."
+],
+[
+23,
+"He took them and sent them across the stream, along with all his possessions."
+],
+[
+24,
+"So Jacob was left all alone, and there a man wrestled with him until daybreak."
+],
+[
+25,
+"When the man saw that he could not overpower Jacob, he struck the socket of Jacob’s hip and dislocated it as they wrestled."
+],
+[
+26,
+"Then the man said, “Let me go, for it is daybreak.” But Jacob replied, “I will not let you go unless you bless me.”"
+],
+[
+27,
+"“What is your name?” the man asked. “Jacob,” he replied."
+],
+[
+28,
+"Then the man said, “Your name will no longer be Jacob, but Israel, because you have struggled with God and with men, and you have prevailed.”"
+],
+[
+29,
+"And Jacob requested, “Please tell me your name.” But he replied, “Why do you ask my name?” Then he blessed Jacob there."
+],
+[
+30,
+"So Jacob named the place Peniel, saying, “Indeed, I have seen God face to face, and yet my life was spared.”"
+],
+[
+31,
+"The sun rose above him as he passed by Penuel, and he was limping because of his hip."
+],
+[
+32,
+"Therefore to this day the Israelites do not eat the tendon attached to the socket of the hip, because the socket of Jacob’s hip was struck near that tendon."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Sold",
+"ref": "Genesis 37:12–36",
+"focus": "Joseph's brothers throw him in a pit and sell him into slavery.",
+"q": "Where has someone else's choice put you somewhere you never wanted to be?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Nobody/Somebody",
+"https://bethlehemdiscoverlife.podbean.com/e/nobodysomebody-same-god/"
+],
+"pass": [
+{
+"h": "Genesis 37:12–36",
+"v": [
+[
+12,
+"Some time later, Joseph’s brothers had gone to pasture their father’s flocks near Shechem."
+],
+[
+13,
+"Israel said to him, “Are not your brothers pasturing the flocks at Shechem? Get ready; I am sending you to them.” “I am ready,” Joseph replied."
+],
+[
+14,
+"Then Israel told him, “Go now and see how your brothers and the flocks are faring, and bring word back to me.” So he sent him off from the Valley of Hebron. And when Joseph arrived in Shechem,"
+],
+[
+15,
+"a man found him wandering in the field and asked, “What are you looking for?”"
+],
+[
+16,
+"“I am looking for my brothers,” Joseph replied. “Can you please tell me where they are pasturing their flocks?”"
+],
+[
+17,
+"“They have moved on from here,” the man answered. “I heard them say, ‘Let us go to Dothan.’” So Joseph set out after his brothers and found them at Dothan."
+],
+[
+18,
+"Now Joseph’s brothers saw him in the distance, and before he arrived, they plotted to kill him."
+],
+[
+19,
+"“Here comes that dreamer!” they said to one another."
+],
+[
+20,
+"“Come now, let us kill him and throw him into one of the pits. We can say that a vicious animal has devoured him. Then we shall see what becomes of his dreams!”"
+],
+[
+21,
+"When Reuben heard this, he tried to rescue Joseph from their hands. “Let us not take his life,” he said."
+],
+[
+22,
+"“Do not shed his blood. Throw him into this pit in the wilderness, but do not lay a hand on him.” Reuben said this so that he could rescue Joseph from their hands and return him to his father."
+],
+[
+23,
+"So when Joseph came to his brothers, they stripped him of his robe—the robe of many colors he was wearing—"
+],
+[
+24,
+"and they took him and threw him into the pit. Now the pit was empty, with no water in it."
+],
+[
+25,
+"And as they sat down to eat a meal, they looked up and saw a caravan of Ishmaelites coming from Gilead. Their camels were carrying spices, balm, and myrrh on their way down to Egypt."
+],
+[
+26,
+"Then Judah said to his brothers, “What profit will we gain if we kill our brother and cover up his blood?"
+],
+[
+27,
+"Come, let us sell him to the Ishmaelites and not lay a hand on him; for he is our brother, our own flesh.” And they agreed."
+],
+[
+28,
+"So when the Midianite traders passed by, his brothers pulled Joseph out of the pit and sold him for twenty shekels of silver to the Ishmaelites, who took him to Egypt."
+],
+[
+29,
+"When Reuben returned to the pit and saw that Joseph was not there, he tore his clothes,"
+],
+[
+30,
+"returned to his brothers, and said, “The boy is gone! What am I going to do?”"
+],
+[
+31,
+"Then they took Joseph’s robe, slaughtered a young goat, and dipped the robe in its blood."
+],
+[
+32,
+"They sent the robe of many colors to their father and said, “We found this. Examine it to see whether it is your son’s robe or not.”"
+],
+[
+33,
+"His father recognized it and said, “It is my son’s robe! A vicious animal has devoured him. Joseph has surely been torn to pieces!”"
+],
+[
+34,
+"Then Jacob tore his clothes, put sackcloth around his waist, and mourned for his son many days."
+],
+[
+35,
+"All his sons and daughters tried to comfort him, but he refused to be comforted. “No,” he said. “I will go down to Sheol mourning for my son.” So his father wept for him."
+],
+[
+36,
+"Meanwhile, the Midianites sold Joseph in Egypt to Potiphar, an officer of Pharaoh and captain of the guard."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "The LORD was with Joseph",
+"ref": "Genesis 39:1–23",
+"focus": "Slave, falsely accused, and imprisoned, but four times we read that the LORD was with Joseph.",
+"q": "How might God be with you in a place that feels like a prison?",
+"go": [
+"Kevin Miller, Bethlehem Church",
+"Trust in the Lord",
+"https://bethlehemdiscoverlife.podbean.com/e/trust-in-the-lord-summer-at-bethlehem-week-6-july-5th-2026/"
+],
+"pass": [
+{
+"h": "Genesis 39:1–23",
+"v": [
+[
+1,
+"Meanwhile, Joseph had been taken down to Egypt, where an Egyptian named Potiphar, an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there."
+],
+[
+2,
+"And the LORD was with Joseph, and he became a successful man, serving in the household of his Egyptian master."
+],
+[
+3,
+"When his master saw that the LORD was with him and made him prosper in all he did,"
+],
+[
+4,
+"Joseph found favor in his sight and became his personal attendant. Potiphar put him in charge of his household and entrusted him with everything he owned."
+],
+[
+5,
+"From the time that he put Joseph in charge of his household and all he owned, the LORD blessed the Egyptian’s household on account of him. The LORD’s blessing was on everything he owned, both in his house and in his field."
+],
+[
+6,
+"So Potiphar left all that he owned in Joseph’s care; he did not concern himself with anything except the food he ate. Now Joseph was well-built and handsome,"
+],
+[
+7,
+"and after some time his master’s wife cast her eyes upon Joseph and said, “Sleep with me.”"
+],
+[
+8,
+"But he refused. “Look,” he said to his master’s wife, “with me here, my master does not concern himself with anything in his house, and he has entrusted everything he owns to my care."
+],
+[
+9,
+"No one in this house is greater than I am. He has withheld nothing from me except you, because you are his wife. So how could I do such a great evil and sin against God?”"
+],
+[
+10,
+"Although Potiphar’s wife spoke to Joseph day after day, he refused to go to bed with her or even be near her."
+],
+[
+11,
+"One day, however, Joseph went into the house to attend to his work, and not a single household servant was inside."
+],
+[
+12,
+"She grabbed Joseph by his cloak and said, “Sleep with me!” But leaving his cloak in her hand, he escaped and ran outside."
+],
+[
+13,
+"When she saw that he had left his cloak in her hand and had run out of the house,"
+],
+[
+14,
+"she called her household servants. “Look,” she said, “this Hebrew has been brought to us to make sport of us. He came to me so he could sleep with me, but I screamed as loud as I could."
+],
+[
+15,
+"When he heard me scream for help, he left his cloak beside me and ran out of the house.”"
+],
+[
+16,
+"So Potiphar’s wife kept Joseph’s cloak beside her until his master came home."
+],
+[
+17,
+"Then she told him the same story: “The Hebrew slave you brought us came to me to make sport of me,"
+],
+[
+18,
+"but when I screamed for help, he left his cloak beside me and ran out of the house.”"
+],
+[
+19,
+"When his master heard the story his wife told him, saying, “This is what your slave did to me,” he burned with anger."
+],
+[
+20,
+"So Joseph’s master took him and had him thrown into the prison where the king’s prisoners were confined. While Joseph was there in the prison,"
+],
+[
+21,
+"the LORD was with him and extended kindness to him, granting him favor in the eyes of the prison warden."
+],
+[
+22,
+"And the warden put all the prisoners under Joseph’s care, so that he was responsible for all that was done in the prison."
+],
+[
+23,
+"The warden did not concern himself with anything under Joseph’s care, because the LORD was with Joseph and gave him success in whatever he did."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Forgotten",
+"ref": "Genesis 40:1–23",
+"focus": "Joseph helps the cupbearer, who promptly forgets him.",
+"q": "How do you keep serving when no one seems to remember you?",
+"go": [
+"Alistair Begg",
+"Lessons from the Dungeon, Part One",
+"https://www.truthforlife.org/resources/sermon/lessons-from-the-dungeon-pt-1/"
+],
+"pass": [
+{
+"h": "Genesis 40:1–23",
+"v": [
+[
+1,
+"Some time later, the king’s cupbearer and baker offended their master, the king of Egypt."
+],
+[
+2,
+"Pharaoh was angry with his two officers, the chief cupbearer and the chief baker,"
+],
+[
+3,
+"and imprisoned them in the house of the captain of the guard, the same prison where Joseph was confined."
+],
+[
+4,
+"The captain of the guard assigned them to Joseph, and he became their personal attendant. After they had been in custody for some time,"
+],
+[
+5,
+"both of these men—the Egyptian king’s cupbearer and baker, who were being held in the prison—had a dream on the same night, and each dream had its own meaning."
+],
+[
+6,
+"When Joseph came to them in the morning, he saw that they were distraught."
+],
+[
+7,
+"So he asked the officials of Pharaoh who were in custody with him in his master’s house, “Why are your faces so downcast today?”"
+],
+[
+8,
+"“We both had dreams,” they replied, “but there is no one to interpret them.” Then Joseph said to them, “Don’t interpretations belong to God? Tell me your dreams.”"
+],
+[
+9,
+"So the chief cupbearer told Joseph his dream: “In my dream there was a vine before me,"
+],
+[
+10,
+"and on the vine were three branches. As it budded, its blossoms opened and its clusters ripened into grapes."
+],
+[
+11,
+"Pharaoh’s cup was in my hand, and I took the grapes, squeezed them into his cup, and placed the cup in his hand.”"
+],
+[
+12,
+"Joseph replied, “This is the interpretation: The three branches are three days."
+],
+[
+13,
+"Within three days Pharaoh will lift up your head and restore your position. You will put Pharaoh’s cup in his hand, just as you did when you were his cupbearer."
+],
+[
+14,
+"But when it goes well for you, please remember me and show me kindness by mentioning me to Pharaoh, that he might bring me out of this prison."
+],
+[
+15,
+"For I was kidnapped from the land of the Hebrews, and even here I have done nothing for which they should have put me in this dungeon.”"
+],
+[
+16,
+"When the chief baker saw that the interpretation was favorable, he said to Joseph, “I too had a dream: There were three baskets of white bread on my head."
+],
+[
+17,
+"In the top basket were all sorts of baked goods for Pharaoh, but the birds were eating them out of the basket on my head.”"
+],
+[
+18,
+"Joseph replied, “This is the interpretation: The three baskets are three days."
+],
+[
+19,
+"Within three days Pharaoh will lift off your head and hang you on a tree. Then the birds will eat the flesh of your body.”"
+],
+[
+20,
+"On the third day, which was Pharaoh’s birthday, he held a feast for all his officials, and in their presence he lifted up the heads of the chief cupbearer and the chief baker."
+],
+[
+21,
+"Pharaoh restored the chief cupbearer to his position, so that he once again placed the cup in Pharaoh’s hand."
+],
+[
+22,
+"But Pharaoh hanged the chief baker, just as Joseph had described to them in his interpretation."
+],
+[
+23,
+"The chief cupbearer, however, did not remember Joseph; he forgot all about him."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Two full years",
+"ref": "Genesis 41:1–16; 41:37–41",
+"focus": "After two more years, Joseph is called from prison to Pharaoh, and gives God the credit.",
+"q": "If your answer came tomorrow, would you be ready to give God the credit?",
+"go": [
+"Charles Stanley",
+"The Rewards of Waiting",
+"https://www.intouch.org/listen/radio/the-rewards-of-waiting"
+],
+"pass": [
+{
+"h": "Genesis 41:1–16",
+"v": [
+[
+1,
+"After two full years had passed, Pharaoh had a dream: He was standing beside the Nile,"
+],
+[
+2,
+"when seven cows, sleek and well-fed, came up from the river and began to graze among the reeds."
+],
+[
+3,
+"After them, seven other cows, sickly and thin, came up from the Nile and stood beside the well-fed cows on the bank of the river."
+],
+[
+4,
+"And the cows that were sickly and thin devoured the seven sleek, well-fed cows. Then Pharaoh woke up,"
+],
+[
+5,
+"but he fell back asleep and dreamed a second time: Seven heads of grain, plump and ripe, came up on one stalk."
+],
+[
+6,
+"After them, seven other heads of grain sprouted, thin and scorched by the east wind."
+],
+[
+7,
+"And the thin heads of grain swallowed up the seven plump, ripe ones. Then Pharaoh awoke and realized it was a dream."
+],
+[
+8,
+"In the morning his spirit was troubled, so he summoned all the magicians and wise men of Egypt. Pharaoh told them his dreams, but no one could interpret them for him."
+],
+[
+9,
+"Then the chief cupbearer said to Pharaoh, “Today I recall my failures."
+],
+[
+10,
+"Pharaoh was once angry with his servants, and he put me and the chief baker in the custody of the captain of the guard."
+],
+[
+11,
+"One night both the chief baker and I had dreams, and each dream had its own meaning."
+],
+[
+12,
+"Now a young Hebrew was there with us, a servant of the captain of the guard. We told him our dreams and he interpreted them for us individually."
+],
+[
+13,
+"And it happened to us just as he had interpreted: I was restored to my position, and the other man was hanged.”"
+],
+[
+14,
+"So Pharaoh sent for Joseph, who was quickly brought out of the dungeon. After he had shaved and changed his clothes, he went in before Pharaoh."
+],
+[
+15,
+"Pharaoh said to Joseph, “I had a dream, and no one can interpret it. But I have heard it said of you that when you hear a dream you can interpret it.”"
+],
+[
+16,
+"“I myself cannot do it,” Joseph replied, “but God will give Pharaoh a sound answer.”"
+]
+]
+},
+{
+"h": "Genesis 41:37–41",
+"v": [
+[
+37,
+"This proposal pleased Pharaoh and all his officials."
+],
+[
+38,
+"So Pharaoh asked them, “Can we find anyone like this man, in whom the Spirit of God abides?”"
+],
+[
+39,
+"Then Pharaoh said to Joseph, “Since God has made all this known to you, there is no one as discerning and wise as you."
+],
+[
+40,
+"You shall be in charge of my house, and all my people are to obey your commands. Only with regard to the throne will I be greater than you.”"
+],
+[
+41,
+"Pharaoh also told Joseph, “I hereby place you over all the land of Egypt.”"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "God meant it for good",
+"ref": "Genesis 50:15–21; Isaiah 40:28–31",
+"focus": "\"What you intended against me for evil, God intended for good.\" Those who wait upon the LORD will renew their strength.",
+"q": "Where do you need to trust that God is working your hard thing for good?",
+"go": [
+"Clay Scroggins at Bethlehem Church",
+"When the Strong Get Tired",
+"https://bethlehemdiscoverlife.podbean.com/e/when-the-strong-get-tired-summer-at-bethlehem-week-4-june-21st-2026/"
+],
+"pass": [
+{
+"h": "Genesis 50:15–21",
+"v": [
+[
+15,
+"When Joseph’s brothers saw that their father was dead, they said, “What if Joseph bears a grudge? Then he will surely repay us for all the evil that we did to him.”"
+],
+[
+16,
+"So they sent word to Joseph, saying, “Before he died, your father commanded,"
+],
+[
+17,
+"‘This is what you are to say to Joseph: I beg you, please forgive the transgression and sin of your brothers, for they did you wrong.’ So now, Joseph, please forgive the transgression of the servants of the God of your father.” When their message came to him, Joseph wept."
+],
+[
+18,
+"His brothers also came to him, bowed down before him, and said, “We are your slaves!”"
+],
+[
+19,
+"But Joseph replied, “Do not be afraid. Am I in the place of God?"
+],
+[
+20,
+"As for you, what you intended against me for evil, God intended for good, in order to accomplish a day like this—to preserve the lives of many people."
+],
+[
+21,
+"Therefore do not be afraid. I will provide for you and your little ones.” So Joseph reassured his brothers and spoke kindly to them."
+]
+]
+},
+{
+"h": "Isaiah 40:28–31",
+"v": [
+[
+28,
+"Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth. He will not grow tired or weary; His understanding is beyond searching out."
+],
+[
+29,
+"He gives power to the faint and increases the strength of the weak."
+],
+[
+30,
+"Even youths grow tired and weary, and young men stumble and fall."
+],
+[
+31,
+"But those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint."
+]
+]
+}
+]
+}
+]
 }
 ];

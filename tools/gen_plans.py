@@ -157,8 +157,35 @@ may={"id":"2027-05","y":2027,"m":4,"title":"Wind and Fire","theme":"The Holy Spi
  ["Francis Chan","A Person, Not a Power","The Spirit is God to surrender to, not a force to use.","https://crazylove.podbean.com/e/a-person-not-a-power-the-holy-spirit-series-pt-4-francis-chan"],
  ["John Piper","The Spirit Helps Us in Our Weakness, Part 1","The Spirit prays for us when we don't know how.","https://www.desiringgod.org/messages/the-spirit-helps-us-in-our-weakness-part-1"],
  ["Charles Stanley","The Holy Spirit: Filling the Believer","Being filled is ongoing surrender, not a one-time event.","https://www.intouch.org/listen/radio/the-holy-spirit-filling-the-believer"]]}
+jun={"id":"2027-06","y":2027,"m":5,"title":"Wait on the Lord","theme":"Patience in the Old Testament",
+"blurb":"Fifteen days in Genesis with people who waited on God: Noah, Abraham and Sarah, Jacob, and Joseph.",
+"parts":[["Noah and Abraham",[
+ ["Building before the rain","Genesis 6:9–22","Noah walks with God and builds an ark long before a drop of rain falls.","What is God asking you to keep building before you can see why?",["David Platt","Obeying All that God Commands (Genesis 7:5)","https://radical.net/podcasts/pray-the-word/obeying-all-that-god-commands-genesis-75/"]],
+ ["God remembered Noah","Genesis 8:1–22","After months on the water, God remembers Noah, and Noah waits for the dove before he steps out.","Do you feel forgotten in a waiting season? What does \"God remembered\" mean for you?",["Charles Stanley","When God Says Wait","https://intouch.org/watch/sermons/when-god-says-wait-2"]],
+ ["Go to the land I will show you","Genesis 12:1–9","Abram leaves home at 75 with a promise and no map.","What step of obedience are you waiting to take until you see more?",["Alistair Begg","Pitching Tents and Building Altars","https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"]],
+ ["Count the stars","Genesis 15:1–6","Still childless, Abram believes God's promise, and it is credited to him as righteousness.","What promise of God are you finding hard to keep believing?",["David Platt","Our Shield and Our Reward (Genesis 15:1)","https://www.buzzsprout.com/112848/episodes/16317930-our-shield-our-reward-genesis-15-1"]],
+ ["Running ahead of God","Genesis 16:1–16","Tired of waiting, Sarai and Abram take matters into their own hands, and God still sees Hagar.","Where are you tempted to force an answer instead of waiting for God's?",["Charles Stanley","How Should We Wait?","https://www.intouch.org/watch/sermons/how-should-we-wait"]]]],
+ ["The promise kept",[
+ ["Is anything too hard?","Genesis 18:1–15","Sarah laughs at the promise of a son, and God asks, \"Is anything too difficult for the LORD?\"","What have you quietly decided is too hard for God?",["John Piper","Is Anything Too Hard for God?","https://www.desiringgod.org/messages/is-anything-too-hard-for-god"]],
+ ["At the very time God promised","Genesis 21:1–7","Twenty-five years after the promise, Isaac is born \"at the very time God had promised,\" and Sarah laughs for joy.","What has God done right on His timing in your life that you can thank Him for?",[bc("Matt Piland"),"Waiting on the Lord","https://bethlehemdiscoverlife.podbean.com/e/waiting-on-the-lord-summer-at-bethlehem-a-series-in-psalms/"]],
+ ["The LORD will provide","Genesis 22:1–14","God tests Abraham, and on the mountain He provides the ram.","What are you holding so tightly that you'd struggle to lay it before God?",["Alistair Begg","Faith Put to the Test, Part Two","https://www.truthforlife.org/resources/sermon/faith-put-to-the-test-pt-2/"]],
+ ["Seven years like a few days","Genesis 29:15–35","Jacob works seven years for Rachel, is deceived, and works seven more, while unloved Leah learns to praise.","What are you hoping a person or a goal will give you that only God can?",["Tim Keller","The Struggle for Love","https://gospelinlife.com/sermon/the-struggle-for-love/"]],
+ ["Wrestling until dawn","Genesis 32:22–32","Jacob wrestles with God through the night and won't let go until He blesses him.","What are you wrestling with God about? Will you hold on until dawn?",["Tim Keller","A Con Artist's Struggle","https://gospelinlife.com/sermon/a-con-artists-struggle/"]]]],
+ ["Joseph",[
+ ["Sold","Genesis 37:12–36","Joseph's brothers throw him in a pit and sell him into slavery.","Where has someone else's choice put you somewhere you never wanted to be?",[bc("Jason Britt"),"Nobody/Somebody","https://bethlehemdiscoverlife.podbean.com/e/nobodysomebody-same-god/"]],
+ ["The LORD was with Joseph","Genesis 39:1–23","Slave, falsely accused, and imprisoned, but four times we read that the LORD was with Joseph.","How might God be with you in a place that feels like a prison?",[bc("Kevin Miller"),"Trust in the Lord","https://bethlehemdiscoverlife.podbean.com/e/trust-in-the-lord-summer-at-bethlehem-week-6-july-5th-2026/"]],
+ ["Forgotten","Genesis 40:1–23","Joseph helps the cupbearer, who promptly forgets him.","How do you keep serving when no one seems to remember you?",["Alistair Begg","Lessons from the Dungeon, Part One","https://www.truthforlife.org/resources/sermon/lessons-from-the-dungeon-pt-1/"]],
+ ["Two full years","Genesis 41:1–16; 41:37–41","After two more years, Joseph is called from prison to Pharaoh, and gives God the credit.","If your answer came tomorrow, would you be ready to give God the credit?",["Charles Stanley","The Rewards of Waiting","https://www.intouch.org/listen/radio/the-rewards-of-waiting"]],
+ ["God meant it for good","Genesis 50:15–21; Isaiah 40:28–31","\"What you intended against me for evil, God intended for good.\" Those who wait upon the LORD will renew their strength.","Where do you need to trust that God is working your hard thing for good?",["Clay Scroggins at Bethlehem Church","When the Strong Get Tired","https://bethlehemdiscoverlife.podbean.com/e/when-the-strong-get-tired-summer-at-bethlehem-week-4-june-21st-2026/"]]]]],
+"library":[
+ [bc("Matt Piland"),"Waiting on the Lord","Stillness is about being, not doing.","https://bethlehemdiscoverlife.podbean.com/e/waiting-on-the-lord-summer-at-bethlehem-a-series-in-psalms/"],
+ [bc("Kevin Miller"),"Trust in the Lord","Trusting God one step at a time, with Joseph as an example.","https://bethlehemdiscoverlife.podbean.com/e/trust-in-the-lord-summer-at-bethlehem-week-6-july-5th-2026/"],
+ [bc("Jason Britt"),"Nobody/Somebody","God wants to use your story for His glory.","https://bethlehemdiscoverlife.podbean.com/e/nobodysomebody-same-god/"],
+ ["Tim Keller","A Con Artist's Struggle","Jacob wrestles God until dawn and wins by losing.","https://gospelinlife.com/sermon/a-con-artists-struggle/"],
+ ["Alistair Begg","Pitching Tents and Building Altars","Holding loosely to everything but God (Genesis 12).","https://www.truthforlife.org/resources/sermon/pitching-tents-building-altars/"],
+ ["Charles Stanley","When God Says Wait","What waiting on God's timing requires.","https://intouch.org/watch/sermons/when-god-says-wait-2"]]}
 plans=[]
-for P in (jan,feb,mar,apr,may):
+for P in (jan,feb,mar,apr,may,jun):
     days=[]
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})
