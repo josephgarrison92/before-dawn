@@ -7923,5 +7923,1797 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-08",
+"y": 2027,
+"m": 7,
+"title": "Stand Firm",
+"theme": "Spiritual warfare",
+"blurb": "Fifteen days on the real battle: who the enemy is, why the battle is the Lord's, and how believers stand.",
+"library": [
+[
+"Tim Keller",
+"The Strategies of Darkness",
+"How the devil deceives, and why his lies can't stand against God's truth (Eph 6).",
+"https://gospelinlife.com/sermon/the-strategies-of-darkness/"
+],
+[
+"Charles Stanley",
+"The Armor of God",
+"Each piece of the armor, and praying it on every morning.",
+"https://www.intouch.org/watch/sermons/the-armor-of-god"
+],
+[
+"Francis Chan",
+"Stand Firm (Ephesians Pt. 25)",
+"The last of his Ephesians series, on the armor of God.",
+"https://crazylove.podbean.com/e/stand-firm-ephesians-pt-25-francis-chan"
+],
+[
+"Bryce Crawford",
+"Why Couldn't the Disciples Cast Out This Demon? (Matthew 17)",
+"Faith, prayer, and Jesus' authority over evil.",
+"https://podcasts.apple.com/us/podcast/why-couldnt-the-disciples-cast-out-this-demon-matthew-17/id1597229142?i=1000807700115"
+],
+[
+"John Piper",
+"Our Toothless Enemy",
+"A three-minute devotional: the cross took away Satan's power to condemn.",
+"https://www.desiringgod.org/solid-joys/our-toothless-enemy"
+],
+[
+"Tim Keller",
+"How to Be Strong",
+"The Christian's weapons, and when and how to put on the armor (Eph 6).",
+"https://gospelinlife.com/sermon/how-to-be-strong/"
+]
+],
+"parts": [
+"Know the enemy",
+"The battle is the Lord's",
+"How we stand"
+],
+"days": [
+{
+"part": 0,
+"title": "The first lie",
+"ref": "Genesis 3:1–15",
+"focus": "The serpent twists God's word, \"You will not surely die,\" and God promises the woman's seed will crush his head.",
+"q": "Where do you hear \"Did God really say...?\" in your own life?",
+"go": [
+"Tim Mackie, BibleProject",
+"The Creature Crouching at the Door",
+"https://bibleproject.com/podcasts/creature-crouching-door/"
+],
+"pass": [
+{
+"h": "Genesis 3:1–15",
+"v": [
+[
+1,
+"Now the serpent was more crafty than any beast of the field that the LORD God had made. And he said to the woman, “Did God really say, ‘You must not eat from any tree in the garden?’”"
+],
+[
+2,
+"The woman answered the serpent, “We may eat the fruit of the trees of the garden,"
+],
+[
+3,
+"but about the fruit of the tree in the middle of the garden, God has said, ‘You must not eat of it or touch it, or you will die.’”"
+],
+[
+4,
+"“You will not surely die,” the serpent told the woman."
+],
+[
+5,
+"“For God knows that in the day you eat of it, your eyes will be opened and you will be like God, knowing good and evil.”"
+],
+[
+6,
+"When the woman saw that the tree was good for food and pleasing to the eyes, and that it was desirable for obtaining wisdom, she took the fruit and ate it. She also gave some to her husband who was with her, and he ate it."
+],
+[
+7,
+"And the eyes of both of them were opened, and they knew that they were naked; so they sewed together fig leaves and made coverings for themselves."
+],
+[
+8,
+"Then the man and his wife heard the voice of the LORD God walking in the garden in the breeze of the day, and they hid themselves from the presence of the LORD God among the trees of the garden."
+],
+[
+9,
+"But the LORD God called out to the man, “Where are you?”"
+],
+[
+10,
+"“I heard Your voice in the garden,” he replied, “and I was afraid because I was naked; so I hid myself.”"
+],
+[
+11,
+"“Who told you that you were naked?” asked the LORD God. “Have you eaten from the tree of which I commanded you not to eat?”"
+],
+[
+12,
+"And the man answered, “The woman whom You gave me, she gave me fruit from the tree, and I ate it.”"
+],
+[
+13,
+"Then the LORD God said to the woman, “What is this you have done?” “The serpent deceived me,” she replied, “and I ate.”"
+],
+[
+14,
+"So the LORD God said to the serpent: “Because you have done this, cursed are you above all livestock and every beast of the field! On your belly will you go, and dust you will eat, all the days of your life."
+],
+[
+15,
+"And I will put enmity between you and the woman, and between your seed and her seed. He will crush your head, and you will strike his heel.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "On a short leash",
+"ref": "Job 1:6–22",
+"focus": "Satan accuses Job, but he can go no further than God allows, and Job worships in his loss.",
+"q": "How does it change your fear to know the enemy answers to God?",
+"go": [
+"Tim Keller",
+"Questions of Suffering",
+"https://gospelinlife.com/sermon/questions-of-suffering/"
+],
+"pass": [
+{
+"h": "Job 1:6–22",
+"v": [
+[
+6,
+"One day the sons of God came to present themselves before the LORD, and Satan also came with them."
+],
+[
+7,
+"“Where have you come from?” said the LORD to Satan. “From roaming through the earth,” he replied, “and walking back and forth in it.”"
+],
+[
+8,
+"Then the LORD said to Satan, “Have you considered My servant Job? For there is no one on earth like him, a man who is blameless and upright, who fears God and shuns evil.”"
+],
+[
+9,
+"Satan answered the LORD, “Does Job fear God for nothing?"
+],
+[
+10,
+"Have You not placed a hedge on every side around him and his household and all that he owns? You have blessed the work of his hands, and his possessions have increased in the land."
+],
+[
+11,
+"But stretch out Your hand and strike all that he has, and he will surely curse You to Your face.”"
+],
+[
+12,
+"“Very well,” said the LORD to Satan. “Everything he has is in your hands, but you must not lay a hand on the man himself.” Then Satan went out from the presence of the LORD."
+],
+[
+13,
+"One day, while Job’s sons and daughters were eating and drinking wine in their oldest brother’s house,"
+],
+[
+14,
+"a messenger came and reported to Job: “While the oxen were plowing and the donkeys were grazing nearby,"
+],
+[
+15,
+"the Sabeans swooped down and took them away. They put the servants to the sword, and I alone have escaped to tell you!”"
+],
+[
+16,
+"While he was still speaking, another messenger came and reported: “The fire of God fell from heaven. It burned and consumed the sheep and the servants, and I alone have escaped to tell you!”"
+],
+[
+17,
+"While he was still speaking, another messenger came and reported: “The Chaldeans formed three bands, raided the camels, and took them away. They put the servants to the sword, and I alone have escaped to tell you!”"
+],
+[
+18,
+"While he was still speaking, another messenger came and reported: “Your sons and daughters were eating and drinking wine in their oldest brother’s house,"
+],
+[
+19,
+"when suddenly a mighty wind swept in from the desert and struck the four corners of the house. It collapsed on the young people and they are dead, and I alone have escaped to tell you!”"
+],
+[
+20,
+"Then Job stood up, tore his robe, and shaved his head. He fell to the ground and worshiped,"
+],
+[
+21,
+"saying: “Naked I came from my mother’s womb, and naked I will return. The LORD gave, and the LORD has taken away. Blessed be the name of the LORD.”"
+],
+[
+22,
+"In all this, Job did not sin or charge God with wrongdoing."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "It is written",
+"ref": "Matthew 4:1–11",
+"focus": "Hungry and alone, Jesus answers each temptation with Scripture.",
+"q": "What verse could you have ready for the temptation you face most?",
+"go": [
+"Bryce Crawford",
+"The 3 Temptations Satan Still Uses on You (Matthew 3 and 4)",
+"https://podcasts.apple.com/us/podcast/the-3-temptations-satan-still-uses-on-you-matthew-3-and-4/id1597229142?i=1000805318857"
+],
+"pass": [
+{
+"h": "Matthew 4:1–11",
+"v": [
+[
+1,
+"Then Jesus was led by the Spirit into the wilderness to be tempted by the devil."
+],
+[
+2,
+"After fasting forty days and forty nights, He was hungry."
+],
+[
+3,
+"The tempter came to Him and said, “If You are the Son of God, tell these stones to become bread.”"
+],
+[
+4,
+"But Jesus answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’”"
+],
+[
+5,
+"Then the devil took Him to the holy city and set Him on the pinnacle of the temple."
+],
+[
+6,
+"“If You are the Son of God,” he said, “throw Yourself down. For it is written: ‘He will command His angels concerning You, and they will lift You up in their hands, so that You will not strike Your foot against a stone.’”"
+],
+[
+7,
+"Jesus replied, “It is also written: ‘Do not put the Lord your God to the test.’”"
+],
+[
+8,
+"Again, the devil took Him to a very high mountain and showed Him all the kingdoms of the world and their glory."
+],
+[
+9,
+"“All this I will give You,” he said, “if You will fall down and worship me.”"
+],
+[
+10,
+"“Away from Me, Satan!” Jesus told him. “For it is written: ‘Worship the Lord your God and serve Him only.’”"
+],
+[
+11,
+"Then the devil left Him, and angels came and ministered to Him."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The father of lies",
+"ref": "John 8:42–47",
+"focus": "There is no truth in the devil; when he lies, he speaks his native language.",
+"q": "What lie about God or yourself have you been believing lately?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Don't Be Deceived",
+"https://bethlehemdiscoverlife.podbean.com/e/don-t-be-deceived-soon-week-2-october-25th-2026/"
+],
+"pass": [
+{
+"h": "John 8:42–47",
+"v": [
+[
+42,
+"Jesus said to them, “If God were your Father, you would love Me, for I have come here from God. I have not come on My own, but He sent Me."
+],
+[
+43,
+"Why do you not understand what I am saying? It is because you are unable to accept My message."
+],
+[
+44,
+"You belong to your father, the devil, and you want to carry out his desires. He was a murderer from the beginning, refusing to uphold the truth, because there is no truth in him. When he lies, he speaks his native language, because he is a liar and the father of lies."
+],
+[
+45,
+"But because I speak the truth, you do not believe Me!"
+],
+[
+46,
+"Which of you can prove Me guilty of sin? If I speak the truth, why do you not believe Me?"
+],
+[
+47,
+"Whoever belongs to God hears the words of God. The reason you do not hear is that you do not belong to God.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "An angel of light",
+"ref": "2 Corinthians 11:3–15",
+"focus": "Satan masquerades as an angel of light, so deception often looks good and sounds spiritual.",
+"q": "Is anything in your life that looks good quietly pulling you from Christ?",
+"go": [
+"Francis Chan",
+"Staying Alert in a Spiritual War",
+"https://crazylove.podbean.com/e/staying-alert-in-a-spiritual-war-francis-chan"
+],
+"pass": [
+{
+"h": "2 Corinthians 11:3–15",
+"v": [
+[
+3,
+"I am afraid, however, that just as Eve was deceived by the serpent’s cunning, your minds may be led astray from your simple and pure devotion to Christ."
+],
+[
+4,
+"For if someone comes and proclaims a Jesus other than the One we proclaimed, or if you receive a different spirit than the One you received, or a different gospel than the one you accepted, you put up with it very easily."
+],
+[
+5,
+"I consider myself in no way inferior to those “super-apostles.”"
+],
+[
+6,
+"Although I am not a polished speaker, I am certainly not lacking in knowledge. We have made this clear to you in every way possible."
+],
+[
+7,
+"Was it a sin for me to humble myself in order to exalt you, because I preached the gospel of God to you free of charge?"
+],
+[
+8,
+"I robbed other churches by accepting their support in order to serve you."
+],
+[
+9,
+"And when I was with you and in need, I was not a burden to anyone; for the brothers who came from Macedonia supplied my needs. I have refrained from being a burden to you in any way, and I will continue to do so."
+],
+[
+10,
+"As surely as the truth of Christ is in me, this boasting of mine will not be silenced in the regions of Achaia."
+],
+[
+11,
+"Why? Because I do not love you? God knows I do!"
+],
+[
+12,
+"But I will keep on doing what I am doing, in order to undercut those who want an opportunity to be regarded as our equals in the things of which they boast."
+],
+[
+13,
+"For such men are false apostles, deceitful workers, masquerading as apostles of Christ."
+],
+[
+14,
+"And no wonder, for Satan himself masquerades as an angel of light."
+],
+[
+15,
+"It is not surprising, then, if his servants masquerade as servants of righteousness. Their end will correspond to their actions."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "More are with us",
+"ref": "2 Kings 6:8–23",
+"focus": "Surrounded by an army, Elisha prays, \"Open his eyes,\" and the hills are full of horses and chariots of fire.",
+"q": "What would you see differently if God opened your eyes today?",
+"go": [
+"David Platt",
+"Spiritual Discernment (2 Kings 6:17)",
+"https://www.buzzsprout.com/112848/episodes/16965061-spiritual-discernment-2-kings-6-17"
+],
+"pass": [
+{
+"h": "2 Kings 6:8–23",
+"v": [
+[
+8,
+"Now the king of Aram was at war against Israel. After consulting with his servants, he said, “My camp will be in such and such a place.”"
+],
+[
+9,
+"Then the man of God sent word to the king of Israel: “Be careful not to pass by this place, for the Arameans are going down there.”"
+],
+[
+10,
+"So the king of Israel sent word to the place the man of God had pointed out. Time and again Elisha warned the king, so that he was on his guard in such places."
+],
+[
+11,
+"For this reason the king of Aram became enraged and called his servants to demand of them, “Tell me, which one of us is on the side of the king of Israel?”"
+],
+[
+12,
+"But one of his servants replied, “No one, my lord the king. For Elisha, the prophet in Israel, tells the king of Israel the very words you speak in your bedroom.”"
+],
+[
+13,
+"So the king said, “Go and see where he is, that I may send men to capture him.” On receiving the report, “Elisha is in Dothan,”"
+],
+[
+14,
+"the king of Aram sent horses, chariots, and a great army. They went there by night and surrounded the city."
+],
+[
+15,
+"When the servant of the man of God got up and went out early in the morning, behold, an army with horses and chariots had surrounded the city. So he asked Elisha, “Oh, my master, what are we to do?”"
+],
+[
+16,
+"“Do not be afraid,” Elisha answered, “for those who are with us are more than those who are with them.”"
+],
+[
+17,
+"Then Elisha prayed, “O LORD, please open his eyes that he may see.” And the LORD opened the eyes of the young man, and he saw that the hills were full of horses and chariots of fire all around Elisha."
+],
+[
+18,
+"As the Arameans came down against him, Elisha prayed to the LORD, “Please strike these people with blindness.” So He struck them with blindness, according to the word of Elisha."
+],
+[
+19,
+"And Elisha told them, “This is not the way, and this is not the city. Follow me, and I will take you to the man you are seeking.” And he led them to Samaria."
+],
+[
+20,
+"When they had entered Samaria, Elisha said, “O LORD, open the eyes of these men that they may see.” Then the LORD opened their eyes, and they looked around and discovered that they were in Samaria."
+],
+[
+21,
+"And when the king of Israel saw them, he asked Elisha, “My father, shall I kill them? Shall I kill them?”"
+],
+[
+22,
+"“Do not kill them,” he replied. “Would you kill those you have captured with your own sword or bow? Set food and water before them, that they may eat and drink and then return to their master.”"
+],
+[
+23,
+"So the king prepared a great feast for them, and after they had finished eating and drinking, he sent them away, and they returned to their master. And the Aramean raiders did not come into the land of Israel again."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Behind the curtain",
+"ref": "Daniel 10:10–21",
+"focus": "Daniel's prayer is heard the first day, while a battle he can't see goes on in the heavens.",
+"q": "How does this change the way you think about prayers that seem slow to be answered?",
+"go": [
+"Tim Mackie, BibleProject",
+"Spiritual Warfare",
+"https://bibleproject.com/podcasts/theme-god-e3-spiritual-warfare/"
+],
+"pass": [
+{
+"h": "Daniel 10:10–21",
+"v": [
+[
+10,
+"Suddenly, a hand touched me and set me trembling on my hands and knees."
+],
+[
+11,
+"He said to me, “Daniel, you are a man who is highly precious. Consider carefully the words that I am about to say to you. Stand up, for I have now been sent to you.” And when he had said this to me, I stood up trembling."
+],
+[
+12,
+"“Do not be afraid, Daniel,” he said, “for from the first day that you purposed to understand and to humble yourself before your God, your words were heard, and I have come in response to them."
+],
+[
+13,
+"However, the prince of the kingdom of Persia opposed me for twenty-one days. Then Michael, one of the chief princes, came to help me, for I had been left there with the kings of Persia."
+],
+[
+14,
+"Now I have come to explain to you what will happen to your people in the latter days, for the vision concerns those days.”"
+],
+[
+15,
+"While he was speaking these words to me, I set my face toward the ground and became speechless."
+],
+[
+16,
+"And suddenly one with the likeness of a man touched my lips, and I opened my mouth and said to the one standing before me, “My lord, because of the vision, I am overcome with anguish, and I have no strength."
+],
+[
+17,
+"How can I, your servant, speak with you, my lord? Now I have no strength, nor is any breath left in me.”"
+],
+[
+18,
+"Again the one with the likeness of a man touched me and strengthened me."
+],
+[
+19,
+"“Do not be afraid, you who are highly precious,” he said. “Peace be with you! Be strong now; be very strong!” As he spoke with me, I was strengthened and said, “Speak, my lord, for you have strengthened me.”"
+],
+[
+20,
+"“Do you know why I have come to you?” he said. “I must return at once to fight against the prince of Persia, and when I have gone forth, behold, the prince of Greece will come."
+],
+[
+21,
+"But first I will tell you what is inscribed in the Book of Truth. Yet no one has the courage to support me against these, except Michael your prince."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Not by sword or spear",
+"ref": "1 Samuel 17:32–50",
+"focus": "David faces Goliath in the name of the LORD, because the battle is the LORD's.",
+"q": "What giant are you facing that you need to face in God's name?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"I've Got My Own Giants",
+"https://bethlehemdiscoverlife.podbean.com/e/ive-got-my-own-giants-same-god/"
+],
+"pass": [
+{
+"h": "1 Samuel 17:32–50",
+"v": [
+[
+32,
+"And David said to Saul, “Let no man’s heart fail on account of this Philistine. Your servant will go and fight him!”"
+],
+[
+33,
+"But Saul replied, “You cannot go out against this Philistine to fight him. You are just a boy, and he has been a warrior from his youth.”"
+],
+[
+34,
+"David replied, “Your servant has been tending his father’s sheep, and whenever a lion or a bear came and carried off a lamb from the flock,"
+],
+[
+35,
+"I went after it, struck it down, and delivered the lamb from its mouth. If it reared up against me, I would grab it by its fur, strike it down, and kill it."
+],
+[
+36,
+"Your servant has killed lions and bears; this uncircumcised Philistine will be like one of them, for he has defied the armies of the living God.”"
+],
+[
+37,
+"David added, “The LORD, who delivered me from the claws of the lion and the bear, will deliver me from the hand of this Philistine.” “Go,” said Saul, “and may the LORD be with you.”"
+],
+[
+38,
+"Then Saul clothed David in his own tunic, put a bronze helmet on his head, and dressed him in armor."
+],
+[
+39,
+"David strapped his sword over the tunic and tried to walk, but he was not accustomed to them. “I cannot walk in these,” David said to Saul. “I am not accustomed to them.” So David took them off."
+],
+[
+40,
+"And David took his staff in his hand, selected five smooth stones from the brook, and put them in the pouch of his shepherd’s bag. And with his sling in hand, he approached the Philistine."
+],
+[
+41,
+"Now the Philistine came closer and closer to David, with his shield-bearer before him."
+],
+[
+42,
+"When the Philistine looked and saw David, he despised him because he was just a boy, ruddy and handsome."
+],
+[
+43,
+"“Am I a dog,” he said to David, “that you come at me with sticks?” And the Philistine cursed David by his gods."
+],
+[
+44,
+"“Come here,” he called to David, “and I will give your flesh to the birds of the air and the beasts of the field!”"
+],
+[
+45,
+"But David said to the Philistine, “You come against me with sword and spear and javelin, but I come against you in the name of the LORD of Hosts, the God of the armies of Israel, whom you have defied."
+],
+[
+46,
+"This day the LORD will deliver you into my hand. This day I will strike you down, cut off your head, and give the carcasses of the Philistine army to the birds of the air and the creatures of the earth. Then the whole world will know that there is a God in Israel."
+],
+[
+47,
+"And all those assembled here will know that it is not by sword or spear that the LORD saves; for the battle is the LORD’s, and He will give all of you into our hands.”"
+],
+[
+48,
+"As the Philistine started forward to attack him, David ran quickly toward the battle line to meet him."
+],
+[
+49,
+"Then David reached into his bag, took out a stone, and slung it, striking the Philistine on the forehead. The stone sank into his forehead, and he fell facedown on the ground."
+],
+[
+50,
+"Thus David prevailed over the Philistine with a sling and a stone; without a sword in his hand he struck down the Philistine and killed him."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Disarmed",
+"ref": "Colossians 2:13–15",
+"focus": "At the cross Christ cancelled our debt and disarmed the powers, triumphing over them.",
+"q": "What accusation do you need to answer with the cross today?",
+"go": [
+"John Piper",
+"How Did the Cross Disarm the Devil?",
+"https://desiringgod.org/interviews/how-did-the-cross-disarm-the-devil"
+],
+"pass": [
+{
+"h": "Colossians 2:13–15",
+"v": [
+[
+13,
+"When you were dead in your trespasses and in the uncircumcision of your sinful nature, God made you alive with Christ. He forgave us all our trespasses,"
+],
+[
+14,
+"having canceled the debt ascribed to us in the decrees that stood against us. He took it away, nailing it to the cross!"
+],
+[
+15,
+"And having disarmed the powers and authorities, He made a public spectacle of them, triumphing over them by the cross."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Greater is He",
+"ref": "1 John 4:1–6",
+"focus": "Test the spirits; greater is He who is in you than he who is in the world.",
+"q": "What voices are you letting shape you without testing them?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Living in a World With More Than One Spirit",
+"https://bethlehemdiscoverlife.podbean.com/e/living-in-a-world-with-more-than-one-spirit-familiar-stranger/"
+],
+"pass": [
+{
+"h": "1 John 4:1–6",
+"v": [
+[
+1,
+"Beloved, do not believe every spirit, but test the spirits to see whether they are from God. For many false prophets have gone out into the world."
+],
+[
+2,
+"By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God,"
+],
+[
+3,
+"and every spirit that does not confess Jesus is not from God. This is the spirit of the antichrist, which you have heard is coming and which is already in the world at this time."
+],
+[
+4,
+"You, little children, are from God and have overcome them, because greater is He who is in you than he who is in the world."
+],
+[
+5,
+"They are of the world. That is why they speak from the world’s perspective, and the world listens to them."
+],
+[
+6,
+"We are from God. Whoever knows God listens to us; whoever is not from God does not listen to us. That is how we know the Spirit of truth and the spirit of deception."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Be strong in the Lord",
+"ref": "Ephesians 6:10–13",
+"focus": "Our struggle is not against flesh and blood, so we stand in His strength, not our own.",
+"q": "Who have you been treating as the enemy who isn't?",
+"go": [
+"Alistair Begg",
+"Be Strong, Stand Firm",
+"https://www.truthforlife.org/resources/sermon/be-strong-stand-firm/"
+],
+"pass": [
+{
+"h": "Ephesians 6:10–13",
+"v": [
+[
+10,
+"Finally, be strong in the Lord and in His mighty power."
+],
+[
+11,
+"Put on the full armor of God, so that you can make your stand against the devil’s schemes."
+],
+[
+12,
+"For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the powers of this world’s darkness, and against the spiritual forces of evil in the heavenly realms."
+],
+[
+13,
+"Therefore take up the full armor of God, so that when the day of evil comes, you will be able to stand your ground, and having done everything, to stand."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "The full armor",
+"ref": "Ephesians 6:14–18",
+"focus": "Truth, righteousness, the gospel of peace, faith, salvation, the Word, and prayer.",
+"q": "Which piece of the armor have you been leaving off?",
+"go": [
+"CJ Moneke, Bethlehem Church",
+"Army of God",
+"https://bethlehemdiscoverlife.podbean.com/e/army-of-god-memorial-day-weekend-may-24th-2026/"
+],
+"pass": [
+{
+"h": "Ephesians 6:14–18",
+"v": [
+[
+14,
+"Stand firm then, with the belt of truth buckled around your waist, with the breastplate of righteousness arrayed,"
+],
+[
+15,
+"and with your feet fitted with the readiness of the gospel of peace."
+],
+[
+16,
+"In addition to all this, take up the shield of faith, with which you can extinguish all the flaming arrows of the evil one."
+],
+[
+17,
+"And take the helmet of salvation and the sword of the Spirit, which is the word of God."
+],
+[
+18,
+"Pray in the Spirit at all times, with every kind of prayer and petition. To this end, stay alert with all perseverance in your prayers for all the saints."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Resist and he will flee",
+"ref": "James 4:6–10; 1 Peter 5:6–11",
+"focus": "Humble yourself, submit to God, resist the devil, and stay alert: he prowls like a roaring lion.",
+"q": "What is one way you can draw near to God today?",
+"go": [
+"David Platt",
+"Draw Near to God (James 4:8)",
+"https://www.buzzsprout.com/112848/episodes/14009030-draw-near-to-god-james-4-8"
+],
+"pass": [
+{
+"h": "James 4:6–10",
+"v": [
+[
+6,
+"But He gives us more grace. This is why it says: “God opposes the proud, but gives grace to the humble.”"
+],
+[
+7,
+"Submit yourselves, then, to God. Resist the devil, and he will flee from you."
+],
+[
+8,
+"Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded."
+],
+[
+9,
+"Grieve, mourn, and weep. Turn your laughter to mourning, and your joy to gloom."
+],
+[
+10,
+"Humble yourselves before the Lord, and He will exalt you."
+]
+]
+},
+{
+"h": "1 Peter 5:6–11",
+"v": [
+[
+6,
+"Humble yourselves, therefore, under God’s mighty hand, so that in due time He may exalt you."
+],
+[
+7,
+"Cast all your anxiety on Him, because He cares for you."
+],
+[
+8,
+"Be sober-minded and alert. Your adversary the devil prowls around like a roaring lion, seeking someone to devour."
+],
+[
+9,
+"Resist him, standing firm in your faith and in the knowledge that your brothers throughout the world are undergoing the same kinds of suffering."
+],
+[
+10,
+"And after you have suffered for a little while, the God of all grace, who has called you to His eternal glory in Christ, will Himself restore you, secure you, strengthen you, and establish you."
+],
+[
+11,
+"To Him be the power forever and ever. Amen."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Every thought captive",
+"ref": "2 Corinthians 10:3–6",
+"focus": "Our weapons are not of the world; we take every thought captive to obey Christ.",
+"q": "What thought keeps coming back that you need to take captive?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"How Do I Reset My Mind?",
+"https://bethlehemdiscoverlife.podbean.com/e/how-do-i-reset-my-mind-summer-at-bethlehem-may-31st-2026/"
+],
+"pass": [
+{
+"h": "2 Corinthians 10:3–6",
+"v": [
+[
+3,
+"For though we live in the flesh, we do not wage war according to the flesh."
+],
+[
+4,
+"The weapons of our warfare are not the weapons of the flesh. Instead, they have divine power to demolish strongholds."
+],
+[
+5,
+"We demolish arguments and every presumption set up against the knowledge of God; and we take captive every thought to make it obedient to Christ."
+],
+[
+6,
+"And we will be ready to punish every act of disobedience, as soon as your obedience is complete."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "They overcame",
+"ref": "Revelation 12:7–12",
+"focus": "The accuser is thrown down, and God's people conquer him by the blood of the Lamb and the word of their testimony.",
+"q": "What part of your story could you tell this week as a testimony?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"The Throne and the Dragon",
+"https://bethlehemdiscoverlife.podbean.com/e/the-throne-and-the-dragon-soon-week-4-november-8th-2026/"
+],
+"pass": [
+{
+"h": "Revelation 12:7–12",
+"v": [
+[
+7,
+"Then a war broke out in heaven: Michael and his angels fought against the dragon, and the dragon and his angels fought back."
+],
+[
+8,
+"But the dragon was not strong enough, and no longer was any place found in heaven for him and his angels."
+],
+[
+9,
+"And the great dragon was hurled down—that ancient serpent called the devil and Satan, the deceiver of the whole world. He was hurled to the earth, and his angels with him."
+],
+[
+10,
+"And I heard a loud voice in heaven saying: “Now have come the salvation and the power and the kingdom of our God, and the authority of His Christ. For the accuser of our brothers has been thrown down—he who accuses them day and night before our God."
+],
+[
+11,
+"They have conquered him by the blood of the Lamb and by the word of their testimony. And they did not love their lives so as to shy away from death."
+],
+[
+12,
+"Therefore rejoice, O heavens, and you who dwell in them! But woe to the earth and the sea; with great fury the devil has come down to you, knowing he has only a short time.”"
+]
+]
+}
+]
+}
+]
+},
+{
+"id": "2027-09",
+"y": 2027,
+"m": 8,
+"title": "Seasoned with Salt",
+"theme": "How we speak to others",
+"blurb": "Fifteen days on our words: their power, how we speak to other believers, and how we talk with people who don't yet believe.",
+"library": [
+[
+"Jason Britt, Bethlehem Church",
+"Family and the Power of Voices That Shape Our Lives",
+"Jason Britt, Nan Britt, and Angela Buckland on the voices that shape us at home.",
+"https://bethlehemdiscoverlife.podbean.com/e/family-and-the-power-of-voices-that-shape-our-lives-voices/"
+],
+[
+"Bryce Crawford",
+"If You're Afraid to Share Your Faith, Read Matthew 9",
+"Jesus among sinners, and the harvest that needs workers.",
+"https://podcasts.apple.com/us/podcast/if-youre-afraid-to-share-your-faith-read-matthew-9/id1597229142?i=1000806229298"
+],
+[
+"Philip Anthony Mitchell",
+"Hear These Words (Acts 2:22–36)",
+"Peter's first sermon: Jesus crucified, raised, and Lord.",
+"https://podcasts.apple.com/us/podcast/acts-i-ii-hear-these-words-acts-2-22-36-philip-anthony/id1788235375?i=1000768404445"
+],
+[
+"David Platt",
+"Walk in Wisdom with Outsiders (Colossians 4:5–6)",
+"A short prayer to reflect Christ in conversations with people who don't believe.",
+"https://www.buzzsprout.com/112848/episodes/13754292-walk-in-wisdom-with-outsiders-colossians-4-5-6"
+],
+[
+"Francis Chan",
+"For Those Who Don't Enjoy Evangelism",
+"For anyone who finds sharing their faith hard.",
+"https://crazylove.podbean.com/e/for-those-who-dont-enjoy-evangelism-oxygen-2014"
+],
+[
+"Charles Stanley",
+"Being an Encourager",
+"How to become someone who lifts others up.",
+"https://www.intouch.org/watch/sermons/being-an-encourager"
+]
+],
+"parts": [
+"The power of words",
+"Speaking with believers",
+"Speaking with those who don't believe"
+],
+"days": [
+{
+"part": 0,
+"title": "Life and death",
+"ref": "Proverbs 18:2–8; 18:20–21",
+"focus": "Life and death are in the power of the tongue.",
+"q": "Did your words bring more life or more death to someone yesterday?",
+"go": [
+"Tim Keller",
+"Words",
+"https://gospelinlife.com/sermon/words/"
+],
+"pass": [
+{
+"h": "Proverbs 18:2–8",
+"v": [
+[
+2,
+"A fool does not delight in understanding, but only in airing his opinions."
+],
+[
+3,
+"With a wicked man comes contempt as well, and shame is accompanied by disgrace."
+],
+[
+4,
+"The words of a man’s mouth are deep waters; the fountain of wisdom is a bubbling brook."
+],
+[
+5,
+"Showing partiality to the wicked is not good, nor is depriving the innocent of justice."
+],
+[
+6,
+"A fool’s lips bring him strife, and his mouth invites a beating."
+],
+[
+7,
+"A fool’s mouth is his ruin, and his lips are a snare to his soul."
+],
+[
+8,
+"The words of a gossip are like choice morsels that go down into the inmost being."
+]
+]
+},
+{
+"h": "Proverbs 18:20–21",
+"v": [
+[
+20,
+"From the fruit of his mouth a man’s belly is filled; with the harvest from his lips he is satisfied."
+],
+[
+21,
+"Life and death are in the power of the tongue, and those who love it will eat its fruit."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "A gentle answer",
+"ref": "Proverbs 15:1–7",
+"focus": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
+"q": "Where do you need a gentle answer instead of a sharp one?",
+"go": [
+"David Platt",
+"Wise Speech (Proverbs 25:11)",
+"https://www.buzzsprout.com/112848/episodes/17304134-wise-speech-proverbs-25-11"
+],
+"pass": [
+{
+"h": "Proverbs 15:1–7",
+"v": [
+[
+1,
+"A gentle answer turns away wrath, but a harsh word stirs up anger."
+],
+[
+2,
+"The tongue of the wise commends knowledge, but the mouth of the fool spouts folly."
+],
+[
+3,
+"The eyes of the LORD are in every place, observing the evil and the good."
+],
+[
+4,
+"A soothing tongue is a tree of life, but a perverse tongue crushes the spirit."
+],
+[
+5,
+"A fool rejects his father’s discipline, but whoever heeds correction is prudent."
+],
+[
+6,
+"The house of the righteous has great treasure, but the income of the wicked is trouble."
+],
+[
+7,
+"The lips of the wise spread knowledge, but not so the hearts of fools."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "A small spark",
+"ref": "James 3:1–12",
+"focus": "The tongue is small, but a small spark sets a great forest ablaze.",
+"q": "What \"small\" thing you said lately may have started a fire?",
+"go": [
+"Alistair Begg",
+"The Use and Abuse of Words",
+"https://www.truthforlife.org/resources/sermon/use-and-abuse-words/"
+],
+"pass": [
+{
+"h": "James 3:1–12",
+"v": [
+[
+1,
+"Not many of you should become teachers, my brothers, because you know that we who teach will be judged more strictly."
+],
+[
+2,
+"We all stumble in many ways. If anyone is never at fault in what he says, he is a perfect man, able to control his whole body."
+],
+[
+3,
+"When we put bits into the mouths of horses to make them obey us, we can guide the whole animal."
+],
+[
+4,
+"Consider ships as well. Although they are so large and are driven by strong winds, they are steered by a very small rudder wherever the pilot is inclined."
+],
+[
+5,
+"In the same way, the tongue is a small part of the body, but it boasts of great things. Consider how small a spark sets a great forest ablaze."
+],
+[
+6,
+"The tongue also is a fire, a world of wickedness among the parts of the body. It pollutes the whole person, sets the course of his life on fire, and is itself set on fire by hell."
+],
+[
+7,
+"All kinds of animals, birds, reptiles, and creatures of the sea are being tamed and have been tamed by man,"
+],
+[
+8,
+"but no man can tame the tongue. It is a restless evil, full of deadly poison."
+],
+[
+9,
+"With the tongue we bless our Lord and Father, and with it we curse men, who have been made in God’s likeness."
+],
+[
+10,
+"Out of the same mouth come blessing and cursing. My brothers, this should not be!"
+],
+[
+11,
+"Can both fresh water and salt water flow from the same spring?"
+],
+[
+12,
+"My brothers, can a fig tree grow olives, or a grapevine bear figs? Neither can a salt spring produce fresh water."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Quick to listen",
+"ref": "James 1:19–27",
+"focus": "Be quick to listen, slow to speak, and slow to anger, and do what the Word says.",
+"q": "Who in your life needs you to listen more and talk less?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Talk Is Cheap, Until It's Not",
+"https://bethlehemdiscoverlife.podbean.com/e/talk-is-cheap-until-its-not-voices/"
+],
+"pass": [
+{
+"h": "James 1:19–27",
+"v": [
+[
+19,
+"My beloved brothers, understand this: Everyone should be quick to listen, slow to speak, and slow to anger,"
+],
+[
+20,
+"for man’s anger does not bring about the righteousness that God desires."
+],
+[
+21,
+"Therefore, get rid of all moral filth and every expression of evil, and humbly accept the word planted in you, which can save your souls."
+],
+[
+22,
+"Be doers of the word, and not hearers only. Otherwise, you are deceiving yourselves."
+],
+[
+23,
+"For anyone who hears the word but does not carry it out is like a man who looks at his face in a mirror,"
+],
+[
+24,
+"and after observing himself goes away and immediately forgets what he looks like."
+],
+[
+25,
+"But the one who looks intently into the perfect law of freedom, and continues to do so—not being a forgetful hearer, but an effective doer—he will be blessed in what he does."
+],
+[
+26,
+"If anyone considers himself religious and yet does not bridle his tongue, he deceives his heart and his religion is worthless."
+],
+[
+27,
+"Pure and undefiled religion before our God and Father is this: to care for orphans and widows in their distress, and to keep oneself from being polluted by the world."
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Out of the overflow",
+"ref": "Matthew 12:33–37",
+"focus": "Out of the overflow of the heart the mouth speaks.",
+"q": "What do your words this week say about what fills your heart?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Disproportionate Power",
+"https://bethlehemdiscoverlife.podbean.com/e/disproportionate-power-voices/"
+],
+"pass": [
+{
+"h": "Matthew 12:33–37",
+"v": [
+[
+33,
+"Make a tree good and its fruit will be good, or make a tree bad and its fruit will be bad, for a tree is known by its fruit."
+],
+[
+34,
+"You brood of vipers, how can you who are evil say anything good? For out of the overflow of the heart the mouth speaks."
+],
+[
+35,
+"The good man brings good things out of his good store of treasure, and the evil man brings evil things out of his evil store of treasure."
+],
+[
+36,
+"But I tell you that men will give an account on the day of judgment for every careless word they have spoken."
+],
+[
+37,
+"For by your words you will be acquitted, and by your words you will be condemned.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Truth in love",
+"ref": "Ephesians 4:11–16",
+"focus": "Speaking the truth in love, the church grows up into Christ.",
+"q": "Is there a fellow believer you need to speak truth to, in love?",
+"go": [
+"David Platt",
+"Speaking the Truth in Love (Ephesians 4:15–16)",
+"https://radical.net/podcasts/pray-the-word/speaking-the-truth-in-love-ephesians-415-16/"
+],
+"pass": [
+{
+"h": "Ephesians 4:11–16",
+"v": [
+[
+11,
+"And it was He who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers,"
+],
+[
+12,
+"to equip the saints for works of ministry and to build up the body of Christ,"
+],
+[
+13,
+"until we all reach unity in the faith and in the knowledge of the Son of God, as we mature to the full measure of the stature of Christ."
+],
+[
+14,
+"Then we will no longer be infants, tossed about by the waves and carried around by every wind of teaching and by the clever cunning of men in their deceitful scheming."
+],
+[
+15,
+"Instead, speaking the truth in love, we will in all things grow up into Christ Himself, who is the head."
+],
+[
+16,
+"From Him the whole body, fitted and held together by every supporting ligament, grows and builds itself up in love through the work of each individual part."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Words that build",
+"ref": "Ephesians 4:25–32",
+"focus": "No unwholesome talk, only what builds up and gives grace to those who listen.",
+"q": "Who could you build up with your words today?",
+"go": [
+"John Piper",
+"Make Your Mouth a Means of Grace",
+"https://www.desiringgod.org/messages/make-your-mouth-a-means-of-grace"
+],
+"pass": [
+{
+"h": "Ephesians 4:25–32",
+"v": [
+[
+25,
+"Therefore each of you must put off falsehood and speak truthfully to his neighbor, for we are all members of one another."
+],
+[
+26,
+"“Be angry, yet do not sin.” Do not let the sun set upon your anger,"
+],
+[
+27,
+"and do not give the devil a foothold."
+],
+[
+28,
+"He who has been stealing must steal no longer, but must work, doing good with his own hands, that he may have something to share with the one in need."
+],
+[
+29,
+"Let no unwholesome talk come out of your mouths, but only what is helpful for building up the one in need and bringing grace to those who listen."
+],
+[
+30,
+"And do not grieve the Holy Spirit of God, in whom you were sealed for the day of redemption."
+],
+[
+31,
+"Get rid of all bitterness, rage and anger, outcry and slander, along with every form of malice."
+],
+[
+32,
+"Be kind and tenderhearted to one another, forgiving each other just as in Christ God forgave you."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Let the word dwell",
+"ref": "Colossians 3:12–17",
+"focus": "Let the word of Christ dwell richly as you teach, admonish, and sing to one another.",
+"q": "How much of Christ's word comes out in your conversations with other believers?",
+"go": [
+"John Piper",
+"The Mighty Ministry of Song",
+"https://www.desiringgod.org/messages/the-mighty-ministry-of-song"
+],
+"pass": [
+{
+"h": "Colossians 3:12–17",
+"v": [
+[
+12,
+"Therefore, as the elect of God, holy and beloved, clothe yourselves with hearts of compassion, kindness, humility, gentleness, and patience."
+],
+[
+13,
+"Bear with one another and forgive any complaint you may have against someone else. Forgive as the Lord forgave you."
+],
+[
+14,
+"And over all these virtues put on love, which is the bond of perfect unity."
+],
+[
+15,
+"Let the peace of Christ rule in your hearts, for to this you were called as members of one body. And be thankful."
+],
+[
+16,
+"Let the word of Christ richly dwell within you as you teach and admonish one another with all wisdom, and as you sing psalms, hymns, and spiritual songs with gratitude in your hearts to God."
+],
+[
+17,
+"And whatever you do, in word or deed, do it all in the name of the Lord Jesus, giving thanks to God the Father through Him."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Go to your brother",
+"ref": "Matthew 18:15–22",
+"focus": "If a brother sins against you, go to him privately, and forgive without counting.",
+"q": "Is there a conversation you've been avoiding that Jesus says to have?",
+"go": [
+"Bryce Crawford",
+"If You're Still Angry About What They Did, Read Matthew 18",
+"https://podcasts.apple.com/us/podcast/if-youre-still-angry-about-what-they-did-read-matthew-18/id1597229142?i=1000807892828"
+],
+"pass": [
+{
+"h": "Matthew 18:15–22",
+"v": [
+[
+15,
+"If your brother sins against you, go and confront him privately. If he listens to you, you have won your brother over."
+],
+[
+16,
+"But if he will not listen, take one or two others along, so that ‘every matter may be established by the testimony of two or three witnesses.’"
+],
+[
+17,
+"If he refuses to listen to them, tell it to the church. And if he refuses to listen even to the church, regard him as you would a pagan or a tax collector."
+],
+[
+18,
+"Truly I tell you, whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven."
+],
+[
+19,
+"Again, I tell you truly that if two of you on the earth agree about anything you ask for, it will be done for you by My Father in heaven."
+],
+[
+20,
+"For where two or three gather together in My name, there am I with them.”"
+],
+[
+21,
+"Then Peter came to Jesus and asked, “Lord, how many times shall I forgive my brother who sins against me? Up to seven times?”"
+],
+[
+22,
+"Jesus answered, “I tell you, not just seven times, but seventy-seven times!"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Encourage one another",
+"ref": "Hebrews 3:12–14; 10:23–25",
+"focus": "Exhort one another daily, and spur one another on to love and good deeds.",
+"q": "Who could use a word of encouragement from you this week?",
+"go": [
+"Charles Stanley",
+"Encouraging One Another",
+"https://www.intouch.org/watch/sermons/encouraging-one-another"
+],
+"pass": [
+{
+"h": "Hebrews 3:12–14",
+"v": [
+[
+12,
+"See to it, brothers, that none of you has a wicked heart of unbelief that turns away from the living God."
+],
+[
+13,
+"But exhort one another daily, as long as it is called today, so that none of you may be hardened by sin’s deceitfulness."
+],
+[
+14,
+"We have come to share in Christ if we hold firmly to the end the assurance we had at first."
+]
+]
+},
+{
+"h": "Hebrews 10:23–25",
+"v": [
+[
+23,
+"Let us hold resolutely to the hope we profess, for He who promised is faithful."
+],
+[
+24,
+"And let us consider how to spur one another on to love and good deeds."
+],
+[
+25,
+"Let us not neglect meeting together, as some have made a habit, but let us encourage one another, and all the more as you see the Day approaching."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Salt and light",
+"ref": "Matthew 5:13–16; Colossians 4:2–6",
+"focus": "Be salt and light, and let your speech always be gracious, seasoned with salt.",
+"q": "Who outside the church hears you talk most, and what do they hear?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Salt & Light",
+"https://bethlehemdiscoverlife.podbean.com/e/salt-light-church-unbranded-week-5-may-17th-2026/"
+],
+"pass": [
+{
+"h": "Matthew 5:13–16",
+"v": [
+[
+13,
+"You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men."
+],
+[
+14,
+"You are the light of the world. A city on a hill cannot be hidden."
+],
+[
+15,
+"Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house."
+],
+[
+16,
+"In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven."
+]
+]
+},
+{
+"h": "Colossians 4:2–6",
+"v": [
+[
+2,
+"Devote yourselves to prayer, being watchful and thankful,"
+],
+[
+3,
+"as you pray also for us, that God may open to us a door for the word, so that we may proclaim the mystery of Christ, for which I am in chains."
+],
+[
+4,
+"Pray that I may declare it clearly, as I should."
+],
+[
+5,
+"Act wisely toward outsiders, redeeming the time."
+],
+[
+6,
+"Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "A reason for the hope",
+"ref": "1 Peter 3:13–17",
+"focus": "Always be ready to give a reason for the hope in you, with gentleness and respect.",
+"q": "If someone asked you today why you have hope, what would you say?",
+"go": [
+"John Piper",
+"Make a Case for Your Hope",
+"https://desiringgod.org/messages/make-a-case-for-your-hope"
+],
+"pass": [
+{
+"h": "1 Peter 3:13–17",
+"v": [
+[
+13,
+"Who can harm you if you are zealous for what is good?"
+],
+[
+14,
+"But even if you should suffer for what is right, you are blessed. “Do not fear what they fear; do not be shaken.”"
+],
+[
+15,
+"But in your hearts sanctify Christ as Lord. Always be prepared to give a defense to everyone who asks you the reason for the hope that is in you. But respond with gentleness and respect,"
+],
+[
+16,
+"keeping a clear conscience, so that those who slander you may be put to shame by your good behavior in Christ."
+],
+[
+17,
+"For it is better, if it is God’s will, to suffer for doing good than for doing evil."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "To an unknown God",
+"ref": "Acts 17:16–34",
+"focus": "In Athens, Paul starts where people are, then points them to the God they don't know.",
+"q": "What do the people around you already care about that could open a conversation about God?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Wisdom of Our Age or Wisdom of God?",
+"https://bethlehemdiscoverlife.podbean.com/e/wisdom-of-our-age-or-wisdom-of-god-good-news-week-2-august-16-2026/"
+],
+"pass": [
+{
+"h": "Acts 17:16–34",
+"v": [
+[
+16,
+"While Paul was waiting for them in Athens, he was deeply disturbed in his spirit to see that the city was full of idols."
+],
+[
+17,
+"So he reasoned in the synagogue with the Jews and God-fearing Gentiles, and in the marketplace with those he met each day."
+],
+[
+18,
+"Some Epicurean and Stoic philosophers also began to debate with him. Some of them asked, “What is this babbler trying to say?” Others said, “He seems to be advocating foreign gods.” They said this because Paul was proclaiming the good news of Jesus and the resurrection."
+],
+[
+19,
+"So they took Paul and brought him to the Areopagus, where they asked him, “May we know what this new teaching is that you are presenting?"
+],
+[
+20,
+"For you are bringing some strange notions to our ears, and we want to know what they mean.”"
+],
+[
+21,
+"Now all the Athenians and foreigners who lived there spent their time doing nothing more than hearing and articulating new ideas."
+],
+[
+22,
+"Then Paul stood up in the meeting of the Areopagus and said, “Men of Athens, I see that in every way you are very religious."
+],
+[
+23,
+"For as I walked around and examined your objects of worship, I even found an altar with this inscription: TO AN UNKNOWN GOD. Therefore what you worship as something unknown, I now proclaim to you."
+],
+[
+24,
+"The God who made the world and everything in it is the Lord of heaven and earth and does not live in temples made by human hands."
+],
+[
+25,
+"Nor is He served by human hands, as if He needed anything, because He Himself gives everyone life and breath and everything else."
+],
+[
+26,
+"From one man He made every nation of men, that they should inhabit the whole earth; and He determined their appointed times and the boundaries of their lands."
+],
+[
+27,
+"God intended that they would seek Him and perhaps reach out for Him and find Him, though He is not far from each one of us."
+],
+[
+28,
+"‘For in Him we live and move and have our being.’ As some of your own poets have said, ‘We are His offspring.’"
+],
+[
+29,
+"Therefore, being offspring of God, we should not think that the Divine Being is like gold or silver or stone, an image formed by man’s skill and imagination."
+],
+[
+30,
+"Although God overlooked the ignorance of earlier times, He now commands all people everywhere to repent."
+],
+[
+31,
+"For He has set a day when He will judge the world with justice by the Man He has appointed. He has given proof of this to everyone by raising Him from the dead.”"
+],
+[
+32,
+"When they heard about the resurrection of the dead, some began to mock him, but others said, “We want to hear you again on this topic.”"
+],
+[
+33,
+"At that, Paul left the Areopagus."
+],
+[
+34,
+"But some joined him and believed, including Dionysius the Areopagite, a woman named Damaris, and others who were with them."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Come and see",
+"ref": "John 1:43–51",
+"focus": "Nathanael doubts, and Philip doesn't argue. He just says, \"Come and see.\"",
+"q": "Who could you invite to \"come and see\" this month?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Live Honestly",
+"https://bethlehemdiscoverlife.podbean.com/e/live-honestly-small-god-syndrome/"
+],
+"pass": [
+{
+"h": "John 1:43–51",
+"v": [
+[
+43,
+"The next day Jesus decided to set out for Galilee. Finding Philip, He told him, “Follow Me.”"
+],
+[
+44,
+"Now Philip was from Bethsaida, the same town as Andrew and Peter."
+],
+[
+45,
+"Philip found Nathanael and told him, “We have found the One Moses wrote about in the Law, the One the prophets foretold—Jesus of Nazareth, the son of Joseph.”"
+],
+[
+46,
+"“Can anything good come from Nazareth?” Nathanael asked. “Come and see,” said Philip."
+],
+[
+47,
+"When Jesus saw Nathanael approaching, He said of him, “Here is a true Israelite, in whom there is no deceit.”"
+],
+[
+48,
+"“How do You know me?” Nathanael asked. Jesus replied, “Before Philip called you, I saw you under the fig tree.”"
+],
+[
+49,
+"“Rabbi,” Nathanael answered, “You are the Son of God! You are the King of Israel!”"
+],
+[
+50,
+"Jesus said to him, “Do you believe just because I told you I saw you under the fig tree? You will see greater things than these.”"
+],
+[
+51,
+"Then He declared, “Truly, truly, I tell you, you will all see heaven open and the angels of God ascending and descending on the Son of Man.”"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Ambassadors",
+"ref": "2 Corinthians 5:14–21",
+"focus": "Christ's love compels us; we are ambassadors, pleading, \"Be reconciled to God.\"",
+"q": "What would it look like to see yourself as Christ's ambassador at work or school?",
+"go": [
+"Philip Anthony Mitchell",
+"Therefore Go (Matthew 28:16–20)",
+"https://podcasts.apple.com/us/podcast/cross-to-commission-therefore-go-matthew-28-16-20-philip/id1788235375?i=1000759836070"
+],
+"pass": [
+{
+"h": "2 Corinthians 5:14–21",
+"v": [
+[
+14,
+"For Christ’s love compels us, because we are convinced that One died for all, therefore all died."
+],
+[
+15,
+"And He died for all, that those who live should no longer live for themselves, but for Him who died for them and was raised again."
+],
+[
+16,
+"So from now on we regard no one according to the flesh. Although we once regarded Christ in this way, we do so no longer."
+],
+[
+17,
+"Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!"
+],
+[
+18,
+"All this is from God, who reconciled us to Himself through Christ and gave us the ministry of reconciliation:"
+],
+[
+19,
+"that God was reconciling the world to Himself in Christ, not counting men’s trespasses against them. And He has committed to us the message of reconciliation."
+],
+[
+20,
+"Therefore we are ambassadors for Christ, as though God were making His appeal through us. We implore you on behalf of Christ: Be reconciled to God."
+],
+[
+21,
+"God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God."
+]
+]
+}
+]
+}
+]
 }
 ];
