@@ -85,6 +85,12 @@ nav.tabs a.on{background:var(--card);color:var(--ink)}
 footer{margin-top:36px;font-size:13px;color:var(--soft)}
 .months{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}.months button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:14px}.months button.locked{color:var(--soft);border-style:dashed;cursor:default}.months button.on{background:var(--plum);border-color:var(--plum);color:#fff}
 .go.lib{margin:12px 0}
+.welcome ul,.about ul,.about ol{margin:8px 0 4px;padding-left:20px}.welcome li,.about li{margin:4px 0}
+.hint{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 14px}
+.hint p{margin:0;flex:1;font-size:15px}.hint a{font-weight:600}
+.hint button{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:var(--soft);font-size:20px}
+.about h2{font-size:22px;margin:26px 0 6px}.about p{margin:6px 0}
+.report{text-align:center;margin-top:22px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
 .tile{display:block;border-radius:18px;overflow:hidden;background:var(--card);color:var(--ink);text-decoration:none;border:1px solid var(--line)}
 .tart{height:110px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
@@ -104,7 +110,13 @@ a.tile:hover{border-color:var(--coral)}
 <div class="welcome" id="welcome" hidden>
   <form id="wf">
     <h2>Welcome to Before Dawn</h2>
-    <p class="muted">A new 15-day reading plan each month, read together. What should the group call you?</p>
+    <p class="muted">Each month brings a new 15-day reading plan that we read together.</p>
+    <ul class="muted">
+      <li>Each day has a Bible passage, one question to think about, and a sermon or podcast if you want to go deeper.</li>
+      <li>Tap the check when you finish a day. Your group can see your progress by first name.</li>
+      <li>Each new month opens the day before it starts.</li>
+    </ul>
+    <p class="muted">What should the group call you?</p>
     <label for="nm" class="muted">Your name</label>
     <input id="nm" autocomplete="given-name" placeholder="First name" required>
     <button type="submit">Start reading</button>
@@ -189,9 +201,28 @@ function tile(p){
  <div class="tbody"><b>${esc(p.title)}</b><span class="muted">${esc(p.theme)}</span>
  ${open?`<div class="bar"><i style="width:${Math.round(c/15*100)}%"></i></div><span class="muted">${c} of 15 read${tn?` · Day ${tn} today`:""}</span>`:`<span class="lock">Opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`}</div>`;
  return open?`<a class="tile" href="#plan" data-plan="${p.id}">${inner}</a>`:`<div class="tile locked" aria-disabled="true">${inner}</div>`}
+const standalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const isPhone=()=>/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const installHint=()=>st.hideInstall||standalone()||!isPhone()?"":`<div class="hint"><p>Add Before Dawn to your Home Screen so it opens like an app. <a href="#about">Show me how</a></p><button id="hideInstall" aria-label="Hide this tip">×</button></div>`;
+function about(){
+ return `<div class="wrap about"><div class="top"><a class="back" href="#home">← All months</a></div>
+ <h1 style="font-size:32px">How Before Dawn works</h1>
+ <p>Each month brings a new 15-day reading plan, on days 1 to 15, that we read together.</p>
+ <ul><li>Each day has the full Bible passage, a short focus, one question to think about, and a sermon or podcast if you want to go deeper.</li>
+ <li>Tap the check when you finish a day. The Group tab shows everyone's progress by first name.</li>
+ <li>Each new month opens the day before it starts. The Go deeper tab has more sermons and podcasts for the month.</li></ul>
+ <h2>Add it to your Home Screen</h2>
+ <p><b>iPhone or iPad:</b></p>
+ <ol><li>Open this page in Safari.</li><li>Tap the Share button (the square with an arrow pointing up).</li><li>Scroll down and tap <b>Add to Home Screen</b>, then tap <b>Add</b>.</li></ol>
+ <p><b>Android:</b></p>
+ <ol><li>Open this page in Chrome.</li><li>Tap the menu (three dots in the top corner).</li><li>Tap <b>Add to Home screen</b> or <b>Install app</b>, then confirm.</li></ol>
+ <p class="muted">Your progress is saved on the phone where you read, so open Before Dawn from the same phone and browser each time.</p>
+ <h2>Something wrong?</h2>
+ <p>If a link doesn't work or something looks off, text Joey with the month and day.</p></div>`}
 function home(){
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>A new 15-day reading plan each month${st.name?" · Hi, "+esc(st.name):""}</p></div></header>
- <div class="wrap"><div class="prog"><div class="tiles">${PLANS.map(tile).join("")}</div></div>
+ <div class="wrap"><div class="prog">${installHint()}<div class="tiles">${PLANS.map(tile).join("")}</div></div>
+ <p class="report"><a href="#about">How Before Dawn works</a></p>
  <footer>Your progress saves on this phone and is shared with the group by first name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 function day(n){
  const p=plan(),d=p.days[n-1],g=d.go,on=isDone(p,n);
@@ -202,7 +233,8 @@ function day(n){
  <div class="box"><h3>Reflect</h3><p>${esc(d.q)}</p></div>
  ${g?`<a class="go" href="${esc(g[2])}">${play}<div><b>Go deeper: ${esc(g[1])}</b><span>${esc(g[0])}</span></div></a>`:""}
  <button class="done${on?" on":""}" data-n="${n}" id="doneBtn">${on?"Completed ✓ (tap to undo)":"Mark day "+n+" complete"}</button>
- <div class="pn">${n>1?`<a href="#day-${n-1}">← Day ${n-1}</a>`:"<span></span>"}${n<15?`<a href="#day-${n+1}">Day ${n+1} →</a>`:"<span></span>"}</div></div>`}
+ <div class="pn">${n>1?`<a href="#day-${n-1}">← Day ${n-1}</a>`:"<span></span>"}${n<15?`<a href="#day-${n+1}">Day ${n+1} →</a>`:"<span></span>"}</div>
+ <p class="note report">Link not working or something looks off? Text Joey with the month and day.</p></div>`}
 function deeperView(){
  const p=plan();
  return `<div class="wrap"><div class="top"><h1 style="font-size:32px">Go deeper</h1></div>
@@ -223,12 +255,13 @@ function groupView(){
 function render(){
  const h=location.hash.slice(1)||"home",m=h.match(/^day-(\d+)$/);
  const n=m?Math.min(15,Math.max(1,+m[1])):0;
- app.innerHTML=n?day(n):h==="plan"?planView():h==="group"?groupView():h==="deeper"?deeperView():home();
- for(const t of ["home","deeper","group"])document.getElementById("t-"+t).className=((t==="home"&&(n||h==="home"||h==="plan"))||t===h)?"on":"";
+ app.innerHTML=n?day(n):h==="plan"?planView():h==="group"?groupView():h==="deeper"?deeperView():h==="about"?about():home();
+ for(const t of ["home","deeper","group"])document.getElementById("t-"+t).className=((t==="home"&&(n||h==="home"||h==="plan"||h==="about"))||t===h)?"on":"";
  document.getElementById("welcome").hidden=!!st.name;
 }
 app.addEventListener("click",e=>{
  const pl=e.target.closest("[data-plan]");if(pl){st.plan=pl.dataset.plan===autoPlan().id?"":pl.dataset.plan;save();if(!pl.classList.contains("tile"))render();return}
+ if(e.target.closest("#hideInstall")){st.hideInstall=true;save();render();return}
  const b=e.target.closest("[data-n]");if(b)toggle(+b.dataset.n)});
 document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render();sync()}});
 addEventListener("hashchange",()=>{render();scrollTo(0,0);if(location.hash==="#group")loadGroup()});
