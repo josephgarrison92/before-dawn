@@ -76,8 +76,35 @@ feb={"id":"2027-02","y":2027,"m":1,"title":"Empty Hands","theme":"Fasting and Su
  ["Charles Stanley","The Powerful Practice of Fasting","Why Christians fast and how to do it.","https://www.intouch.org/watch/sermons/the-powerful-practice-of-fasting"],
  ["Philip Anthony Mitchell","And When You Fast","Fasting in secret to grow closer to God (Ezra 8).","https://pocketcasts.com/podcast/2819-church/e221a990-ad8b-013d-1a6e-0acc26574db2/and-when-you-fast-ezra-821-23-philip-anthony-mitchell/0454abb7-12f5-431d-8e8d-ca0e0f725967"],
  ["Tim Mackie, BibleProject","Feasting and Fasting","How fasting and feasting work together.","https://bibleproject.com/podcast/practicing-faith-part-2-feasting-fasting/"]]}
+mar={"id":"2027-03","y":2027,"m":2,"title":"The Road to the Cross","theme":"Jesus' Final Week",
+"blurb":"Fifteen days walking with Jesus toward Jerusalem and the cross, ahead of Holy Week.",
+"parts":[["Toward Jerusalem",[
+ ["He set His face","Luke 9:51–62","Jesus resolutely sets out for Jerusalem, knowing what waits for Him there.","What is God asking you to walk toward instead of away from?",["John Piper","He Set His Face to Go to Jerusalem","https://www.desiringgod.org/messages/he-set-his-face-to-go-to-jerusalem"]],
+ ["Who do you say I am?","Mark 8:27–38","Peter confesses Jesus as the Christ, and Jesus tells them the Christ must suffer.","If Jesus asked you today, \"Who do you say I am?\", what would your life answer?",["Alistair Begg","Who Do You Say I Am?","https://www.truthforlife.org/resources/sermon/who-do-you-say-i-am1/"]],
+ ["Not to be served","Mark 10:32–45","The disciples argue about greatness; Jesus came to serve and give His life as a ransom.","Where are you angling to be first instead of to serve?",["David Platt","Servant of Sinners","https://radical.net/message/advent-servant-of-sinners/"]],
+ ["The King on a donkey","Luke 19:28–44","The crowds shout \"Blessed is the King,\" and Jesus weeps over the city.","What would it look like to welcome Jesus as King, not just as a helper?",["R.C. Sproul","The Triumphal Entry","https://learn.ligonier.org/sermons/triumphal-entry-luke"]],
+ ["A house of prayer","Mark 11:12–25","Jesus clears the temple: \"My house will be called a house of prayer for all the nations.\"","What needs clearing out so your life can be a house of prayer?",["Clay Scroggins at Bethlehem Church","Breakthrough: When Jesus Flips the Tables","https://bethlehemdiscoverlife.podbean.com/e/breakthrough-when-jesus-flips-the-tables-the-gospel-of-life/"]]]],
+ ["The upper room",[
+ ["Anointed for burial","Mark 14:1–11","A woman pours out costly perfume on Jesus, while Judas goes to betray Him.","Is your heart drifting toward Jesus or slowly away from Him?",[bc("Matt Piland"),"Judas: The Slow Drift to Betrayal","https://bethlehemdiscoverlife.podbean.com/e/judas-the-slow-drift-to-betrayal-everyday-disciple-week-3/"]],
+ ["He washed their feet","John 13:1–17","Knowing the Father had given Him all things, Jesus takes a towel and washes His disciples' feet.","Whose feet is Jesus asking you to wash this week?",["Alistair Begg","Humble Servant","https://www.truthforlife.org/resources/sermon/humble-servant/"]],
+ ["This is My body","Luke 22:7–23","At the Passover, Jesus gives the bread and the cup: \"Do this in remembrance of Me.\"","What does the Lord's Supper remind you of that you tend to forget?",["David Platt","The Lord's Supper: Celebration of the New Covenant","https://radical.net/podcasts/radical-podcast/the-lords-supper-celebration-of-the-new-covenant/"]],
+ ["Peter's denial","Luke 22:31–34; 22:54–62","Jesus prays for Peter before he falls, and Peter denies Him three times.","Where do you need to believe that failure isn't final?",[bc("Jason Britt"),"Why Failure Doesn't Have to Be Final","https://bethlehemdiscoverlife.podbean.com/e/why-failure-doesn-t-have-to-be-final-everyday-disciple-week-1/"]],
+ ["Not My will","Mark 14:32–42","In Gethsemane, Jesus prays \"Yet not what I will, but what You will,\" while His friends sleep.","What would it cost you to pray \"not my will, but Yours\" today?",["Francis Chan","The Cross (Pt. 1)","https://crazylove.podbean.com/e/the-cross-francis-chan"]]]],
+ ["The cross",[
+ ["Pierced for us","Isaiah 52:13–15; 53:1–12","Centuries ahead, Isaiah sees the Servant pierced for our transgressions and crushed for our iniquities.","Which line of Isaiah 53 is hardest for you to believe is about you?",["John Piper","Surely He Has Borne Our Griefs","https://www.desiringgod.org/messages/surely-he-has-borne-our-griefs"]],
+ ["What is truth?","John 18:28–40; 19:1–16","Jesus stands silent before Pilate, the King on trial.","Where are you tempted, like Pilate, to choose what's easy over what's true?",["R.C. Sproul","Jesus & Pilate","https://learn.ligonier.org/sermons/jesus-pilate"]],
+ ["Save yourself","Mark 15:16–39","Mocked and told to come down, Jesus stays on the cross, and a centurion confesses Him.","Why does it matter to you that Jesus stayed?",[bc("Matt Piland"),"The Wonderful Cross (Week 1)","https://bethlehemdiscoverlife.podbean.com/e/the-wonderful-cross-week-1/"]],
+ ["It is finished","John 19:17–30","\"It is finished.\" Jesus completes the work the Father gave Him.","What are you still trying to finish that Jesus already finished?",["Tim Keller","The Thirst of Jesus","https://gospelinlife.com/sermon/the-thirst-of-jesus/"]],
+ ["Darkness and waiting","Luke 23:44–56","Darkness, a torn curtain, and a body laid in a tomb. Then the women rest and wait.","How do you wait on God when it still looks like Friday?",[bc("Matt Piland"),"The Wonderful Cross (Week 2)","https://bethlehemdiscoverlife.podbean.com/e/the-wonderful-cross-week-2/"]]]]],
+"library":[
+ [bc("Matt Piland"),"The Wonderful Cross (Week 1)","Jesus' power was in staying on the cross, not leaving it.","https://bethlehemdiscoverlife.podbean.com/e/the-wonderful-cross-week-1/"],
+ [bc("Jason Britt"),"Why Failure Doesn't Have to Be Final","Peter's denial, and grace that restores.","https://bethlehemdiscoverlife.podbean.com/e/why-failure-doesn-t-have-to-be-final-everyday-disciple-week-1/"],
+ ["Francis Chan","The Cross (Pt. 1)","How far Jesus went, starting in Gethsemane.","https://crazylove.podbean.com/e/the-cross-francis-chan"],
+ ["John Piper","Surely He Has Borne Our Griefs","Isaiah 53 and the substitute who died for us.","https://www.desiringgod.org/messages/surely-he-has-borne-our-griefs"],
+ ["Tim Keller","The Thirst of Jesus","What the cross cost Jesus (John 19).","https://gospelinlife.com/sermon/the-thirst-of-jesus/"],
+ ["Alistair Begg","The Burial of Jesus","Joseph of Arimathea steps out of hiding.","https://www.truthforlife.org/resources/sermon/the-burial-of-jesus/"]]}
 plans=[]
-for P in (jan,feb):
+for P in (jan,feb,mar):
     days=[]
     for pi,(pt,ds) in enumerate(P["parts"]):
         for d in ds: days.append({"part":pi,"title":d[0],"ref":d[1],"focus":d[2],"q":d[3],"go":d[4],"pass":passage(d[1])})

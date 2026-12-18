@@ -1998,5 +1998,1290 @@ window.PLANS=[
 ]
 }
 ]
+},
+{
+"id": "2027-03",
+"y": 2027,
+"m": 2,
+"title": "The Road to the Cross",
+"theme": "Jesus' Final Week",
+"blurb": "Fifteen days walking with Jesus toward Jerusalem and the cross, ahead of Holy Week.",
+"library": [
+[
+"Matt Piland, Bethlehem Church",
+"The Wonderful Cross (Week 1)",
+"Jesus' power was in staying on the cross, not leaving it.",
+"https://bethlehemdiscoverlife.podbean.com/e/the-wonderful-cross-week-1/"
+],
+[
+"Jason Britt, Bethlehem Church",
+"Why Failure Doesn't Have to Be Final",
+"Peter's denial, and grace that restores.",
+"https://bethlehemdiscoverlife.podbean.com/e/why-failure-doesn-t-have-to-be-final-everyday-disciple-week-1/"
+],
+[
+"Francis Chan",
+"The Cross (Pt. 1)",
+"How far Jesus went, starting in Gethsemane.",
+"https://crazylove.podbean.com/e/the-cross-francis-chan"
+],
+[
+"John Piper",
+"Surely He Has Borne Our Griefs",
+"Isaiah 53 and the substitute who died for us.",
+"https://www.desiringgod.org/messages/surely-he-has-borne-our-griefs"
+],
+[
+"Tim Keller",
+"The Thirst of Jesus",
+"What the cross cost Jesus (John 19).",
+"https://gospelinlife.com/sermon/the-thirst-of-jesus/"
+],
+[
+"Alistair Begg",
+"The Burial of Jesus",
+"Joseph of Arimathea steps out of hiding.",
+"https://www.truthforlife.org/resources/sermon/the-burial-of-jesus/"
+]
+],
+"parts": [
+"Toward Jerusalem",
+"The upper room",
+"The cross"
+],
+"days": [
+{
+"part": 0,
+"title": "He set His face",
+"ref": "Luke 9:51–62",
+"focus": "Jesus resolutely sets out for Jerusalem, knowing what waits for Him there.",
+"q": "What is God asking you to walk toward instead of away from?",
+"go": [
+"John Piper",
+"He Set His Face to Go to Jerusalem",
+"https://www.desiringgod.org/messages/he-set-his-face-to-go-to-jerusalem"
+],
+"pass": [
+{
+"h": "Luke 9:51–62",
+"v": [
+[
+51,
+"As the day of His ascension approached, Jesus resolutely set out for Jerusalem."
+],
+[
+52,
+"He sent messengers on ahead, who went into a village of the Samaritans to make arrangements for Him."
+],
+[
+53,
+"But the people there refused to welcome Him, because He was heading for Jerusalem."
+],
+[
+54,
+"When the disciples James and John saw this, they asked, “Lord, do You want us to call down fire from heaven to consume them?”"
+],
+[
+55,
+"But Jesus turned and rebuked them."
+],
+[
+56,
+"And He and His disciples went on to another village."
+],
+[
+57,
+"As they were walking along the road, someone said to Jesus, “I will follow You wherever You go.”"
+],
+[
+58,
+"Jesus replied, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head.”"
+],
+[
+59,
+"Then He said to another man, “Follow Me.” The man replied, “Lord, first let me go and bury my father.”"
+],
+[
+60,
+"But Jesus told him, “Let the dead bury their own dead. You, however, go and proclaim the kingdom of God.”"
+],
+[
+61,
+"Still another said, “I will follow You, Lord; but first let me bid farewell to my family.”"
+],
+[
+62,
+"Then Jesus declared, “No one who puts his hand to the plow and then looks back is fit for the kingdom of God.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Who do you say I am?",
+"ref": "Mark 8:27–38",
+"focus": "Peter confesses Jesus as the Christ, and Jesus tells them the Christ must suffer.",
+"q": "If Jesus asked you today, \"Who do you say I am?\", what would your life answer?",
+"go": [
+"Alistair Begg",
+"Who Do You Say I Am?",
+"https://www.truthforlife.org/resources/sermon/who-do-you-say-i-am1/"
+],
+"pass": [
+{
+"h": "Mark 8:27–38",
+"v": [
+[
+27,
+"Then Jesus and His disciples went on to the villages around Caesarea Philippi. On the way, He questioned His disciples: “Who do people say I am?”"
+],
+[
+28,
+"They replied, “Some say John the Baptist; others say Elijah; and still others, one of the prophets.”"
+],
+[
+29,
+"“But what about you?” Jesus asked. “Who do you say I am?” Peter answered, “You are the Christ.”"
+],
+[
+30,
+"And Jesus warned them not to tell anyone about Him."
+],
+[
+31,
+"Then He began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again."
+],
+[
+32,
+"He spoke this message quite frankly, and Peter took Him aside and began to rebuke Him."
+],
+[
+33,
+"But Jesus, turning and looking at His disciples, rebuked Peter and said, “Get behind Me, Satan! For you do not have in mind the things of God, but the things of men.”"
+],
+[
+34,
+"Then Jesus called the crowd to Him along with His disciples, and He told them, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me."
+],
+[
+35,
+"For whoever wants to save his life will lose it, but whoever loses his life for My sake and for the gospel will save it."
+],
+[
+36,
+"What does it profit a man to gain the whole world, yet forfeit his soul?"
+],
+[
+37,
+"Or what can a man give in exchange for his soul?"
+],
+[
+38,
+"If anyone is ashamed of Me and My words in this adulterous and sinful generation, the Son of Man will also be ashamed of him when He comes in His Father’s glory with the holy angels.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "Not to be served",
+"ref": "Mark 10:32–45",
+"focus": "The disciples argue about greatness; Jesus came to serve and give His life as a ransom.",
+"q": "Where are you angling to be first instead of to serve?",
+"go": [
+"David Platt",
+"Servant of Sinners",
+"https://radical.net/message/advent-servant-of-sinners/"
+],
+"pass": [
+{
+"h": "Mark 10:32–45",
+"v": [
+[
+32,
+"As they were going up the road to Jerusalem, Jesus was walking ahead of them. The disciples were amazed, but those who followed were afraid. Again Jesus took the Twelve aside and began to tell them what was going to happen to Him:"
+],
+[
+33,
+"“Look, we are going up to Jerusalem, and the Son of Man will be delivered over to the chief priests and scribes. They will condemn Him to death and will deliver Him over to the Gentiles,"
+],
+[
+34,
+"who will mock Him and spit on Him and flog Him and kill Him. And after three days He will rise again.”"
+],
+[
+35,
+"Then James and John, the sons of Zebedee, came to Jesus and declared, “Teacher, we want You to do for us whatever we ask.”"
+],
+[
+36,
+"“What do you want Me to do for you?” He inquired."
+],
+[
+37,
+"They answered, “Grant that one of us may sit at Your right hand and the other at Your left in Your glory.”"
+],
+[
+38,
+"“You do not know what you are asking,” Jesus replied. “Can you drink the cup I will drink, or be baptized with the baptism I will undergo?”"
+],
+[
+39,
+"“We can,” the brothers answered. “You will drink the cup that I drink,” Jesus said, “and you will be baptized with the baptism that I undergo."
+],
+[
+40,
+"But to sit at My right or left is not Mine to grant. These seats belong to those for whom they have been prepared.”"
+],
+[
+41,
+"When the ten heard about this, they became indignant with James and John."
+],
+[
+42,
+"So Jesus called them together and said, “You know that those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them."
+],
+[
+43,
+"But it shall not be this way among you. Instead, whoever wants to become great among you must be your servant,"
+],
+[
+44,
+"and whoever wants to be first must be the slave of all."
+],
+[
+45,
+"For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "The King on a donkey",
+"ref": "Luke 19:28–44",
+"focus": "The crowds shout \"Blessed is the King,\" and Jesus weeps over the city.",
+"q": "What would it look like to welcome Jesus as King, not just as a helper?",
+"go": [
+"R.C. Sproul",
+"The Triumphal Entry",
+"https://learn.ligonier.org/sermons/triumphal-entry-luke"
+],
+"pass": [
+{
+"h": "Luke 19:28–44",
+"v": [
+[
+28,
+"After Jesus had said this, He went on ahead, going up to Jerusalem."
+],
+[
+29,
+"As He approached Bethphage and Bethany at the Mount of Olives, He sent out two of His disciples,"
+],
+[
+30,
+"saying, “Go into the village ahead of you, and as you enter it, you will find a colt tied there, on which no one has ever sat. Untie it and bring it here."
+],
+[
+31,
+"If anyone asks, ‘Why are you untying it?’ tell him, ‘The Lord needs it.’”"
+],
+[
+32,
+"So those who were sent went out and found it just as Jesus had told them."
+],
+[
+33,
+"As they were untying the colt, its owners asked, “Why are you untying the colt?”"
+],
+[
+34,
+"“The Lord needs it,” they answered."
+],
+[
+35,
+"Then they led the colt to Jesus, threw their cloaks over it, and put Jesus on it."
+],
+[
+36,
+"As He rode along, the people spread their cloaks on the road."
+],
+[
+37,
+"And as He approached the descent from the Mount of Olives, the whole multitude of disciples began to praise God joyfully in a loud voice for all the miracles they had seen:"
+],
+[
+38,
+"“Blessed is the King who comes in the name of the Lord!” “Peace in heaven and glory in the highest!”"
+],
+[
+39,
+"But some of the Pharisees in the crowd said to Him, “Teacher, rebuke Your disciples!”"
+],
+[
+40,
+"“I tell you,” He answered, “if they remain silent, the very stones will cry out.”"
+],
+[
+41,
+"As Jesus approached Jerusalem and saw the city, He wept over it"
+],
+[
+42,
+"and said, “If only you had known on this day what would bring you peace! But now it is hidden from your eyes."
+],
+[
+43,
+"For the days will come upon you when your enemies will barricade you and surround you and hem you in on every side."
+],
+[
+44,
+"They will level you to the ground—you and the children within your walls. They will not leave one stone on another, because you did not recognize the time of your visitation from God.”"
+]
+]
+}
+]
+},
+{
+"part": 0,
+"title": "A house of prayer",
+"ref": "Mark 11:12–25",
+"focus": "Jesus clears the temple: \"My house will be called a house of prayer for all the nations.\"",
+"q": "What needs clearing out so your life can be a house of prayer?",
+"go": [
+"Clay Scroggins at Bethlehem Church",
+"Breakthrough: When Jesus Flips the Tables",
+"https://bethlehemdiscoverlife.podbean.com/e/breakthrough-when-jesus-flips-the-tables-the-gospel-of-life/"
+],
+"pass": [
+{
+"h": "Mark 11:12–25",
+"v": [
+[
+12,
+"The next day, when they had left Bethany, Jesus was hungry."
+],
+[
+13,
+"Seeing in the distance a fig tree in leaf, He went to see if there was any fruit on it. But when He reached it, He found nothing on it except leaves, since it was not the season for figs."
+],
+[
+14,
+"Then He said to the tree, “May no one ever eat of your fruit again.” And His disciples heard this statement."
+],
+[
+15,
+"When they arrived in Jerusalem, Jesus entered the temple courts and began to drive out those who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves."
+],
+[
+16,
+"And He would not allow anyone to carry merchandise through the temple courts."
+],
+[
+17,
+"Then Jesus began to teach them, and He declared, “Is it not written: ‘My house will be called a house of prayer for all the nations’? But you have made it ‘a den of robbers.’”"
+],
+[
+18,
+"When the chief priests and scribes heard this, they looked for a way to kill Him. For they were afraid of Him, because the whole crowd was astonished at His teaching."
+],
+[
+19,
+"And when evening came, Jesus and His disciples went out of the city."
+],
+[
+20,
+"As they were walking back in the morning, they saw the fig tree withered from its roots."
+],
+[
+21,
+"Peter remembered it and said, “Look, Rabbi! The fig tree You cursed has withered.”"
+],
+[
+22,
+"“Have faith in God,” Jesus said to them."
+],
+[
+23,
+"“Truly I tell you that if anyone says to this mountain, ‘Be lifted up and thrown into the sea,’ and has no doubt in his heart but believes that it will happen, it will be done for him."
+],
+[
+24,
+"Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours."
+],
+[
+25,
+"And when you stand to pray, if you hold anything against another, forgive it, so that your Father in heaven will forgive your trespasses as well.”"
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Anointed for burial",
+"ref": "Mark 14:1–11",
+"focus": "A woman pours out costly perfume on Jesus, while Judas goes to betray Him.",
+"q": "Is your heart drifting toward Jesus or slowly away from Him?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"Judas: The Slow Drift to Betrayal",
+"https://bethlehemdiscoverlife.podbean.com/e/judas-the-slow-drift-to-betrayal-everyday-disciple-week-3/"
+],
+"pass": [
+{
+"h": "Mark 14:1–11",
+"v": [
+[
+1,
+"Now the Passover and the Feast of Unleavened Bread were two days away, and the chief priests and scribes were looking for a covert way to arrest Jesus and kill Him."
+],
+[
+2,
+"“But not during the feast,” they said, “or there may be a riot among the people.”"
+],
+[
+3,
+"While Jesus was in Bethany reclining at the table in the home of Simon the Leper, a woman came with an alabaster jar of expensive perfume, made of pure nard. She broke open the jar and poured it on Jesus’ head."
+],
+[
+4,
+"Some of those present, however, expressed their indignation to one another: “Why this waste of perfume?"
+],
+[
+5,
+"It could have been sold for over three hundred denarii and the money given to the poor.” And they scolded her."
+],
+[
+6,
+"But Jesus said, “Leave her alone; why are you bothering her? She has done a beautiful deed to Me."
+],
+[
+7,
+"The poor you will always have with you, and you can help them whenever you want. But you will not always have Me."
+],
+[
+8,
+"She has done what she could to anoint My body in advance of My burial."
+],
+[
+9,
+"And truly I tell you, wherever the gospel is preached in all the world, what she has done will also be told in memory of her.”"
+],
+[
+10,
+"Then Judas Iscariot, one of the Twelve, went to the chief priests to betray Jesus to them."
+],
+[
+11,
+"They were delighted to hear this, and they promised to give him money. So Judas began to look for an opportunity to betray Jesus."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "He washed their feet",
+"ref": "John 13:1–17",
+"focus": "Knowing the Father had given Him all things, Jesus takes a towel and washes His disciples' feet.",
+"q": "Whose feet is Jesus asking you to wash this week?",
+"go": [
+"Alistair Begg",
+"Humble Servant",
+"https://www.truthforlife.org/resources/sermon/humble-servant/"
+],
+"pass": [
+{
+"h": "John 13:1–17",
+"v": [
+[
+1,
+"It was now just before the Passover Feast, and Jesus knew that His hour had come to leave this world and return to the Father. Having loved His own who were in the world, He loved them to the very end."
+],
+[
+2,
+"The evening meal was underway, and the devil had already put into the heart of Judas, the son of Simon Iscariot, to betray Jesus."
+],
+[
+3,
+"Jesus knew that the Father had delivered all things into His hands, and that He had come from God and was returning to God."
+],
+[
+4,
+"So He got up from the supper, laid aside His outer garments, and wrapped a towel around His waist."
+],
+[
+5,
+"After that, He poured water into a basin and began to wash the disciples’ feet and dry them with the towel that was around Him."
+],
+[
+6,
+"He came to Simon Peter, who asked Him, “Lord, are You going to wash my feet?”"
+],
+[
+7,
+"Jesus replied, “You do not realize now what I am doing, but later you will understand.”"
+],
+[
+8,
+"“Never shall You wash my feet!” Peter told Him. Jesus answered, “Unless I wash you, you have no part with Me.”"
+],
+[
+9,
+"“Then, Lord,” Simon Peter replied, “not only my feet, but my hands and my head as well!”"
+],
+[
+10,
+"Jesus told him, “Whoever has already bathed needs only to wash his feet, and he will be completely clean. And you are clean, though not all of you.”"
+],
+[
+11,
+"For He knew who would betray Him. That is why He said, “Not all of you are clean.”"
+],
+[
+12,
+"When Jesus had washed their feet and put on His outer garments, He reclined with them again and asked, “Do you know what I have done for you?"
+],
+[
+13,
+"You call Me Teacher and Lord, and rightly so, because I am."
+],
+[
+14,
+"So if I, your Lord and Teacher, have washed your feet, you also should wash one another’s feet."
+],
+[
+15,
+"I have set you an example so that you should do as I have done for you."
+],
+[
+16,
+"Truly, truly, I tell you, no servant is greater than his master, nor is a messenger greater than the one who sent him."
+],
+[
+17,
+"If you know these things, you will be blessed if you do them."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "This is My body",
+"ref": "Luke 22:7–23",
+"focus": "At the Passover, Jesus gives the bread and the cup: \"Do this in remembrance of Me.\"",
+"q": "What does the Lord's Supper remind you of that you tend to forget?",
+"go": [
+"David Platt",
+"The Lord's Supper: Celebration of the New Covenant",
+"https://radical.net/podcasts/radical-podcast/the-lords-supper-celebration-of-the-new-covenant/"
+],
+"pass": [
+{
+"h": "Luke 22:7–23",
+"v": [
+[
+7,
+"Then came the day of Unleavened Bread on which the Passover lamb was to be sacrificed."
+],
+[
+8,
+"Jesus sent Peter and John, saying, “Go and make preparations for us to eat the Passover.”"
+],
+[
+9,
+"“Where do You want us to prepare it?” they asked."
+],
+[
+10,
+"He answered, “When you enter the city, a man carrying a jug of water will meet you. Follow him to the house he enters,"
+],
+[
+11,
+"and say to the owner of that house, ‘The Teacher asks: Where is the guest room, where I may eat the Passover with My disciples?’"
+],
+[
+12,
+"And he will show you a large upper room, already furnished. Make preparations there.”"
+],
+[
+13,
+"So they went and found it just as Jesus had told them. And they prepared the Passover."
+],
+[
+14,
+"When the hour had come, Jesus reclined at the table with His apostles."
+],
+[
+15,
+"And He said to them, “I have eagerly desired to eat this Passover with you before My suffering."
+],
+[
+16,
+"For I tell you that I will not eat it again until it is fulfilled in the kingdom of God.”"
+],
+[
+17,
+"After taking the cup, He gave thanks and said, “Take this and divide it among yourselves."
+],
+[
+18,
+"For I tell you that I will not drink of the fruit of the vine from now on until the kingdom of God comes.”"
+],
+[
+19,
+"And He took the bread, gave thanks and broke it, and gave it to them, saying, “This is My body, given for you; do this in remembrance of Me.”"
+],
+[
+20,
+"In the same way, after supper He took the cup, saying, “This cup is the new covenant in My blood, which is poured out for you."
+],
+[
+21,
+"Look! The hand of My betrayer is with Mine on the table."
+],
+[
+22,
+"Indeed, the Son of Man will go as it has been determined, but woe to that man who betrays Him.”"
+],
+[
+23,
+"Then they began to question among themselves which of them was going to do this."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Peter's denial",
+"ref": "Luke 22:31–34; 22:54–62",
+"focus": "Jesus prays for Peter before he falls, and Peter denies Him three times.",
+"q": "Where do you need to believe that failure isn't final?",
+"go": [
+"Jason Britt, Bethlehem Church",
+"Why Failure Doesn't Have to Be Final",
+"https://bethlehemdiscoverlife.podbean.com/e/why-failure-doesn-t-have-to-be-final-everyday-disciple-week-1/"
+],
+"pass": [
+{
+"h": "Luke 22:31–34",
+"v": [
+[
+31,
+"Simon, Simon, Satan has asked to sift all of you like wheat."
+],
+[
+32,
+"But I have prayed for you, Simon, that your faith will not fail. And when you have turned back, strengthen your brothers.”"
+],
+[
+33,
+"“Lord,” said Peter, “I am ready to go with You even to prison and to death.”"
+],
+[
+34,
+"But Jesus replied, “I tell you, Peter, the rooster will not crow today until you have denied three times that you know Me.”"
+]
+]
+},
+{
+"h": "Luke 22:54–62",
+"v": [
+[
+54,
+"Then they seized Jesus, led Him away, and took Him into the house of the high priest. And Peter followed at a distance."
+],
+[
+55,
+"When those present had kindled a fire in the middle of the courtyard and sat down together, Peter sat down among them."
+],
+[
+56,
+"A servant girl saw him seated in the firelight and looked intently at him. “This man also was with Him,” she said."
+],
+[
+57,
+"But Peter denied it. “Woman, I do not know Him,” he said."
+],
+[
+58,
+"A short time later, someone else saw him and said, “You also are one of them.” But Peter said, “Man, I am not.”"
+],
+[
+59,
+"About an hour later, another man insisted, “Certainly this man was with Him, for he too is a Galilean.”"
+],
+[
+60,
+"“Man, I do not know what you are talking about,” Peter replied. And immediately, while he was still speaking, the rooster crowed."
+],
+[
+61,
+"And the Lord turned and looked at Peter. Then Peter remembered the word that the Lord had spoken to him: “Before the rooster crows today, you will deny Me three times.”"
+],
+[
+62,
+"And he went outside and wept bitterly."
+]
+]
+}
+]
+},
+{
+"part": 1,
+"title": "Not My will",
+"ref": "Mark 14:32–42",
+"focus": "In Gethsemane, Jesus prays \"Yet not what I will, but what You will,\" while His friends sleep.",
+"q": "What would it cost you to pray \"not my will, but Yours\" today?",
+"go": [
+"Francis Chan",
+"The Cross (Pt. 1)",
+"https://crazylove.podbean.com/e/the-cross-francis-chan"
+],
+"pass": [
+{
+"h": "Mark 14:32–42",
+"v": [
+[
+32,
+"Then they came to a place called Gethsemane, and Jesus told His disciples, “Sit here while I pray.”"
+],
+[
+33,
+"He took with Him Peter, James, and John, and began to be deeply troubled and distressed."
+],
+[
+34,
+"Then He said to them, “My soul is consumed with sorrow to the point of death. Stay here and keep watch.”"
+],
+[
+35,
+"Going a little farther, He fell to the ground and prayed that, if it were possible, the hour would pass from Him."
+],
+[
+36,
+"“Abba, Father,” He said, “all things are possible for You. Take this cup from Me. Yet not what I will, but what You will.”"
+],
+[
+37,
+"Then Jesus returned and found them sleeping. “Simon, are you asleep?” He asked. “Were you not able to keep watch for one hour?"
+],
+[
+38,
+"Watch and pray so that you will not enter into temptation. For the spirit is willing, but the body is weak.”"
+],
+[
+39,
+"Again He went away and prayed, saying the same thing."
+],
+[
+40,
+"And again Jesus returned and found them sleeping, for their eyes were heavy. And they did not know what to answer Him."
+],
+[
+41,
+"When Jesus returned the third time, He said, “Are you still sleeping and resting? That is enough! The hour has come. Look, the Son of Man is betrayed into the hands of sinners."
+],
+[
+42,
+"Rise, let us go. See, My betrayer is approaching!”"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Pierced for us",
+"ref": "Isaiah 52:13–15; 53:1–12",
+"focus": "Centuries ahead, Isaiah sees the Servant pierced for our transgressions and crushed for our iniquities.",
+"q": "Which line of Isaiah 53 is hardest for you to believe is about you?",
+"go": [
+"John Piper",
+"Surely He Has Borne Our Griefs",
+"https://www.desiringgod.org/messages/surely-he-has-borne-our-griefs"
+],
+"pass": [
+{
+"h": "Isaiah 52:13–15",
+"v": [
+[
+13,
+"Behold, My Servant will prosper; He will be raised and lifted up and highly exalted."
+],
+[
+14,
+"Just as many were appalled at Him—His appearance was disfigured beyond that of any man, and His form was marred beyond human likeness—"
+],
+[
+15,
+"so He will sprinkle many nations. Kings will shut their mouths because of Him. For they will see what they have not been told, and they will understand what they have not heard."
+]
+]
+},
+{
+"h": "Isaiah 53:1–12",
+"v": [
+[
+1,
+"Who has believed our message? And to whom has the arm of the LORD been revealed?"
+],
+[
+2,
+"He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him."
+],
+[
+3,
+"He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not."
+],
+[
+4,
+"Surely He took up our infirmities and carried our sorrows; yet we considered Him stricken, struck down by God, and afflicted."
+],
+[
+5,
+"But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed."
+],
+[
+6,
+"We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all."
+],
+[
+7,
+"He was oppressed and afflicted, yet He did not open His mouth. He was led like a lamb to the slaughter, and as a sheep before her shearers is silent, so He did not open His mouth."
+],
+[
+8,
+"By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people."
+],
+[
+9,
+"He was assigned a grave with the wicked, and with a rich man in His death, although He had done no violence, nor was any deceit in His mouth."
+],
+[
+10,
+"Yet it was the LORD’s will to crush Him and to cause Him to suffer; and when His soul is made a guilt offering, He will see His offspring, He will prolong His days, and the good pleasure of the LORD will prosper in His hand."
+],
+[
+11,
+"After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities."
+],
+[
+12,
+"Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "What is truth?",
+"ref": "John 18:28–40; 19:1–16",
+"focus": "Jesus stands silent before Pilate, the King on trial.",
+"q": "Where are you tempted, like Pilate, to choose what's easy over what's true?",
+"go": [
+"R.C. Sproul",
+"Jesus & Pilate",
+"https://learn.ligonier.org/sermons/jesus-pilate"
+],
+"pass": [
+{
+"h": "John 18:28–40",
+"v": [
+[
+28,
+"Then they led Jesus away from Caiaphas into the Praetorium. By now it was early morning, and the Jews did not enter the Praetorium, to avoid being defiled and unable to eat the Passover."
+],
+[
+29,
+"So Pilate went out to them and asked, “What accusation are you bringing against this man?”"
+],
+[
+30,
+"“If He were not a criminal,” they replied, “we would not have handed Him over to you.”"
+],
+[
+31,
+"“You take Him and judge Him by your own law,” Pilate told them. “We are not permitted to execute anyone,” the Jews replied."
+],
+[
+32,
+"This was to fulfill the word that Jesus had spoken to indicate the kind of death He was going to die."
+],
+[
+33,
+"Pilate went back into the Praetorium, summoned Jesus, and asked Him, “Are You the King of the Jews?”"
+],
+[
+34,
+"“Are you saying this on your own,” Jesus asked, “or did others tell you about Me?”"
+],
+[
+35,
+"“Am I a Jew?” Pilate replied. “Your own people and chief priests handed You over to me. What have You done?”"
+],
+[
+36,
+"Jesus answered, “My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm.”"
+],
+[
+37,
+"“Then You are a king!” Pilate said. “You say that I am a king,” Jesus answered. “For this reason I was born and have come into the world, to testify to the truth. Everyone who belongs to the truth listens to My voice.”"
+],
+[
+38,
+"“What is truth?” Pilate asked. And having said this, he went out again to the Jews and told them, “I find no basis for a charge against Him."
+],
+[
+39,
+"But it is your custom that I release to you one prisoner at the Passover. So then, do you want me to release to you the King of the Jews?”"
+],
+[
+40,
+"“Not this man,” they shouted, “but Barabbas!” (Now Barabbas was an insurrectionist.)"
+]
+]
+},
+{
+"h": "John 19:1–16",
+"v": [
+[
+1,
+"Then Pilate took Jesus and had Him flogged."
+],
+[
+2,
+"The soldiers twisted together a crown of thorns, set it on His head, and dressed Him in a purple robe."
+],
+[
+3,
+"And they went up to Him again and again, saying, “Hail, King of the Jews!” and slapping Him in the face."
+],
+[
+4,
+"Once again Pilate came out and said to the Jews, “Look, I am bringing Him out to you to let you know that I find no basis for a charge against Him.”"
+],
+[
+5,
+"When Jesus came out wearing the crown of thorns and the purple robe, Pilate said to them, “Here is the man!”"
+],
+[
+6,
+"As soon as the chief priests and officers saw Him, they shouted, “Crucify Him! Crucify Him!” “You take Him and crucify Him,” Pilate replied, “for I find no basis for a charge against Him.”"
+],
+[
+7,
+"“We have a law,” answered the Jews, “and according to that law He must die, because He declared Himself to be the Son of God.”"
+],
+[
+8,
+"When Pilate heard this statement, he was even more afraid,"
+],
+[
+9,
+"and he went back into the Praetorium. “Where are You from?” he asked. But Jesus gave no answer."
+],
+[
+10,
+"So Pilate said to Him, “Do You refuse to speak to me? Do You not know that I have authority to release You and authority to crucify You?”"
+],
+[
+11,
+"Jesus answered, “You would have no authority over Me if it were not given to you from above. Therefore the one who handed Me over to you is guilty of greater sin.”"
+],
+[
+12,
+"From then on, Pilate tried to release Him, but the Jews kept shouting, “If you release this man, you are no friend of Caesar. Anyone who declares himself a king is defying Caesar.”"
+],
+[
+13,
+"When Pilate heard these words, he brought Jesus out and sat on the judgment seat at a place called the Stone Pavement, which in Hebrew is Gabbatha."
+],
+[
+14,
+"It was the day of Preparation for the Passover, about the sixth hour. And Pilate said to the Jews, “Here is your King!”"
+],
+[
+15,
+"At this, they shouted, “Away with Him! Away with Him! Crucify Him!” “Shall I crucify your King?” Pilate asked. “We have no king but Caesar,” replied the chief priests."
+],
+[
+16,
+"Then Pilate handed Jesus over to be crucified, and the soldiers took Him away."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Save yourself",
+"ref": "Mark 15:16–39",
+"focus": "Mocked and told to come down, Jesus stays on the cross, and a centurion confesses Him.",
+"q": "Why does it matter to you that Jesus stayed?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"The Wonderful Cross (Week 1)",
+"https://bethlehemdiscoverlife.podbean.com/e/the-wonderful-cross-week-1/"
+],
+"pass": [
+{
+"h": "Mark 15:16–39",
+"v": [
+[
+16,
+"Then the soldiers led Jesus away into the palace (that is, the Praetorium) and called the whole company together."
+],
+[
+17,
+"They dressed Him in a purple robe, twisted together a crown of thorns, and set it on His head."
+],
+[
+18,
+"And they began to salute Him: “Hail, King of the Jews!”"
+],
+[
+19,
+"They kept striking His head with a staff and spitting on Him. And they knelt down and bowed before Him."
+],
+[
+20,
+"After they had mocked Him, they removed the purple robe and put His own clothes back on Him. Then they led Him out to crucify Him."
+],
+[
+21,
+"Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his way in from the country, and the soldiers forced him to carry the cross of Jesus."
+],
+[
+22,
+"They brought Jesus to a place called Golgotha, which means The Place of the Skull."
+],
+[
+23,
+"There they offered Him wine mixed with myrrh, but He did not take it."
+],
+[
+24,
+"And they crucified Him. They also divided His garments by casting lots to decide what each of them would take."
+],
+[
+25,
+"It was the third hour when they crucified Him."
+],
+[
+26,
+"And the charge inscribed against Him read: THE KING OF THE JEWS."
+],
+[
+27,
+"Along with Jesus, they crucified two robbers, one on His right and one on His left."
+],
+[
+28,
+""
+],
+[
+29,
+"And those who passed by heaped abuse on Him, shaking their heads and saying, “Aha! You who are going to destroy the temple and rebuild it in three days,"
+],
+[
+30,
+"come down from the cross and save Yourself!”"
+],
+[
+31,
+"In the same way, the chief priests and scribes mocked Him among themselves, saying, “He saved others, but He cannot save Himself!"
+],
+[
+32,
+"Let the Christ, the King of Israel, come down now from the cross, so that we may see and believe!” And even those who were crucified with Him berated Him."
+],
+[
+33,
+"From the sixth hour until the ninth hour darkness came over all the land."
+],
+[
+34,
+"At the ninth hour, Jesus cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?”"
+],
+[
+35,
+"When some of those standing nearby heard this, they said, “Behold, He is calling Elijah.”"
+],
+[
+36,
+"And someone ran and filled a sponge with sour wine. He put it on a reed and held it up for Jesus to drink, saying, “Leave Him alone. Let us see if Elijah comes to take Him down.”"
+],
+[
+37,
+"But Jesus let out a loud cry and breathed His last."
+],
+[
+38,
+"And the veil of the temple was torn in two from top to bottom."
+],
+[
+39,
+"When the centurion standing there in front of Jesus saw how He had breathed His last, he said, “Truly this man was the Son of God!”"
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "It is finished",
+"ref": "John 19:17–30",
+"focus": "\"It is finished.\" Jesus completes the work the Father gave Him.",
+"q": "What are you still trying to finish that Jesus already finished?",
+"go": [
+"Tim Keller",
+"The Thirst of Jesus",
+"https://gospelinlife.com/sermon/the-thirst-of-jesus/"
+],
+"pass": [
+{
+"h": "John 19:17–30",
+"v": [
+[
+17,
+"Carrying His own cross, He went out to The Place of the Skull, which in Hebrew is called Golgotha."
+],
+[
+18,
+"There they crucified Him, and with Him two others, one on each side, with Jesus in the middle."
+],
+[
+19,
+"Pilate also had a notice posted on the cross. It read: JESUS OF NAZARETH, THE KING OF THE JEWS."
+],
+[
+20,
+"Many of the Jews read this sign, because the place where Jesus was crucified was near the city, and it was written in Hebrew, Latin, and Greek."
+],
+[
+21,
+"So the chief priests of the Jews said to Pilate, “Do not write, ‘The King of the Jews,’ but only that He said, ‘I am the King of the Jews.’”"
+],
+[
+22,
+"Pilate answered, “What I have written, I have written.”"
+],
+[
+23,
+"When the soldiers had crucified Jesus, they divided His garments into four parts, one for each soldier, with the tunic remaining. It was seamless, woven in one piece from top to bottom."
+],
+[
+24,
+"So they said to one another, “Let us not tear it. Instead, let us cast lots to see who will get it.” This was to fulfill the Scripture: “They divided My garments among them, and cast lots for My clothing.” So that is what the soldiers did."
+],
+[
+25,
+"Near the cross of Jesus stood His mother and her sister, as well as Mary the wife of Clopas and Mary Magdalene."
+],
+[
+26,
+"When Jesus saw His mother and the disciple whom He loved standing nearby, He said to His mother, “Woman, here is your son.”"
+],
+[
+27,
+"Then He said to the disciple, “Here is your mother.” So from that hour, this disciple took her into his home."
+],
+[
+28,
+"After this, knowing that everything had now been accomplished, and to fulfill the Scripture, Jesus said, “I am thirsty.”"
+],
+[
+29,
+"A jar of sour wine was sitting there. So they soaked a sponge in the wine, put it on a stalk of hyssop, and lifted it to His mouth."
+],
+[
+30,
+"When Jesus had received the sour wine, He said, “It is finished.” And bowing His head, He yielded up His spirit."
+]
+]
+}
+]
+},
+{
+"part": 2,
+"title": "Darkness and waiting",
+"ref": "Luke 23:44–56",
+"focus": "Darkness, a torn curtain, and a body laid in a tomb. Then the women rest and wait.",
+"q": "How do you wait on God when it still looks like Friday?",
+"go": [
+"Matt Piland, Bethlehem Church",
+"The Wonderful Cross (Week 2)",
+"https://bethlehemdiscoverlife.podbean.com/e/the-wonderful-cross-week-2/"
+],
+"pass": [
+{
+"h": "Luke 23:44–56",
+"v": [
+[
+44,
+"It was now about the sixth hour, and darkness came over all the land until the ninth hour."
+],
+[
+45,
+"The sun was darkened, and the veil of the temple was torn down the middle."
+],
+[
+46,
+"Then Jesus called out in a loud voice, “Father, into Your hands I commit My Spirit.” And when He had said this, He breathed His last."
+],
+[
+47,
+"When the centurion saw what had happened, he gave glory to God, saying, “Surely this was a righteous man.”"
+],
+[
+48,
+"And when all the people who had gathered for this spectacle saw what had happened, they returned home beating their breasts."
+],
+[
+49,
+"But all those who knew Jesus, including the women who had followed Him from Galilee, stood at a distance watching these things."
+],
+[
+50,
+"Now there was a Council member named Joseph, a good and righteous man,"
+],
+[
+51,
+"who had not consented to their decision or action. He was from the Judean town of Arimathea and was waiting for the kingdom of God."
+],
+[
+52,
+"He went to Pilate to ask for the body of Jesus."
+],
+[
+53,
+"Then he took it down, wrapped it in a linen cloth, and placed it in a tomb cut into the rock, where no one had yet been laid."
+],
+[
+54,
+"It was Preparation Day, and the Sabbath was beginning."
+],
+[
+55,
+"The women who had come with Jesus from Galilee followed, and they saw the tomb and how His body was placed."
+],
+[
+56,
+"Then they returned to prepare spices and perfumes. And they rested on the Sabbath, according to the commandment."
+]
+]
+}
+]
+}
+]
 }
 ];
