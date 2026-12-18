@@ -83,7 +83,7 @@ nav.tabs a.on{background:var(--card);color:var(--ink)}
 .welcome input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:12px 0}
 .welcome button{width:100%;min-height:48px;border-radius:12px;border:0;background:var(--coral);color:#fff;font-weight:700}
 footer{margin-top:36px;font-size:13px;color:var(--soft)}
-.months{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}.months button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:14px}.months button.on{background:var(--plum);border-color:var(--plum);color:#fff}
+.months{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}.months button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:14px}.months button.locked{color:var(--soft);border-style:dashed;cursor:default}.months button.on{background:var(--plum);border-color:var(--plum);color:#fff}
 .go.lib{margin:12px 0}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:no-preference){.bar i{transition:width .4s}}
@@ -121,8 +121,13 @@ const norm=a=>(a||[]).map(v=>v<100?100+v:v);
 st.done=norm(st.done);
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
-function autoPlan(){const t=today();let p=PLANS[0];for(const q of PLANS)if(new Date(q.y,q.m,1)<=t)p=q;return p}
-const plan=()=>PLANS.find(p=>p.id===st.plan)||autoPlan();
+// The first plan is always open; later months unlock 7 days before they start. Visiting the app with #preview once unlocks everything on that phone.
+if(location.hash==="#preview"){st.preview=true;try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}history.replaceState(null,"",location.pathname)}
+const opensOn=p=>new Date(p.y,p.m,1-7);
+const isOpen=p=>p===PLANS[0]||st.preview||today()>=opensOn(p);
+const openPlans=()=>PLANS.filter(isOpen).length?PLANS.filter(isOpen):[PLANS[0]];
+function autoPlan(){const t=today(),o=openPlans();let p=o[0];for(const q of o)if(new Date(q.y,q.m,1)<=t)p=q;return p}
+const plan=()=>openPlans().find(p=>p.id===st.plan)||autoPlan();
 const code=(p,n)=>(p.m+1)*100+n;
 const isDone=(p,n)=>st.done.includes(code(p,n));
 const countFor=(p,arr)=>arr.filter(v=>Math.floor(v/100)===p.m+1).length;
@@ -160,7 +165,7 @@ const sky=`<svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid slice" aria-
 <g fill="#2b1a3f"><ellipse cx="178" cy="253" rx="6" ry="3" opacity=".4"/><path d="M174 252 q4-16 8 0z"/><circle cx="178" cy="234" r="4"/><path d="M174 240 q4-4 8 0 l1 12 h-10z"/></g>
 </svg>`;
 const app=document.getElementById("app");
-const months=()=>PLANS.length>1?`<div class="months" role="tablist" aria-label="Monthly plans">${PLANS.map(p=>`<button role="tab" data-plan="${p.id}" aria-selected="${p.id===plan().id}" class="${p.id===plan().id?"on":""}">${MON[p.m]}</button>`).join("")}</div>`:"";
+const months=()=>PLANS.length>1?`<div class="months" role="tablist" aria-label="Monthly plans">${PLANS.map(p=>isOpen(p)?`<button role="tab" data-plan="${p.id}" aria-selected="${p.id===plan().id}" class="${p.id===plan().id?"on":""}">${MON[p.m]}</button>`:`<button class="locked" disabled aria-disabled="true">${MON[p.m]} · opens ${opensOn(p).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</button>`).join("")}</div>`:"";
 function home(){
  const p=plan(),c=countFor(p,st.done),pct=Math.round(c/15*100),tn=todayN(p);
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>${MON[p.m]} ${p.y} · ${esc(p.title)}${p.title.toLowerCase().includes(p.theme.toLowerCase())?"":": "+esc(p.theme)}</p></div></header>
