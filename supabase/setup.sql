@@ -11,13 +11,16 @@ create table if not exists public.readers (
 alter table public.readers enable row level security;
 
 -- Everyone in the app can see the group's names and progress.
+drop policy if exists "group can read" on public.readers;
 create policy "group can read" on public.readers
   for select to authenticated using (true);
 
 -- Each person can only add and change their own row.
+drop policy if exists "add own row" on public.readers;
 create policy "add own row" on public.readers
   for insert to authenticated with check (auth.uid() = id);
 
+drop policy if exists "change own row" on public.readers;
 create policy "change own row" on public.readers
   for update to authenticated using (auth.uid() = id) with check (auth.uid() = id);
 
@@ -35,7 +38,7 @@ returns int[]
 language plpgsql
 security definer
 set search_path = public
-as $$
+as $fn$
 declare
   me uuid := auth.uid();
   my_name text;
@@ -63,7 +66,7 @@ begin
   delete from readers where id = old_id;
   return merged;
 end;
-$$;
+$fn$;
 
 revoke all on function public.claim_reader(uuid) from public, anon;
 grant execute on function public.claim_reader(uuid) to authenticated;
