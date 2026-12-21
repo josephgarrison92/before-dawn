@@ -82,6 +82,9 @@ nav.tabs a.on{background:var(--card);color:var(--ink)}
 .welcome h2{font-size:26px;margin-bottom:8px}
 .welcome input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:12px 0}
 .welcome button{width:100%;min-height:48px;border-radius:12px;border:0;background:var(--coral);color:#fff;font-weight:700}
+.welcome button.ghost,.dupe button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);margin-top:10px}
+.welcome h3{margin:16px 0 4px}
+.hint.dupe{flex-wrap:wrap}.hint.dupe p{flex-basis:100%}.hint.dupe button{flex:1;width:auto;height:auto;min-height:44px;border-radius:12px;border:0;background:var(--coral);color:#fff;font-weight:700;font-size:15px}.hint.dupe button.ghost{margin-top:0;background:transparent;color:var(--ink);border:1px solid var(--line)}
 footer{margin-top:36px;font-size:13px;color:var(--soft)}
 .months{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}.months button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;color:var(--ink);font-weight:600;font-size:14px}.months button.locked{color:var(--soft);border-style:dashed;cursor:default}.months button.on{background:var(--plum);border-color:var(--plum);color:#fff}
 .go.lib{margin:12px 0}
@@ -120,10 +123,18 @@ a.tile:hover{border-color:var(--coral)}
       <li>Read at your own pace. A new month opens the day before it starts.</li>
       <li>Your progress is saved on this phone and browser, so use the same one every time.</li>
     </ul>
+    <div id="wstep1">
     <p class="muted">What name should the group see?</p>
     <label for="nm" class="muted">First name and last initial</label>
     <input id="nm" autocomplete="off" placeholder="Meagan G" required>
-    <button type="submit">Start reading</button>
+    <button type="submit" id="wgo">Start reading</button>
+    </div>
+    <div id="wstep2" hidden>
+    <h3>Welcome back?</h3>
+    <p id="wq"></p>
+    <button type="button" id="wyes">Yes, that's me</button>
+    <button type="button" id="wno" class="ghost">No, I'm someone else</button>
+    </div>
   </form>
 </div>
 <nav class="tabs" id="tabs">
@@ -165,9 +176,21 @@ async function ensureUser(){
  if(!sb)return null;if(uid)return uid;
  try{let{data}=await sb.auth.getSession();if(!data.session){const r=await sb.auth.signInAnonymously();if(r.error)throw r.error;data={session:r.data.session}}uid=data.session.user.id;return uid}catch(e){console.log("[BeforeDawn] sign-in failed",e);return null}}
 let syncT=0;
-function sync(){clearTimeout(syncT);syncT=setTimeout(async()=>{if(!st.name)return;const id=await ensureUser();if(!id)return;
+async function pushNow(){if(!st.name)return false;const id=await ensureUser();if(!id)return false;
  const{error}=await sb.from("readers").upsert({id,name:st.name,done:[...st.done].sort((a,b)=>a-b),updated_at:new Date().toISOString()});
- if(error)console.log("[BeforeDawn] save failed",error);else if(location.hash==="#group")loadGroup()},400)}
+ if(error){console.log("[BeforeDawn] save failed",error);return false}return true}
+function sync(){clearTimeout(syncT);syncT=setTimeout(async()=>{if(await pushNow()&&location.hash==="#group")loadGroup()},400)}
+// Same person, new browser: opening the app from a different bookmark or browser starts a fresh sign-in,
+// so the group would list them twice. These rows have the same name; the reader can say "that's me" to combine them.
+const sameName=(a,b)=>String(a).trim().toLowerCase()===String(b).trim().toLowerCase();
+const dupesOf=(rows,nm)=>(rows||[]).filter(r=>r.id!==uid&&sameName(r.name,nm)&&!(st.notMe||[]).includes(r.id));
+let merging=false;
+async function mergeDupes(rows){if(!rows.length)return;merging=true;
+ st.done=[...new Set([...st.done,...rows.flatMap(r=>norm(r.done))])];save();render();
+ clearTimeout(syncT);
+ if(await pushNow())for(const r of rows){const{data,error}=await sb.rpc("claim_reader",{old_id:r.id});
+  if(error){console.log("[BeforeDawn] merge failed",error);break}if(Array.isArray(data)){st.done=norm(data);save()}}
+ merging=false;await loadGroup();render()}
 async function loadGroup(){if(!sb){groupErr=true;render();return}
  const id=await ensureUser();if(!id){groupErr=true;render();return}
  const{data,error}=await sb.from("readers").select("id,name,done").order("name");
@@ -261,13 +284,14 @@ async function invite(){
  render()}
 const cols=["#d9573c","#7a3b5e","#c48a1e","#4b6fa8","#3e8a6e","#2b1a3f"];
 function groupView(){
- const p=plan();let all;
+ const p=plan();let all;const dup=group&&st.name?dupesOf(group,st.name):[];
  if(group){all=group.map((r,i)=>{const me=r.id===uid;return[me?r.name+" (you)":r.name,countFor(p,me?st.done:norm(r.done)),cols[i%cols.length]]});all.sort((x,y)=>y[1]-x[1])}
  else all=st.name?[[st.name+" (you)",countFor(p,st.done),cols[5]]]:[];
  return `<div class="wrap"><div class="top"><h1 style="font-size:32px">Group progress</h1></div>
  ${months()}
  <p class="muted">${esc(p.title)}, ${MON[p.m]} ${p.y}.</p>
  <button class="invite" id="invite">${shareMsg||"Invite a friend"}</button>
+ ${dup.length?`<div class="hint dupe"><p>${merging?"Combining your progress…":`Is the other “${esc(dup[0].name)}” in this list also you, from another phone or browser?`}</p>${merging?"":`<button id="dupeYes">Yes, combine</button><button id="dupeNo" class="ghost">No</button>`}</div>`:""}
  ${all.map(m=>`<div class="member"><span class="av" style="background:${m[2]}">${esc(m[0][0])}</span><div><b>${esc(m[0])}</b><div class="bar"><i style="width:${Math.round(m[1]/15*100)}%"></i></div></div><span class="muted">${m[1]}/15</span></div>`).join("")}
  <p class="note">${group?`${all.length} ${all.length===1?"reader":"readers"} so far.`:groupErr?"Couldn't reach the group right now. Your own progress is still saved on this phone.":"Loading the group…"}</p></div>`}
 function render(){
@@ -280,9 +304,28 @@ function render(){
 app.addEventListener("click",e=>{
  const pl=e.target.closest("[data-plan]");if(pl){st.plan=pl.dataset.plan===autoPlan().id?"":pl.dataset.plan;save();if(!pl.classList.contains("tile"))render();return}
  if(e.target.closest("#invite")){invite();return}
+ if(e.target.closest("#dupeYes")){mergeDupes(dupesOf(group,st.name));return}
+ if(e.target.closest("#dupeNo")){st.notMe=[...(st.notMe||[]),...dupesOf(group,st.name).map(r=>r.id)];save();render();return}
  if(e.target.closest("#hideInstall")){st.hideInstall=true;save();render();return}
  const b=e.target.closest("[data-n]");if(b)toggle(+b.dataset.n)});
-document.getElementById("wf").addEventListener("submit",e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(v){st.name=v.slice(0,30);save();render();sync()}});
+// Welcome: before adding a new reader, look for someone in the group with the same name and ask if it's them.
+let pending="",pendingDupes=[];
+const withTimeout=(pr,ms)=>Promise.race([pr,new Promise(r=>setTimeout(()=>r(null),ms))]);
+function finishWelcome(isMe){st.name=isMe?pendingDupes[0].name:pending;save();
+ document.getElementById("wstep1").hidden=false;document.getElementById("wstep2").hidden=true;
+ render();if(isMe)mergeDupes(pendingDupes);else sync()}
+document.getElementById("wf").addEventListener("submit",async e=>{e.preventDefault();const v=document.getElementById("nm").value.trim();if(!v)return;
+ pending=v.slice(0,30);pendingDupes=[];const btn=document.getElementById("wgo");btn.disabled=true;btn.textContent="One moment…";
+ try{const id=await withTimeout(ensureUser(),8000);
+  if(id){const res=await withTimeout(sb.from("readers").select("id,name,done"),8000);if(res&&res.data){group=res.data;pendingDupes=dupesOf(res.data,pending)}}}
+ catch(err){console.log("[BeforeDawn] name check failed",err)}
+ btn.disabled=false;btn.textContent="Start reading";
+ if(!pendingDupes.length){finishWelcome(false);return}
+ const days=Math.max(...pendingDupes.map(r=>(r.done||[]).length));
+ document.getElementById("wq").textContent=`Someone named “${pendingDupes[0].name}” is already in the group${days?` with ${days} ${days===1?"day":"days"} checked off`:""}. Is that you on another phone or browser?`;
+ document.getElementById("wstep1").hidden=true;document.getElementById("wstep2").hidden=false});
+document.getElementById("wyes").addEventListener("click",()=>finishWelcome(true));
+document.getElementById("wno").addEventListener("click",()=>{st.notMe=[...(st.notMe||[]),...pendingDupes.map(r=>r.id)];pendingDupes=[];finishWelcome(false)});
 addEventListener("hashchange",()=>{render();scrollTo(0,0);if(location.hash==="#group")loadGroup()});
 render();
 if(st.name)sync();
