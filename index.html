@@ -94,6 +94,7 @@ footer{margin-top:36px;font-size:13px;color:var(--soft)}
 .hint button{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:var(--soft);font-size:20px}
 .about h2{font-size:22px;margin:26px 0 6px}.about p{margin:6px 0}
 .report{text-align:center;margin-top:22px}
+.how{text-align:center;margin:-10px 0 6px}.how a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .finished{background:linear-gradient(160deg,var(--plum),#7a3b5e);color:#fff;border-radius:16px;padding:18px;margin:16px 0}
 .finished h3{font-size:22px;margin-bottom:6px}.finished .nextUp{margin-top:10px;font-size:15px;opacity:.8}.finished p{margin:0;opacity:.9}.finished a{color:var(--gold);font-weight:600}
 .invite{width:100%;min-height:50px;border-radius:14px;border:0;background:var(--coral);color:#fff;font-weight:700;font-size:16px;margin:8px 0 18px}
@@ -253,8 +254,7 @@ function about(){
  <p>If a link doesn't work or something looks off, text Joey with the month and day.</p></div>`}
 function home(){
  return `<header class="hero">${sky}<div class="heroText"><h1>Before Dawn</h1><p>A new 15-day reading plan each month${st.name?" · Hi, "+esc(st.name):""}</p></div></header>
- <div class="wrap"><div class="prog">${installHint()}<div class="tiles">${PLANS.map(tile).join("")}</div></div>
- <p class="report"><a href="#about">How Before Dawn works</a></p>
+ <div class="wrap"><div class="prog"><p class="how"><a href="#about">How Before Dawn works</a></p>${installHint()}<div class="tiles">${PLANS.map(tile).join("")}</div></div>
  <footer>Your progress saves on this phone and is shared with the group by name. Scripture quotations are from the Berean Standard Bible (BSB), dedicated to the public domain. BereanBible.com.</footer></div>`}
 function day(n){
  const p=plan(),d=p.days[n-1],g=d.go,on=isDone(p,n);
